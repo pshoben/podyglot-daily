@@ -5,6 +5,67 @@
  "base": "https://pshoben.github.io/podyglot-daily/",
  "episodes": [
   {
+   "id": "fr-FR-Le journal du matin, mardi 6 octobre",
+   "file": "podcast-daily-2026-10-06-morning-news-fr-FR.json",
+   "bytes": 9368,
+   "sha256": "ce559d199e4f5feee4e4f9482a46741e94ab05b7b41dbd50c9c89a9ea1dd4a8e",
+   "date": "2026-10-06",
+   "edition": "morning",
+   "programme": "news",
+   "programme_order": 0,
+   "segment_order": null,
+   "region": "fr-FR",
+   "region_label": "France",
+   "title": "Le journal du matin, mardi 6 octobre",
+   "title_en": "The morning news, Tuesday 6 October",
+   "headline_en": "The Nobel Prize in physics goes to Belgian physicist Francis Halzen for his work on neutrinos",
+   "summary_en": [
+    "The Nobel Prize in physics goes to Belgian physicist Francis Halzen for his work on neutrinos",
+    "High school protest day across France: 450,000 marchers by the organisers' count, 256,000 by the Interior Ministry's",
+    "Emmanuel Macron attends the exercise firing of a new nuclear missile from a submarine"
+   ]
+  },
+  {
+   "id": "fr-FR-Le sport, mardi 6 octobre",
+   "file": "podcast-daily-2026-10-06-morning-sport-fr-FR.json",
+   "bytes": 5207,
+   "sha256": "60fd3db89948342a5a089048a6340377c4f63aa25264d2b19b2e05cb8eb20d34",
+   "date": "2026-10-06",
+   "edition": "morning",
+   "programme": "sport",
+   "programme_order": 1,
+   "segment_order": null,
+   "region": "fr-FR",
+   "region_label": "France",
+   "title": "Le sport, mardi 6 octobre",
+   "title_en": "Today's sport, Tuesday 6 October",
+   "headline_en": "Football: Lionel Messi plays his last match for Argentina against Benin in Buenos Aires tonight",
+   "summary_en": [
+    "Football: Lionel Messi plays his last match for Argentina against Benin in Buenos Aires tonight",
+    "Football: FC Nantes staff council gives an unfavourable opinion on the sale of the club to Paulo Tavares's project"
+   ]
+  },
+  {
+   "id": "fr-FR-La météo, mardi 6 octobre",
+   "file": "podcast-daily-2026-10-06-morning-weather-fr-FR.json",
+   "bytes": 5163,
+   "sha256": "68860fb7a7db41c42054b8eb5b53490b5948c7ebbe68f8f616ad273b092e1395",
+   "date": "2026-10-06",
+   "edition": "morning",
+   "programme": "weather",
+   "programme_order": 2,
+   "segment_order": null,
+   "region": "fr-FR",
+   "region_label": "France",
+   "title": "La météo, mardi 6 octobre",
+   "title_en": "Today's weather, Tuesday 6 October",
+   "headline_en": "Showers in Marseille, between 20 and 26 degrees, wind 12 km/h at most",
+   "summary_en": [
+    "Showers in Marseille, between 20 and 26 degrees, wind 12 km/h at most",
+    "Rain in Bordeaux, between 20 and 29 degrees, wind 15 km/h at most"
+   ]
+  },
+  {
    "id": "fr-FR-Le journal du matin, lundi 5 octobre",
    "file": "podcast-daily-2026-10-05-morning-news-fr-FR.json",
    "bytes": 9925,
@@ -63,67 +124,6 @@
    "summary_en": [
     "Heavy rain forecast for Marseille, 26 degrees at most and 21 at least",
     "Lyon overcast and peaking at 27 degrees, low of 16"
-   ]
-  },
-  {
-   "id": "fr-FR-Le journal du matin, mardi 22 septembre",
-   "file": "podcast-daily-2026-09-22-morning-news-fr-FR.json",
-   "bytes": 9596,
-   "sha256": "55b7c6e5513e4e6a01f76eb3f5a1f810c64a08a13b5b3e85a403ac54b2e8939c",
-   "date": "2026-09-22",
-   "edition": "morning",
-   "programme": "news",
-   "programme_order": 0,
-   "segment_order": null,
-   "region": "fr-FR",
-   "region_label": "France",
-   "title": "Le journal du matin, mardi 22 septembre",
-   "title_en": "The morning news, Tuesday 22 September",
-   "headline_en": "Macron warns the UN General Assembly against a return of the law of the jungle",
-   "summary_en": [
-    "Macron warns the UN General Assembly against a return of the law of the jungle",
-    "The French government sets out a new package of fuel measures",
-    "Macron denounces a spectacle that shames us all over Gaza"
-   ]
-  },
-  {
-   "id": "fr-FR-Le sport, mardi 22 septembre",
-   "file": "podcast-daily-2026-09-22-morning-sport-fr-FR.json",
-   "bytes": 5044,
-   "sha256": "2ef382f617d77353b8a6a6a42b2799c4752f9a4b1ef58dc9e64c699817a0daae",
-   "date": "2026-09-22",
-   "edition": "morning",
-   "programme": "sport",
-   "programme_order": 1,
-   "segment_order": null,
-   "region": "fr-FR",
-   "region_label": "France",
-   "title": "Le sport, mardi 22 septembre",
-   "title_en": "Today's sport, Tuesday 22 September",
-   "headline_en": "Zidane takes his first France training session at Clairefontaine",
-   "summary_en": [
-    "Zidane takes his first France training session at Clairefontaine",
-    "Emilien Jacquelin skips the coming biathlon season to concentrate on cycling"
-   ]
-  },
-  {
-   "id": "fr-FR-La météo, mardi 22 septembre",
-   "file": "podcast-daily-2026-09-22-morning-weather-fr-FR.json",
-   "bytes": 5523,
-   "sha256": "45fe029371567f3b93694c48cf2282c3be0d678e7786e40b0bc424d40ad98b59",
-   "date": "2026-09-22",
-   "edition": "morning",
-   "programme": "weather",
-   "programme_order": 2,
-   "segment_order": null,
-   "region": "fr-FR",
-   "region_label": "France",
-   "title": "La météo, mardi 22 septembre",
-   "title_en": "Today's weather, Tuesday 22 September",
-   "headline_en": "Tuesday forecast for Paris, 22nd September",
-   "summary_en": [
-    "Tuesday forecast for Paris, 22nd September",
-    "Tuesday forecast for Bordeaux, 22nd September"
    ]
   }
  ]
