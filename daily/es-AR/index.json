@@ -3,5 +3,677 @@
  "channel": "daily",
  "dialect": "es-AR",
  "base": "https://pshoben.github.io/podyglot-daily/",
- "episodes": []
+ "episodes": [
+  {
+   "id": "es-AR-El noticiero de la mañana, domingo 13 de septiembre",
+   "file": "podcast-daily-2026-09-13-morning-news-es-AR.json",
+   "bytes": 9254,
+   "sha256": "be775a67d32b56a9cbc6deacf728aae4a149ce6b080b5c6bc8f5d9f3e47f1fcc",
+   "date": "2026-09-13",
+   "edition": "morning",
+   "programme": "news",
+   "programme_order": 0,
+   "segment_order": null,
+   "region": "es-AR",
+   "region_label": "Argentina",
+   "title": "El noticiero de la mañana, domingo 13 de septiembre",
+   "title_en": "The morning news, Sunday 13 September",
+   "headline_en": "A Russian drone hits a train on the Ukraine to Poland border",
+   "summary_en": [
+    "A Russian drone hits a train on the Ukraine to Poland border",
+    "Trump calls a conflict over the Malvinas a potential disaster",
+    "The drone hit about two kilometres from the Polish border"
+   ]
+  },
+  {
+   "id": "es-AR-El deporte, domingo 13 de septiembre",
+   "file": "podcast-daily-2026-09-13-morning-sport-es-AR.json",
+   "bytes": 4124,
+   "sha256": "2f40554a29a7de235447464a422384c49a64138076629cfab53af923595dd0f8",
+   "date": "2026-09-13",
+   "edition": "morning",
+   "programme": "sport",
+   "programme_order": 1,
+   "segment_order": null,
+   "region": "es-AR",
+   "region_label": "Argentina",
+   "title": "El deporte, domingo 13 de septiembre",
+   "title_en": "Today's sport, Sunday 13 September",
+   "headline_en": "The thirteenth South American Games open in Rosario",
+   "summary_en": [
+    "The thirteenth South American Games open in Rosario",
+    "The three main venues are Rosario, Santa Fe and Rafaela"
+   ]
+  },
+  {
+   "id": "es-AR-El pronóstico, domingo 13 de septiembre",
+   "file": "podcast-daily-2026-09-13-morning-weather-es-AR.json",
+   "bytes": 4362,
+   "sha256": "a8b756abca0e77c3bcc40b7c64c990e55ea67b25947ab437b1b0d701f70a4245",
+   "date": "2026-09-13",
+   "edition": "morning",
+   "programme": "weather",
+   "programme_order": 2,
+   "segment_order": null,
+   "region": "es-AR",
+   "region_label": "Argentina",
+   "title": "El pronóstico, domingo 13 de septiembre",
+   "title_en": "Today's weather, Sunday 13 September",
+   "headline_en": "Sunday forecast for Buenos Aires, 13th September",
+   "summary_en": [
+    "Sunday forecast for Buenos Aires, 13th September",
+    "Sunday forecast for Córdoba, 13th September"
+   ]
+  },
+  {
+   "id": "es-AR-El noticiero de la mañana, miércoles 9 de septiembre",
+   "file": "podcast-daily-2026-09-09-morning-news-es-AR.json",
+   "bytes": 12552,
+   "sha256": "313afcec727f32d2073e2d2a6c4f4e8deac4e130e428263cc32f48bbcd416af2",
+   "date": "2026-09-09",
+   "edition": "morning",
+   "programme": "news",
+   "programme_order": 0,
+   "segment_order": null,
+   "region": "es-AR",
+   "region_label": "Argentina",
+   "title": "El noticiero de la mañana, miércoles 9 de septiembre",
+   "title_en": "The morning news, Wednesday 9 September",
+   "headline_en": "Oil back above 100 dollars after fresh attacks in the Strait of Hormuz",
+   "summary_en": [
+    "Oil back above 100 dollars after fresh attacks in the Strait of Hormuz",
+    "Argentina adds fifteen more companies and individuals to its Malvinas oil proceedings, taking the total to sixty",
+    "Argentina's lower house sits on Wednesday after the opposition secured a quorum on disability and household debt"
+   ]
+  },
+  {
+   "id": "es-AR-El deporte, miércoles 9 de septiembre",
+   "file": "podcast-daily-2026-09-09-morning-sport-es-AR.json",
+   "bytes": 4376,
+   "sha256": "d39859d5d0e6de42f8d80fd9e5e677bca1c36916688b136bc331ef434c192e3f",
+   "date": "2026-09-09",
+   "edition": "morning",
+   "programme": "sport",
+   "programme_order": 1,
+   "segment_order": null,
+   "region": "es-AR",
+   "region_label": "Argentina",
+   "title": "El deporte, miércoles 9 de septiembre",
+   "title_en": "Today's sport, Wednesday 9 September",
+   "headline_en": "Football: Champions League matches on Wednesday, with Galatasaray making its debut",
+   "summary_en": [
+    "Football: Champions League matches on Wednesday, with Galatasaray making its debut",
+    "Football: Lionel Messi reaches an agreement in principle to buy a Spanish second-division club"
+   ]
+  },
+  {
+   "id": "es-AR-El pronóstico, miércoles 9 de septiembre",
+   "file": "podcast-daily-2026-09-09-morning-weather-es-AR.json",
+   "bytes": 5979,
+   "sha256": "bcbff5ed8d94b53e5996b95b430c3642f556f67875b861b1e0e4f3f965db1857",
+   "date": "2026-09-09",
+   "edition": "morning",
+   "programme": "weather",
+   "programme_order": 2,
+   "segment_order": null,
+   "region": "es-AR",
+   "region_label": "Argentina",
+   "title": "El pronóstico, miércoles 9 de septiembre",
+   "title_en": "Today's weather, Wednesday 9 September",
+   "headline_en": "Argentina's weather service: yellow alert for wind, rain and snow on Wednesday, with a warmer, cloudier day in Buenos Aires",
+   "summary_en": [
+    "Argentina's weather service: yellow alert for wind, rain and snow on Wednesday, with a warmer, cloudier day in Buenos Aires",
+    "Buenos Aires on Wednesday: a high of 18 degrees, a low of 8 and a 26 per cent chance of rain"
+   ]
+  },
+  {
+   "id": "es-AR-El deporte, martes 8 de septiembre",
+   "file": "podcast-daily-2026-09-08-morning-sport-es-AR.json",
+   "bytes": 5383,
+   "sha256": "f14e39291d24a7fb366ed629292d32243a910d44cdae0d5b3143efd4b833124d",
+   "date": "2026-09-08",
+   "edition": "morning",
+   "programme": "sport",
+   "programme_order": 1,
+   "segment_order": null,
+   "region": "es-AR",
+   "region_label": "Argentina",
+   "title": "El deporte, martes 8 de septiembre",
+   "title_en": "Today's sport, Tuesday 8 September",
+   "headline_en": "Football: Boca Juniors play Sao Paulo at La Bombonera tonight in the Copa Sudamericana quarter-finals",
+   "summary_en": [
+    "Football: Boca Juniors play Sao Paulo at La Bombonera tonight in the Copa Sudamericana quarter-finals",
+    "Football: Argentina's football association holds back the announcement of the national team's friendlies until Wednesday"
+   ]
+  },
+  {
+   "id": "es-AR-El pronóstico, martes 8 de septiembre",
+   "file": "podcast-daily-2026-09-08-morning-weather-es-AR.json",
+   "bytes": 5014,
+   "sha256": "8618d6d3406044608efdf0f336b4dcf0c6766b962f84888c1b292c8ff27f9f37",
+   "date": "2026-09-08",
+   "edition": "morning",
+   "programme": "weather",
+   "programme_order": 2,
+   "segment_order": null,
+   "region": "es-AR",
+   "region_label": "Argentina",
+   "title": "El pronóstico, martes 8 de septiembre",
+   "title_en": "Today's weather, Tuesday 8 September",
+   "headline_en": "Argentina's weather service: yellow alert for snow, wind and the Zonda, gusts to a hundred kilometres an hour, and no rain in Buenos Aires",
+   "summary_en": [
+    "Argentina's weather service: yellow alert for snow, wind and the Zonda, gusts to a hundred kilometres an hour, and no rain in Buenos Aires",
+    "The European model gives Córdoba broken cloud and a day between 7 and 21 degrees"
+   ]
+  },
+  {
+   "id": "es-AR-El noticiero de la mañana, lunes 7 de septiembre",
+   "file": "podcast-daily-2026-09-07-morning-news-es-AR.json",
+   "bytes": 13097,
+   "sha256": "a255abf74fefc46139e35a4f257c605965a10e850f8327c16ae26bbfe35495b2",
+   "date": "2026-09-07",
+   "edition": "morning",
+   "programme": "news",
+   "programme_order": 0,
+   "segment_order": null,
+   "region": "es-AR",
+   "region_label": "Argentina",
+   "title": "El noticiero de la mañana, lunes 7 de septiembre",
+   "title_en": "The morning news, Monday 7 September",
+   "headline_en": "Amazon cargo plane runs off the runway at Miami airport and catches fire",
+   "summary_en": [
+    "Amazon cargo plane runs off the runway at Miami airport and catches fire",
+    "Argentina's government publishes the decree that puts the new juvenile justice law into effect",
+    "At least five people died in the Miami cargo plane crash, two Argentine dailies report"
+   ]
+  },
+  {
+   "id": "es-AR-El pronóstico, lunes 7 de septiembre",
+   "file": "podcast-daily-2026-09-07-morning-weather-es-AR.json",
+   "bytes": 6026,
+   "sha256": "e1cbeda362ac163cf06658e83842e7cb899d1d8b9cc5a340c308e7de852525d2",
+   "date": "2026-09-07",
+   "edition": "morning",
+   "programme": "weather",
+   "programme_order": 2,
+   "segment_order": null,
+   "region": "es-AR",
+   "region_label": "Argentina",
+   "title": "El pronóstico, lunes 7 de septiembre",
+   "title_en": "Today's weather, Monday 7 September",
+   "headline_en": "Argentina's weather service: yellow alert for extreme cold, wind and Zonda, and a high of 14 in Buenos Aires",
+   "summary_en": [
+    "Argentina's weather service: yellow alert for extreme cold, wind and Zonda, and a high of 14 in Buenos Aires",
+    "The European model gives Buenos Aires broken cloud, a high of 12 and a low of 4, and no rain"
+   ]
+  },
+  {
+   "id": "es-AR-El noticiero de la mañana, sábado 5 de septiembre",
+   "file": "podcast-daily-2026-09-05-morning-news-es-AR.json",
+   "bytes": 9680,
+   "sha256": "c7e258a5b3b3d6889ac6d25c748974fcf8188edf4749ea7bb4488464bad12a91",
+   "date": "2026-09-05",
+   "edition": "morning",
+   "programme": "news",
+   "programme_order": 0,
+   "segment_order": null,
+   "region": "es-AR",
+   "region_label": "Argentina",
+   "title": "El noticiero de la mañana, sábado 5 de septiembre",
+   "title_en": "The morning news, Saturday 5 September",
+   "headline_en": "The UN drops the Mercator projection for a new world map",
+   "summary_en": [
+    "The UN drops the Mercator projection for a new world map",
+    "Argentina opens a sanctions process over Malvinas oil operations",
+    "Kicillof criticises Milei's broadcast on the Malvinas"
+   ]
+  },
+  {
+   "id": "es-AR-El deporte, sábado 5 de septiembre",
+   "file": "podcast-daily-2026-09-05-morning-sport-es-AR.json",
+   "bytes": 5487,
+   "sha256": "05f01a7be7adc74c1d5f891d97a164649c4c9207402dad0ddac5ad05ca288062",
+   "date": "2026-09-05",
+   "edition": "morning",
+   "programme": "sport",
+   "programme_order": 1,
+   "segment_order": null,
+   "region": "es-AR",
+   "region_label": "Argentina",
+   "title": "El deporte, sábado 5 de septiembre",
+   "title_en": "Today's sport, Saturday 5 September",
+   "headline_en": "Los Pumas host Australia in a rugby test match in Mendoza",
+   "summary_en": [
+    "Los Pumas host Australia in a rugby test match in Mendoza",
+    "Boca face Gimnasia in Mendoza, football before the rugby"
+   ]
+  },
+  {
+   "id": "es-AR-El pronóstico, sábado 5 de septiembre",
+   "file": "podcast-daily-2026-09-05-morning-weather-es-AR.json",
+   "bytes": 6041,
+   "sha256": "d1f287e2b1a8e48332198b765dd50e4ae98dd88600d69307537a88c57693408d",
+   "date": "2026-09-05",
+   "edition": "morning",
+   "programme": "weather",
+   "programme_order": 2,
+   "segment_order": null,
+   "region": "es-AR",
+   "region_label": "Argentina",
+   "title": "El pronóstico, sábado 5 de septiembre",
+   "title_en": "Today's weather, Saturday 5 September",
+   "headline_en": "Yellow alert for wind, snow and Zonda across several provinces",
+   "summary_en": [
+    "Yellow alert for wind, snow and Zonda across several provinces",
+    "Polar air brings a sharp drop in temperature to Buenos Aires"
+   ]
+  },
+  {
+   "id": "es-AR-El noticiero de la mañana, viernes 4 de septiembre",
+   "file": "podcast-daily-2026-09-04-morning-news-es-AR.json",
+   "bytes": 8557,
+   "sha256": "83f20ada71db05f4f438a2c1948ae6872a71f3bae962b2e9596735049aa022ed",
+   "date": "2026-09-04",
+   "edition": "morning",
+   "programme": "news",
+   "programme_order": 0,
+   "segment_order": null,
+   "region": "es-AR",
+   "region_label": "Argentina",
+   "title": "El noticiero de la mañana, viernes 4 de septiembre",
+   "title_en": "The morning news, Friday 4 September",
+   "headline_en": "Milei announces Malvinas oil sanctions, a naval base and a security council",
+   "summary_en": [
+    "Milei announces Malvinas oil sanctions, a naval base and a security council",
+    "London answers that the islands are British because the islanders choose it",
+    "The government publishes the Malvinas oil decree in the Boletín Oficial"
+   ]
+  },
+  {
+   "id": "es-AR-El deporte, viernes 4 de septiembre",
+   "file": "podcast-daily-2026-09-04-morning-sport-es-AR.json",
+   "bytes": 4071,
+   "sha256": "0e6e1735ae02a9fc4dcf27e463fe8b747d153611dc8a94c5762f17fda8269768",
+   "date": "2026-09-04",
+   "edition": "morning",
+   "programme": "sport",
+   "programme_order": 1,
+   "segment_order": null,
+   "region": "es-AR",
+   "region_label": "Argentina",
+   "title": "El deporte, viernes 4 de septiembre",
+   "title_en": "Today's sport, Friday 4 September",
+   "headline_en": "US Open: Navone plays Etcheverry in an all-Argentine tie",
+   "summary_en": [
+    "US Open: Navone plays Etcheverry in an all-Argentine tie",
+    "Formula One at Monza: practice today, with Colapinto in an upgraded Alpine"
+   ]
+  },
+  {
+   "id": "es-AR-El pronóstico, viernes 4 de septiembre",
+   "file": "podcast-daily-2026-09-04-morning-weather-es-AR.json",
+   "bytes": 5577,
+   "sha256": "9523baf031709f611a82b2ac983b221711844d9c901b51fa12bd7ef00ca7bb35",
+   "date": "2026-09-04",
+   "edition": "morning",
+   "programme": "weather",
+   "programme_order": 2,
+   "segment_order": null,
+   "region": "es-AR",
+   "region_label": "Argentina",
+   "title": "El pronóstico, viernes 4 de septiembre",
+   "title_en": "Today's weather, Friday 4 September",
+   "headline_en": "Yellow alert for wind and extreme cold, and a cool dry day in Buenos Aires",
+   "summary_en": [
+    "Yellow alert for wind and extreme cold, and a cool dry day in Buenos Aires",
+    "Friday forecast for Buenos Aires, 4th September"
+   ]
+  },
+  {
+   "id": "es-AR-El noticiero de la mañana, martes 1 de septiembre",
+   "file": "podcast-daily-2026-09-01-morning-news-es-AR.json",
+   "bytes": 9312,
+   "sha256": "034b81672fcee612856c2aa093e8922cd431d3eaee4003892ccd80275990df54",
+   "date": "2026-09-01",
+   "edition": "morning",
+   "programme": "news",
+   "programme_order": 0,
+   "segment_order": null,
+   "region": "es-AR",
+   "region_label": "Argentina",
+   "title": "El noticiero de la mañana, martes 1 de septiembre",
+   "title_en": "The morning news, Tuesday 1 September",
+   "headline_en": "The Nepal flood toll passes a thousand",
+   "summary_en": [
+    "The Nepal flood toll passes a thousand",
+    "Trump opens the door to reviewing the American position on the Malvinas",
+    "Milei welcomes Trump's words on the islands"
+   ]
+  },
+  {
+   "id": "es-AR-El pronóstico, martes 1 de septiembre",
+   "file": "podcast-daily-2026-09-01-morning-weather-es-AR.json",
+   "bytes": 4726,
+   "sha256": "120dd902df176e63f9ead16a78bba0d8629a554eb6d8da2e05b5f4a9f4677fe3",
+   "date": "2026-09-01",
+   "edition": "morning",
+   "programme": "weather",
+   "programme_order": 2,
+   "segment_order": null,
+   "region": "es-AR",
+   "region_label": "Argentina",
+   "title": "El pronóstico, martes 1 de septiembre",
+   "title_en": "Today's weather, Tuesday 1 September",
+   "headline_en": "Tuesday forecast for Buenos Aires, 1st September",
+   "summary_en": [
+    "Tuesday forecast for Buenos Aires, 1st September",
+    "Tuesday forecast for Córdoba, 1st September"
+   ]
+  },
+  {
+   "id": "es-AR-El noticiero de la mañana, lunes 31 de agosto",
+   "file": "podcast-daily-2026-08-31-morning-news-es-AR.json",
+   "bytes": 13100,
+   "sha256": "f64188cb75b84c3a5551cc857e40f02f3ec8601c8bfbb1949d7f6500943afb9a",
+   "date": "2026-08-31",
+   "edition": "morning",
+   "programme": "news",
+   "programme_order": 0,
+   "segment_order": null,
+   "region": "es-AR",
+   "region_label": "Argentina",
+   "title": "El noticiero de la mañana, lunes 31 de agosto",
+   "title_en": "The morning news, Monday 31 August",
+   "headline_en": "The United States bombed Iranian launchers at Larak and Tehran hit back",
+   "summary_en": [
+    "The United States bombed Iranian launchers at Larak and Tehran hit back",
+    "The government announced a pay rise for the armed and security forces",
+    "Milei starts a week of travel in Argentina and Chile"
+   ]
+  },
+  {
+   "id": "es-AR-El pronóstico, lunes 31 de agosto",
+   "file": "podcast-daily-2026-08-31-morning-weather-es-AR.json",
+   "bytes": 4815,
+   "sha256": "faddb0643632f6eb1978619caba8e4960e98aeebac5d7e0758c8934e474de165",
+   "date": "2026-08-31",
+   "edition": "morning",
+   "programme": "weather",
+   "programme_order": 2,
+   "segment_order": null,
+   "region": "es-AR",
+   "region_label": "Argentina",
+   "title": "El pronóstico, lunes 31 de agosto",
+   "title_en": "Today's weather, Monday 31 August",
+   "headline_en": "Monday forecast for Buenos Aires, 31st August",
+   "summary_en": [
+    "Monday forecast for Buenos Aires, 31st August",
+    "Monday forecast for Córdoba, 31st August"
+   ]
+  },
+  {
+   "id": "es-AR-El noticiero de la mañana, domingo 30 de agosto",
+   "file": "podcast-daily-2026-08-30-morning-news-es-AR.json",
+   "bytes": 8117,
+   "sha256": "c39f9f61e67618335109978fbbfaaf6d87b952eaa5b226cdbb6f9867a0395b43",
+   "date": "2026-08-30",
+   "edition": "morning",
+   "programme": "news",
+   "programme_order": 0,
+   "segment_order": null,
+   "region": "es-AR",
+   "region_label": "Argentina",
+   "title": "El noticiero de la mañana, domingo 30 de agosto",
+   "title_en": "The morning news, Sunday 30 August",
+   "headline_en": "The Trump oil pact hands Washington Venezuelan reserves",
+   "summary_en": [
+    "The Trump oil pact hands Washington Venezuelan reserves",
+    "The Casa Rosada courts the PRO with 2027 unsettled"
+   ]
+  },
+  {
+   "id": "es-AR-El deporte, domingo 30 de agosto",
+   "file": "podcast-daily-2026-08-30-morning-sport-es-AR.json",
+   "bytes": 4613,
+   "sha256": "b033a3fa2c4dfb368f09c92621dfd741b3a268f66ccb0ac10d5b1c4999156b8e",
+   "date": "2026-08-30",
+   "edition": "morning",
+   "programme": "sport",
+   "programme_order": 1,
+   "segment_order": null,
+   "region": "es-AR",
+   "region_label": "Argentina",
+   "title": "El deporte, domingo 30 de agosto",
+   "title_en": "Today's sport, Sunday 30 August",
+   "headline_en": "Los Leones play the Netherlands for third place",
+   "summary_en": [
+    "Los Leones play the Netherlands for third place",
+    "Julian Alvarez back in training as the window closes"
+   ]
+  },
+  {
+   "id": "es-AR-El pronóstico, domingo 30 de agosto",
+   "file": "podcast-daily-2026-08-30-morning-weather-es-AR.json",
+   "bytes": 4738,
+   "sha256": "d4c26137ee9df600448fce8fae22303732495f20923427947e84b43e134976b8",
+   "date": "2026-08-30",
+   "edition": "morning",
+   "programme": "weather",
+   "programme_order": 2,
+   "segment_order": null,
+   "region": "es-AR",
+   "region_label": "Argentina",
+   "title": "El pronóstico, domingo 30 de agosto",
+   "title_en": "Today's weather, Sunday 30 August",
+   "headline_en": "A dry day in Buenos Aires, up to seventeen degrees",
+   "summary_en": [
+    "A dry day in Buenos Aires, up to seventeen degrees",
+    "Cordoba faces a seventy-three per cent chance of rain"
+   ]
+  },
+  {
+   "id": "es-AR-El noticiero de la mañana, sábado 29 de agosto",
+   "file": "podcast-daily-2026-08-29-morning-news-es-AR.json",
+   "bytes": 7797,
+   "sha256": "4e80d46473a6d5099820f65d1b9fedc3fb125c52aa9438e8a1552a2c19dba350",
+   "date": "2026-08-29",
+   "edition": "morning",
+   "programme": "news",
+   "programme_order": 0,
+   "segment_order": null,
+   "region": "es-AR",
+   "region_label": "Argentina",
+   "title": "El noticiero de la mañana, sábado 29 de agosto",
+   "title_en": "The morning news, Saturday 29 August",
+   "headline_en": "A glacier collapse caused the disaster in Nepal",
+   "summary_en": [
+    "A glacier collapse caused the disaster in Nepal",
+    "The unions reject the employers' minimum wage offer",
+    "Medellin is fighting four forest fires at once"
+   ]
+  },
+  {
+   "id": "es-AR-El pronóstico, sábado 29 de agosto",
+   "file": "podcast-daily-2026-08-29-morning-weather-es-AR.json",
+   "bytes": 4565,
+   "sha256": "8fe9ca9afe0a07f7614729da20429c871142f609bbe1d3bbe207f459a6f0ce66",
+   "date": "2026-08-29",
+   "edition": "morning",
+   "programme": "weather",
+   "programme_order": 2,
+   "segment_order": null,
+   "region": "es-AR",
+   "region_label": "Argentina",
+   "title": "El pronóstico, sábado 29 de agosto",
+   "title_en": "Today's weather, Saturday 29 August",
+   "headline_en": "Previsión para Córdoba, sábado 2026-08-29",
+   "summary_en": [
+    "Previsión para Córdoba, sábado 2026-08-29",
+    "Previsión para Mendoza, sábado 2026-08-29"
+   ]
+  },
+  {
+   "id": "es-AR-El pronóstico, viernes 28 de agosto",
+   "file": "podcast-daily-2026-08-28-morning-weather-es-AR.json",
+   "bytes": 4470,
+   "sha256": "a1a2c03e007fd1709c37e4f276cec9eb24cc8e6f53b24e993819d03ba755bd35",
+   "date": "2026-08-28",
+   "edition": "morning",
+   "programme": "weather",
+   "programme_order": 2,
+   "segment_order": null,
+   "region": "es-AR",
+   "region_label": "Argentina",
+   "title": "El pronóstico, viernes 28 de agosto",
+   "title_en": "Today's weather, Friday 28 August",
+   "headline_en": "Previsión para Buenos Aires, viernes 2026-08-28",
+   "summary_en": [
+    "Previsión para Buenos Aires, viernes 2026-08-28",
+    "Previsión para Córdoba, viernes 2026-08-28"
+   ]
+  },
+  {
+   "id": "es-AR-El noticiero de la mañana, jueves 27 de agosto",
+   "file": "podcast-daily-2026-08-27-morning-news-es-AR.json",
+   "bytes": 13282,
+   "sha256": "2db118a24a9bfc313a466000bdf8cd58d41ed6b0b3aaa8b5ac40d65e6dd0e6da",
+   "date": "2026-08-27",
+   "edition": "morning",
+   "programme": "news",
+   "programme_order": 0,
+   "segment_order": null,
+   "region": "es-AR",
+   "region_label": "Argentina",
+   "title": "El noticiero de la mañana, jueves 27 de agosto",
+   "title_en": "The morning news, Thursday 27 August",
+   "headline_en": "Landslides set off a devastating flood in northern Nepal",
+   "summary_en": [
+    "Landslides set off a devastating flood in northern Nepal",
+    "The Senate sits today on 67 judicial appointments",
+    "The Deputies pass the Central Bank charter reform at first reading"
+   ]
+  },
+  {
+   "id": "es-AR-El pronóstico, jueves 27 de agosto",
+   "file": "podcast-daily-2026-08-27-morning-weather-es-AR.json",
+   "bytes": 4861,
+   "sha256": "0654e56b6f3bb42078ea3c7bc31bc8352c76795ed267a09e2549f296bb546e3d",
+   "date": "2026-08-27",
+   "edition": "morning",
+   "programme": "weather",
+   "programme_order": 2,
+   "segment_order": null,
+   "region": "es-AR",
+   "region_label": "Argentina",
+   "title": "El pronóstico, jueves 27 de agosto",
+   "title_en": "Today's weather, Thursday 27 August",
+   "headline_en": "Previsión para Buenos Aires, jueves 2026-08-27",
+   "summary_en": [
+    "Previsión para Buenos Aires, jueves 2026-08-27",
+    "Previsión para Mendoza, jueves 2026-08-27"
+   ]
+  },
+  {
+   "id": "es-AR-El noticiero de la mañana, miércoles 26 de agosto",
+   "file": "podcast-daily-2026-08-26-morning-news-es-AR.json",
+   "bytes": 8648,
+   "sha256": "a79f63be4077c0928905181ba2ecbd9fcd0cce5c1f323539aaf1ad6320aead77",
+   "date": "2026-08-26",
+   "edition": "morning",
+   "programme": "news",
+   "programme_order": 0,
+   "segment_order": null,
+   "region": "es-AR",
+   "region_label": "Argentina",
+   "title": "El noticiero de la mañana, miércoles 26 de agosto",
+   "title_en": "The morning news, Wednesday 26 August",
+   "headline_en": "Babies die in a maternity fire at an Islamabad hospital",
+   "summary_en": [
+    "Babies die in a maternity fire at an Islamabad hospital",
+    "Deputies sit on the new Central Bank charter and Inocencia Fiscal II",
+    "Caputo sets out a mortgage credit plan before the Congress session"
+   ]
+  },
+  {
+   "id": "es-AR-El deporte, miércoles 26 de agosto",
+   "file": "podcast-daily-2026-08-26-morning-sport-es-AR.json",
+   "bytes": 4997,
+   "sha256": "a6220c258fbd29f82a518570d1ebea8776e105bb60b958fed420292a5454ca41",
+   "date": "2026-08-26",
+   "edition": "morning",
+   "programme": "sport",
+   "programme_order": 1,
+   "segment_order": null,
+   "region": "es-AR",
+   "region_label": "Argentina",
+   "title": "El deporte, miércoles 26 de agosto",
+   "title_en": "Today's sport, Wednesday 26 August",
+   "headline_en": "River host Independiente Santa Fe in the Copa Sudamericana",
+   "summary_en": [
+    "River host Independiente Santa Fe in the Copa Sudamericana",
+    "Julian Alvarez misses training as the transfer window closes"
+   ]
+  },
+  {
+   "id": "es-AR-El pronóstico, miércoles 26 de agosto",
+   "file": "podcast-daily-2026-08-26-morning-weather-es-AR.json",
+   "bytes": 4718,
+   "sha256": "6e485326fb2e7a2aa5084eacaf9f0f9a0f58f5f3f881eefd73354d18c7ab720a",
+   "date": "2026-08-26",
+   "edition": "morning",
+   "programme": "weather",
+   "programme_order": 2,
+   "segment_order": null,
+   "region": "es-AR",
+   "region_label": "Argentina",
+   "title": "El pronóstico, miércoles 26 de agosto",
+   "title_en": "Today's weather, Wednesday 26 August",
+   "headline_en": "Previsión para Buenos Aires, miércoles 2026-08-26",
+   "summary_en": [
+    "Previsión para Buenos Aires, miércoles 2026-08-26",
+    "Previsión para Mendoza, miércoles 2026-08-26"
+   ]
+  },
+  {
+   "id": "es-AR-El noticiero de la mañana, martes 25 de agosto",
+   "file": "podcast-daily-2026-08-25-morning-news-es-AR.json",
+   "bytes": 10542,
+   "sha256": "9c5fae16b75ba3e1cd65004782bdaac3ac1de58e8633266a5a94ff18a7a7f102",
+   "date": "2026-08-25",
+   "edition": "morning",
+   "programme": "news",
+   "programme_order": 0,
+   "segment_order": null,
+   "region": "es-AR",
+   "region_label": "Argentina",
+   "title": "El noticiero de la mañana, martes 25 de agosto",
+   "title_en": "The morning news, Tuesday 25 August",
+   "headline_en": "Bolivian prosecutors order 180 days' preventive detention for a former Milei adviser",
+   "summary_en": [
+    "Bolivian prosecutors order 180 days' preventive detention for a former Milei adviser",
+    "The government convenes its political table before a key week in Congress",
+    "Aeroparque closes for three days for runway works"
+   ]
+  },
+  {
+   "id": "es-AR-El pronóstico, martes 25 de agosto",
+   "file": "podcast-daily-2026-08-25-morning-weather-es-AR.json",
+   "bytes": 6794,
+   "sha256": "45cd205df6fa94d9146057b0a54aac29aaaae942916d353acb1d8d82bb305016",
+   "date": "2026-08-25",
+   "edition": "morning",
+   "programme": "weather",
+   "programme_order": 2,
+   "segment_order": null,
+   "region": "es-AR",
+   "region_label": "Argentina",
+   "title": "El pronóstico, martes 25 de agosto",
+   "title_en": "Today's weather, Tuesday 25 August",
+   "headline_en": "Orange and yellow warnings for snow, wind and rain across Argentina today",
+   "summary_en": [
+    "Orange and yellow warnings for snow, wind and rain across Argentina today",
+    "Previsión para Buenos Aires, martes 2026-08-25"
+   ]
+  }
+ ]
 }

@@ -3,5 +3,1400 @@
  "channel": "daily",
  "dialect": "es-ES",
  "base": "https://pshoben.github.io/podyglot-daily/",
- "episodes": []
+ "episodes": [
+  {
+   "id": "es-ES-El informativo de la mañana, lunes 5 de octubre",
+   "file": "podcast-daily-2026-10-05-morning-news-es-ES.json",
+   "bytes": 8791,
+   "sha256": "83af54b3ecaf67823eab0c52702958a5e9aa75d5adf13b23cdd163cab63eaded",
+   "date": "2026-10-05",
+   "edition": "morning",
+   "programme": "news",
+   "programme_order": 0,
+   "segment_order": null,
+   "region": "es-ES",
+   "region_label": "España",
+   "title": "El informativo de la mañana, lunes 5 de octubre",
+   "title_en": "The morning news, Monday 5 October",
+   "headline_en": "Brazil: Senator Flávio Bolsonaro beats President Lula da Silva in the first round, and the two meet again in a run-off on 25th October",
+   "summary_en": [
+    "Brazil: Senator Flávio Bolsonaro beats President Lula da Silva in the first round, and the two meet again in a run-off on 25th October",
+    "Spain's prime minister, Pedro Sánchez, calls an early general election for 29th November",
+    "Madrid's High Court refuses the Ayuso government's request for an immediate eviction of the Puerta del Sol housing protest camp"
+   ]
+  },
+  {
+   "id": "es-ES-Los deportes, lunes 5 de octubre",
+   "file": "podcast-daily-2026-10-05-morning-sport-es-ES.json",
+   "bytes": 4862,
+   "sha256": "055999d19cdf8310830b9df33f416d14f08aef0a3197278ee91e3c448807a18b",
+   "date": "2026-10-05",
+   "edition": "morning",
+   "programme": "sport",
+   "programme_order": 1,
+   "segment_order": null,
+   "region": "es-ES",
+   "region_label": "España",
+   "title": "Los deportes, lunes 5 de octubre",
+   "title_en": "Today's sport, Monday 5 October",
+   "headline_en": "Cycling: Ángel Arroyo, who revived Spanish enthusiasm for the Tour de France in the 1980s, has died aged 70",
+   "summary_en": [
+    "Cycling: Ángel Arroyo, who revived Spanish enthusiasm for the Tour de France in the 1980s, has died aged 70",
+    "Football: the Copa del Rey begins today with the draw for its first round"
+   ]
+  },
+  {
+   "id": "es-ES-El tiempo, lunes 5 de octubre",
+   "file": "podcast-daily-2026-10-05-morning-weather-es-ES.json",
+   "bytes": 4953,
+   "sha256": "1ae8829a511ad2df849221fa5e47fc022c8faa7b207a15e3d5fc9f21b269a004",
+   "date": "2026-10-05",
+   "edition": "morning",
+   "programme": "weather",
+   "programme_order": 2,
+   "segment_order": 0,
+   "region": "es-ES",
+   "region_label": "España",
+   "title": "El tiempo, lunes 5 de octubre",
+   "title_en": "Today's weather, Monday 5 October",
+   "headline_en": "AEMET orange warning today for rain and storms in parts of Toledo and Cáceres, from 5pm to the end of the day",
+   "summary_en": [
+    "AEMET orange warning today for rain and storms in parts of Toledo and Cáceres, from 5pm to the end of the day",
+    "Madrid region: AEMET yellow warning for rain and storms from 5pm until midnight"
+   ]
+  },
+  {
+   "id": "es-ES-El tiempo en Andalucía, lunes 5 de octubre",
+   "file": "podcast-daily-2026-10-05-morning-weather-andalucia-es-ES.json",
+   "bytes": 3540,
+   "sha256": "6e1c7471aca281748268046f189c5185c36db6c5bb30ba2eba51a0b42638e746",
+   "date": "2026-10-05",
+   "edition": "morning",
+   "programme": "weather-andalucia",
+   "programme_order": 3,
+   "segment_order": 1,
+   "region": "es-ES",
+   "region_label": "España",
+   "title": "El tiempo en Andalucía, lunes 5 de octubre",
+   "title_en": "Today's weather, Andalusia, Monday 5 October",
+   "headline_en": "Córdoba: 32 degrees and a 100 per cent chance of rain under a mostly cloudy sky, with a low of 17",
+   "summary_en": [
+    "Córdoba: 32 degrees and a 100 per cent chance of rain under a mostly cloudy sky, with a low of 17",
+    "Storms and broken cloud in Sevilla, a south-westerly at 35 km/h, a high of 32 and a low of 19"
+   ]
+  },
+  {
+   "id": "es-ES-El tiempo en Canarias, lunes 5 de octubre",
+   "file": "podcast-daily-2026-10-05-morning-weather-canarias-es-ES.json",
+   "bytes": 3663,
+   "sha256": "21ff0870271f432335ac3ffe8864807d42b7cac9134d458f6e905fa474d4b470",
+   "date": "2026-10-05",
+   "edition": "morning",
+   "programme": "weather-canarias",
+   "programme_order": 4,
+   "segment_order": 2,
+   "region": "es-ES",
+   "region_label": "España",
+   "title": "El tiempo en Canarias, lunes 5 de octubre",
+   "title_en": "Today's weather, Canary Islands, Monday 5 October",
+   "headline_en": "Las Palmas de Gran Canaria: cloudy with light rain, an 80 per cent chance of rain, a high of 27 and a low of 23",
+   "summary_en": [
+    "Las Palmas de Gran Canaria: cloudy with light rain, an 80 per cent chance of rain, a high of 27 and a low of 23",
+    "Broken cloud over Santa Cruz de Tenerife, a 45 per cent chance of rain, and temperatures from 22 to 28"
+   ]
+  },
+  {
+   "id": "es-ES-El informativo de la mañana, martes 22 de septiembre",
+   "file": "podcast-daily-2026-09-22-morning-news-es-ES.json",
+   "bytes": 9128,
+   "sha256": "bd57ad45795da93e29a10e848912ba8df96a92e5d3bfdb60f63cfef1fa77beef",
+   "date": "2026-09-22",
+   "edition": "morning",
+   "programme": "news",
+   "programme_order": 0,
+   "segment_order": null,
+   "region": "es-ES",
+   "region_label": "España",
+   "title": "El informativo de la mañana, martes 22 de septiembre",
+   "title_en": "The morning news, Tuesday 22 September",
+   "headline_en": "Washington, Copenhagen and Nuuk sign the Greenland security pact, opening two more American bases on the island",
+   "summary_en": [
+    "Washington, Copenhagen and Nuuk sign the Greenland security pact, opening two more American bases on the island",
+    "Sánchez says Morocco's border control failed at Ceuta and that Spain has asked Rabat for answers",
+    "The Constitutional Court majority rejects the draft ruling against amnestying the procés leaders' embezzlement"
+   ]
+  },
+  {
+   "id": "es-ES-Los deportes, martes 22 de septiembre",
+   "file": "podcast-daily-2026-09-22-morning-sport-es-ES.json",
+   "bytes": 5538,
+   "sha256": "5f1ae83a971ce17a3960a5f67adb827c8c30103c94e4e006968fcf35971ba782",
+   "date": "2026-09-22",
+   "edition": "morning",
+   "programme": "sport",
+   "programme_order": 1,
+   "segment_order": null,
+   "region": "es-ES",
+   "region_label": "España",
+   "title": "Los deportes, martes 22 de septiembre",
+   "title_en": "Today's sport, Tuesday 22 September",
+   "headline_en": "The Spain squad reassembles at Las Rozas for the international break, and the crowds queue from morning",
+   "summary_en": [
+    "The Spain squad reassembles at Las Rozas for the international break, and the crowds queue from morning",
+    "LaLiga president Tebas and Real Madrid trade statements over the club's refereeing complaints"
+   ]
+  },
+  {
+   "id": "es-ES-El tiempo, martes 22 de septiembre",
+   "file": "podcast-daily-2026-09-22-morning-weather-es-ES.json",
+   "bytes": 4659,
+   "sha256": "cc6d411268bfb5b148adcf1195fd7eccfba9a7157eb665f9432c638844bb80a3",
+   "date": "2026-09-22",
+   "edition": "morning",
+   "programme": "weather",
+   "programme_order": 2,
+   "segment_order": 0,
+   "region": "es-ES",
+   "region_label": "España",
+   "title": "El tiempo, martes 22 de septiembre",
+   "title_en": "Today's weather, Tuesday 22 September",
+   "headline_en": "Madrid: a mostly clear sky and a light north-easterly, 33 degrees and a low of 19",
+   "summary_en": [
+    "Madrid: a mostly clear sky and a light north-easterly, 33 degrees and a low of 19",
+    "Barcelona: a clear sky and a southerly at 15 kilometres an hour, 29 degrees and a low of 21"
+   ]
+  },
+  {
+   "id": "es-ES-El tiempo en Andalucía, martes 22 de septiembre",
+   "file": "podcast-daily-2026-09-22-morning-weather-andalucia-es-ES.json",
+   "bytes": 3953,
+   "sha256": "5f491dafc288620c5c38ea522666463492259ad9148c23a1a0970315a9149a07",
+   "date": "2026-09-22",
+   "edition": "morning",
+   "programme": "weather-andalucia",
+   "programme_order": 3,
+   "segment_order": 1,
+   "region": "es-ES",
+   "region_label": "España",
+   "title": "El tiempo en Andalucía, martes 22 de septiembre",
+   "title_en": "Today's weather, Andalusia, Tuesday 22 September",
+   "headline_en": "Córdoba: high cloud from midday and no rain, 37 degrees and a low of 16",
+   "summary_en": [
+    "Córdoba: high cloud from midday and no rain, 37 degrees and a low of 16",
+    "Sevilla: high cloud and a light north-easterly, 36 degrees and a low of 19"
+   ]
+  },
+  {
+   "id": "es-ES-El tiempo en Canarias, martes 22 de septiembre",
+   "file": "podcast-daily-2026-09-22-morning-weather-canarias-es-ES.json",
+   "bytes": 4651,
+   "sha256": "597f52b924f3ca7195f342bdd34f4efaf41f1e572242db76967bf5a2a5a7cabe",
+   "date": "2026-09-22",
+   "edition": "morning",
+   "programme": "weather-canarias",
+   "programme_order": 4,
+   "segment_order": 2,
+   "region": "es-ES",
+   "region_label": "España",
+   "title": "El tiempo en Canarias, martes 22 de septiembre",
+   "title_en": "Today's weather, Canary Islands, Tuesday 22 September",
+   "headline_en": "AEMET has a yellow high-temperature warning in force today on Fuerteventura and across eastern, southern and western Gran Canaria",
+   "summary_en": [
+    "AEMET has a yellow high-temperature warning in force today on Fuerteventura and across eastern, southern and western Gran Canaria",
+    "Las Palmas de Gran Canaria: cloudy spells, a northerly at 25 kilometres an hour, 28 degrees and a low of 24"
+   ]
+  },
+  {
+   "id": "es-ES-El informativo de la mañana, lunes 21 de septiembre",
+   "file": "podcast-daily-2026-09-21-morning-news-es-ES.json",
+   "bytes": 9906,
+   "sha256": "7f94126af6ddbe4b9d7e41a5d65b4c520046edbbf597751a5827a17e7678b107",
+   "date": "2026-09-21",
+   "edition": "morning",
+   "programme": "news",
+   "programme_order": 0,
+   "segment_order": null,
+   "region": "es-ES",
+   "region_label": "España",
+   "title": "El informativo de la mañana, lunes 21 de septiembre",
+   "title_en": "The morning news, Monday 21 September",
+   "headline_en": "Chancellor Merz's CDU falls out of a German regional parliament for the first time",
+   "summary_en": [
+    "Chancellor Merz's CDU falls out of a German regional parliament for the first time",
+    "A crowd waiting for an aid group at the port of Ceuta wrecks the car of Ceuta deputy Julia Ferreras",
+    "Former Valencian president Carlos Mazón answers the Congress flood committee again at eleven this morning"
+   ]
+  },
+  {
+   "id": "es-ES-El tiempo, lunes 21 de septiembre",
+   "file": "podcast-daily-2026-09-21-morning-weather-es-ES.json",
+   "bytes": 5221,
+   "sha256": "4658304c291763cdb54c0a4a280b00126df766fa6d140c90ca907b84eca54dfd",
+   "date": "2026-09-21",
+   "edition": "morning",
+   "programme": "weather",
+   "programme_order": 2,
+   "segment_order": 0,
+   "region": "es-ES",
+   "region_label": "España",
+   "title": "El tiempo, lunes 21 de septiembre",
+   "title_en": "Today's weather, Monday 21 September",
+   "headline_en": "AEMET keeps a yellow high-temperature warning in force in Galicia and Catalonia from one until seven this afternoon",
+   "summary_en": [
+    "AEMET keeps a yellow high-temperature warning in force in Galicia and Catalonia from one until seven this afternoon",
+    "Madrid: a clear sky and a southerly at 5 kilometres an hour, 32 degrees and a low of 18"
+   ]
+  },
+  {
+   "id": "es-ES-El tiempo en Andalucía, lunes 21 de septiembre",
+   "file": "podcast-daily-2026-09-21-morning-weather-andalucia-es-ES.json",
+   "bytes": 3904,
+   "sha256": "f6fa7342d8b18b430f6a4bce56c334fe43a7355195c5fe1da04b074396430ed3",
+   "date": "2026-09-21",
+   "edition": "morning",
+   "programme": "weather-andalucia",
+   "programme_order": 3,
+   "segment_order": 1,
+   "region": "es-ES",
+   "region_label": "España",
+   "title": "El tiempo en Andalucía, lunes 21 de septiembre",
+   "title_en": "Today's weather, Andalusia, Monday 21 September",
+   "headline_en": "Córdoba: a clear sky all day, 35 degrees and a low of 16",
+   "summary_en": [
+    "Córdoba: a clear sky all day, 35 degrees and a low of 16",
+    "Sevilla: a mostly clear sky, 35 degrees and a low of 21"
+   ]
+  },
+  {
+   "id": "es-ES-El tiempo en Canarias, lunes 21 de septiembre",
+   "file": "podcast-daily-2026-09-21-morning-weather-canarias-es-ES.json",
+   "bytes": 3703,
+   "sha256": "6f81cc27c5c435e607fecf3a36d46b7a99c70d6c7c6a61183b4e458ae95d1e7d",
+   "date": "2026-09-21",
+   "edition": "morning",
+   "programme": "weather-canarias",
+   "programme_order": 4,
+   "segment_order": 2,
+   "region": "es-ES",
+   "region_label": "España",
+   "title": "El tiempo en Canarias, lunes 21 de septiembre",
+   "title_en": "Today's weather, Canary Islands, Monday 21 September",
+   "headline_en": "Las Palmas de Gran Canaria: high cloud and a northerly rising from 15 to 20 kilometres an hour, 27 degrees and a low of 22",
+   "summary_en": [
+    "Las Palmas de Gran Canaria: high cloud and a northerly rising from 15 to 20 kilometres an hour, 27 degrees and a low of 22",
+    "Santa Cruz de Tenerife: high cloud and an easterly at 20 kilometres an hour, 31 degrees and a low of 22"
+   ]
+  },
+  {
+   "id": "es-ES-El informativo de la mañana, domingo 20 de septiembre",
+   "file": "podcast-daily-2026-09-20-morning-news-es-ES.json",
+   "bytes": 9412,
+   "sha256": "6513ea48fb839c83931ac50f96b24cbb78673c655c785e46b9154ea2d98ca9f0",
+   "date": "2026-09-20",
+   "edition": "morning",
+   "programme": "news",
+   "programme_order": 0,
+   "segment_order": null,
+   "region": "es-ES",
+   "region_label": "España",
+   "title": "El informativo de la mañana, domingo 20 de septiembre",
+   "title_en": "The morning news, Sunday 20 September",
+   "headline_en": "Ukraine launches a big drone offensive on Moscow on the final day of Russia's elections",
+   "summary_en": [
+    "Ukraine launches a big drone offensive on Moscow on the final day of Russia's elections",
+    "A woman dies and eighteen are hurt in a fire at the Padre Menni psychiatric clinic in Pamplona, and a resident is arrested",
+    "eldiario.es counts at least two dead and around twenty hurt, several of them minors, in the drone attacks on Moscow"
+   ]
+  },
+  {
+   "id": "es-ES-Los deportes, domingo 20 de septiembre",
+   "file": "podcast-daily-2026-09-20-morning-sport-es-ES.json",
+   "bytes": 4424,
+   "sha256": "526ef67272d55a7a9871104bddec00786e77f9d0870ea0cf65cee5fdf7dda173",
+   "date": "2026-09-20",
+   "edition": "morning",
+   "programme": "sport",
+   "programme_order": 1,
+   "segment_order": null,
+   "region": "es-ES",
+   "region_label": "España",
+   "title": "Los deportes, domingo 20 de septiembre",
+   "title_en": "Today's sport, Sunday 20 September",
+   "headline_en": "Football: Atlético de Madrid host Real Madrid at the Metropolitano at a quarter past four this afternoon",
+   "summary_en": [
+    "Football: Atlético de Madrid host Real Madrid at the Metropolitano at a quarter past four this afternoon",
+    "Diego Simeone and José Mourinho meet again in the Madrid football derby, twelve years on"
+   ]
+  },
+  {
+   "id": "es-ES-El tiempo, domingo 20 de septiembre",
+   "file": "podcast-daily-2026-09-20-morning-weather-es-ES.json",
+   "bytes": 5092,
+   "sha256": "054bd0320670336123396c231645ef563d171904c14a231cd4e27ec029d2bd43",
+   "date": "2026-09-20",
+   "edition": "morning",
+   "programme": "weather",
+   "programme_order": 2,
+   "segment_order": 0,
+   "region": "es-ES",
+   "region_label": "España",
+   "title": "El tiempo, domingo 20 de septiembre",
+   "title_en": "Today's weather, Sunday 20 September",
+   "headline_en": "Madrid holds at 30 degrees under a clear sky, with a low of 18",
+   "summary_en": [
+    "Madrid holds at 30 degrees under a clear sky, with a low of 18",
+    "Barcelona spends the day between 18 and 28 degrees, with an easterly at 10 kilometres an hour"
+   ]
+  },
+  {
+   "id": "es-ES-El tiempo en Andalucía, domingo 20 de septiembre",
+   "file": "podcast-daily-2026-09-20-morning-weather-andalucia-es-ES.json",
+   "bytes": 3983,
+   "sha256": "c4043d332eff907cc3002a636352cb7da97257b05d9f32cf0004aaba6148c7b4",
+   "date": "2026-09-20",
+   "edition": "morning",
+   "programme": "weather-andalucia",
+   "programme_order": 3,
+   "segment_order": 1,
+   "region": "es-ES",
+   "region_label": "España",
+   "title": "El tiempo en Andalucía, domingo 20 de septiembre",
+   "title_en": "Today's weather, Andalusia, Sunday 20 September",
+   "headline_en": "AEMET yellow wind warning for the Cádiz countryside, the Cádiz coast and the Strait from eleven this morning",
+   "summary_en": [
+    "AEMET yellow wind warning for the Cádiz countryside, the Cádiz coast and the Strait from eleven this morning",
+    "A yellow AEMET coastal warning covers the Cádiz coast and the Strait"
+   ]
+  },
+  {
+   "id": "es-ES-El tiempo en Canarias, domingo 20 de septiembre",
+   "file": "podcast-daily-2026-09-20-morning-weather-canarias-es-ES.json",
+   "bytes": 3716,
+   "sha256": "bfc9905554d58353b00091aca5aebc1c7cae9b275fa5c922e5249c68a5ea5d41",
+   "date": "2026-09-20",
+   "edition": "morning",
+   "programme": "weather-canarias",
+   "programme_order": 4,
+   "segment_order": 2,
+   "region": "es-ES",
+   "region_label": "España",
+   "title": "El tiempo en Canarias, domingo 20 de septiembre",
+   "title_en": "Today's weather, Canary Islands, Sunday 20 September",
+   "headline_en": "Las Palmas de Gran Canaria, in the Canaries: broken cloud, a north-easterly at 15 kilometres an hour and a high of 27",
+   "summary_en": [
+    "Las Palmas de Gran Canaria, in the Canaries: broken cloud, a north-easterly at 15 kilometres an hour and a high of 27",
+    "Santa Cruz de Tenerife holds between 22 and 27 degrees, with an easterly and an ultraviolet index of 8"
+   ]
+  },
+  {
+   "id": "es-ES-El informativo de la mañana, martes 15 de septiembre",
+   "file": "podcast-daily-2026-09-15-morning-news-es-ES.json",
+   "bytes": 9250,
+   "sha256": "eb6597fab9be8b2113261627a1e2322000909fb269d2427aea50390f208195b8",
+   "date": "2026-09-15",
+   "edition": "morning",
+   "programme": "news",
+   "programme_order": 0,
+   "segment_order": null,
+   "region": "es-ES",
+   "region_label": "España",
+   "title": "El informativo de la mañana, martes 15 de septiembre",
+   "title_en": "The morning news, Tuesday 15 September",
+   "headline_en": "Nationalist leaders of Scotland, Wales and Northern Ireland seal a pact to push for independence from the UK",
+   "summary_en": [
+    "Nationalist leaders of Scotland, Wales and Northern Ireland seal a pact to push for independence from the UK",
+    "Spain's Sumar takes no stand on the primaries Podemos has proposed for the alternative left",
+    "A Fundación BBVA study finds Spaniards see ever more similarities between animals and people"
+   ]
+  },
+  {
+   "id": "es-ES-Los deportes, martes 15 de septiembre",
+   "file": "podcast-daily-2026-09-15-morning-sport-es-ES.json",
+   "bytes": 3980,
+   "sha256": "322e298003a23601e9bff44f77873b55fc0708908c2a87652df0805d699f091b",
+   "date": "2026-09-15",
+   "edition": "morning",
+   "programme": "sport",
+   "programme_order": 1,
+   "segment_order": null,
+   "region": "es-ES",
+   "region_label": "España",
+   "title": "Los deportes, martes 15 de septiembre",
+   "title_en": "Today's sport, Tuesday 15 September",
+   "headline_en": "Football: Alavés host Valencia and Elche host Real Madrid in LaLiga tonight",
+   "summary_en": [
+    "Football: Alavés host Valencia and Elche host Real Madrid in LaLiga tonight",
+    "Football: reserve-team coach Óscar Sánchez takes Valencia to Alavés as interim manager"
+   ]
+  },
+  {
+   "id": "es-ES-El tiempo, martes 15 de septiembre",
+   "file": "podcast-daily-2026-09-15-morning-weather-es-ES.json",
+   "bytes": 5517,
+   "sha256": "06ffffc91b7805c144370bf2622513ca9e682a8516d8be26d1da27ce51a868ad",
+   "date": "2026-09-15",
+   "edition": "morning",
+   "programme": "weather",
+   "programme_order": 2,
+   "segment_order": 0,
+   "region": "es-ES",
+   "region_label": "España",
+   "title": "El tiempo, martes 15 de septiembre",
+   "title_en": "Today's weather, Tuesday 15 September",
+   "headline_en": "AEMET has a yellow heat warning out across the Madrid region through the middle of the day",
+   "summary_en": [
+    "AEMET has a yellow heat warning out across the Madrid region through the middle of the day",
+    "Yellow heat warnings also out in Extremadura, Aragón, Catalonia, Castilla y León and Castilla-La Mancha, among other regions"
+   ]
+  },
+  {
+   "id": "es-ES-El tiempo en Andalucía, martes 15 de septiembre",
+   "file": "podcast-daily-2026-09-15-morning-weather-andalucia-es-ES.json",
+   "bytes": 3477,
+   "sha256": "7f036dd66769ad9a2eab83dc0ed7b2a5fd9ac178e72d43357dc6c822076e3c59",
+   "date": "2026-09-15",
+   "edition": "morning",
+   "programme": "weather-andalucia",
+   "programme_order": 3,
+   "segment_order": 1,
+   "region": "es-ES",
+   "region_label": "España",
+   "title": "El tiempo en Andalucía, martes 15 de septiembre",
+   "title_en": "Today's weather, Andalusia, Tuesday 15 September",
+   "headline_en": "AEMET yellow heat warning for the Córdoba and Sevilla countryside and Andévalo y Condado, 1pm to 9pm",
+   "summary_en": [
+    "AEMET yellow heat warning for the Córdoba and Sevilla countryside and Andévalo y Condado, 1pm to 9pm",
+    "Córdoba hits 39 degrees under a clear sky, low 18"
+   ]
+  },
+  {
+   "id": "es-ES-El tiempo en Canarias, martes 15 de septiembre",
+   "file": "podcast-daily-2026-09-15-morning-weather-canarias-es-ES.json",
+   "bytes": 3632,
+   "sha256": "af019d805ef3967755e9a5a085da4edd392a5a33669f1d7863cefdfa1d161b99",
+   "date": "2026-09-15",
+   "edition": "morning",
+   "programme": "weather-canarias",
+   "programme_order": 4,
+   "segment_order": 2,
+   "region": "es-ES",
+   "region_label": "España",
+   "title": "El tiempo en Canarias, martes 15 de septiembre",
+   "title_en": "Today's weather, Canary Islands, Tuesday 15 September",
+   "headline_en": "Northerly up to 25 km/h in Las Palmas de Gran Canaria, clear, 25 to 29 degrees",
+   "summary_en": [
+    "Northerly up to 25 km/h in Las Palmas de Gran Canaria, clear, 25 to 29 degrees",
+    "Santa Cruz de Tenerife: clear, high 35, low 26, UV index 9"
+   ]
+  },
+  {
+   "id": "es-ES-El informativo de la mañana, lunes 14 de septiembre",
+   "file": "podcast-daily-2026-09-14-morning-news-es-ES.json",
+   "bytes": 10368,
+   "sha256": "ae485ac4a649a2808cc7763b4ada214caacd154942ff2e2ba9a1fb742d99b9f4",
+   "date": "2026-09-14",
+   "edition": "morning",
+   "programme": "news",
+   "programme_order": 0,
+   "segment_order": null,
+   "region": "es-ES",
+   "region_label": "España",
+   "title": "El informativo de la mañana, lunes 14 de septiembre",
+   "title_en": "The morning news, Monday 14 September",
+   "headline_en": "Sweden's Social Democrats win and the left bloc takes the narrowest of majorities",
+   "summary_en": [
+    "Sweden's Social Democrats win and the left bloc takes the narrowest of majorities",
+    "A Spanish exchange student is murdered in the Mexican state of Morelos",
+    "The Sweden Democrats slip back and are overtaken by the conservatives"
+   ]
+  },
+  {
+   "id": "es-ES-Los deportes, lunes 14 de septiembre",
+   "file": "podcast-daily-2026-09-14-morning-sport-es-ES.json",
+   "bytes": 4646,
+   "sha256": "7bd1f206d99b17bcbb899142e8d5f9584bf63f9f3d17c48d9b957ce59a2dd9fb",
+   "date": "2026-09-14",
+   "edition": "morning",
+   "programme": "sport",
+   "programme_order": 1,
+   "segment_order": null,
+   "region": "es-ES",
+   "region_label": "España",
+   "title": "Los deportes, lunes 14 de septiembre",
+   "title_en": "Today's sport, Monday 14 September",
+   "headline_en": "Villarreal host Real Betis at La Ceramica",
+   "summary_en": [
+    "Villarreal host Real Betis at La Ceramica",
+    "Valencia dismiss their coach and their football chief executive"
+   ]
+  },
+  {
+   "id": "es-ES-El tiempo, lunes 14 de septiembre",
+   "file": "podcast-daily-2026-09-14-morning-weather-es-ES.json",
+   "bytes": 5858,
+   "sha256": "fe39d4d791c9a129565d8b1997047e90d7a54a8dc894114b2359042305c69b53",
+   "date": "2026-09-14",
+   "edition": "morning",
+   "programme": "weather",
+   "programme_order": 2,
+   "segment_order": 0,
+   "region": "es-ES",
+   "region_label": "España",
+   "title": "El tiempo, lunes 14 de septiembre",
+   "title_en": "Today's weather, Monday 14 September",
+   "headline_en": "AEMET has yellow heat warnings out across the north of the peninsula",
+   "summary_en": [
+    "AEMET has yellow heat warnings out across the north of the peninsula",
+    "Yellow heat warnings also cover Extremadura and the Emporda in Girona"
+   ]
+  },
+  {
+   "id": "es-ES-El tiempo en Andalucía, lunes 14 de septiembre",
+   "file": "podcast-daily-2026-09-14-morning-weather-andalucia-es-ES.json",
+   "bytes": 4651,
+   "sha256": "ee590dde8cfe25ec0ffb04ec4a9d0f125e2b64c659fbe1b4bb4ad945c232d7b1",
+   "date": "2026-09-14",
+   "edition": "morning",
+   "programme": "weather-andalucia",
+   "programme_order": 3,
+   "segment_order": 1,
+   "region": "es-ES",
+   "region_label": "España",
+   "title": "El tiempo en Andalucía, lunes 14 de septiembre",
+   "title_en": "Today's weather, Andalusia, Monday 14 September",
+   "headline_en": "Monday AEMET forecast for Sevilla, 14th September",
+   "summary_en": [
+    "Monday AEMET forecast for Sevilla, 14th September",
+    "Monday AEMET forecast for Córdoba, 14th September"
+   ]
+  },
+  {
+   "id": "es-ES-El tiempo en Canarias, lunes 14 de septiembre",
+   "file": "podcast-daily-2026-09-14-morning-weather-canarias-es-ES.json",
+   "bytes": 5200,
+   "sha256": "42b02b01497de13624121c4567abd5d3928afee8fc5940644281b48853f44360",
+   "date": "2026-09-14",
+   "edition": "morning",
+   "programme": "weather-canarias",
+   "programme_order": 4,
+   "segment_order": 2,
+   "region": "es-ES",
+   "region_label": "España",
+   "title": "El tiempo en Canarias, lunes 14 de septiembre",
+   "title_en": "Today's weather, Canary Islands, Monday 14 September",
+   "headline_en": "Yellow heat warnings cover Gran Canaria and Tenerife through the middle of the day",
+   "summary_en": [
+    "Yellow heat warnings cover Gran Canaria and Tenerife through the middle of the day",
+    "A yellow warning for suspended dust covers Lanzarote and Fuerteventura"
+   ]
+  },
+  {
+   "id": "es-ES-El informativo de la mañana, domingo 13 de septiembre",
+   "file": "podcast-daily-2026-09-13-morning-news-es-ES.json",
+   "bytes": 7155,
+   "sha256": "491ad0f6bdfe351f7df13aeb7669d35d91b3d60757eafeeeb5480bfe326839bd",
+   "date": "2026-09-13",
+   "edition": "morning",
+   "programme": "news",
+   "programme_order": 0,
+   "segment_order": null,
+   "region": "es-ES",
+   "region_label": "España",
+   "title": "El informativo de la mañana, domingo 13 de septiembre",
+   "title_en": "The morning news, Sunday 13 September",
+   "headline_en": "Rybakina takes the US Open and the world number one place",
+   "summary_en": [
+    "Rybakina takes the US Open and the world number one place",
+    "Eight hundred and sixty-four migrants are moved to new reception places in Ceuta",
+    "The government has opened more than eight hundred new reception places"
+   ]
+  },
+  {
+   "id": "es-ES-Los deportes, domingo 13 de septiembre",
+   "file": "podcast-daily-2026-09-13-morning-sport-es-ES.json",
+   "bytes": 3893,
+   "sha256": "aa553f7ad5eee67073234271210591076085468c046918752419ac62fe0dbe31",
+   "date": "2026-09-13",
+   "edition": "morning",
+   "programme": "sport",
+   "programme_order": 1,
+   "segment_order": null,
+   "region": "es-ES",
+   "region_label": "España",
+   "title": "Los deportes, domingo 13 de septiembre",
+   "title_en": "Today's sport, Sunday 13 September",
+   "headline_en": "Celta host Malaga at Balaidos",
+   "summary_en": [
+    "Celta host Malaga at Balaidos",
+    "Deportivo visit Getafe at half past six"
+   ]
+  },
+  {
+   "id": "es-ES-El tiempo, domingo 13 de septiembre",
+   "file": "podcast-daily-2026-09-13-morning-weather-es-ES.json",
+   "bytes": 5248,
+   "sha256": "706b76cd13b49c29fe8dd6cbe065aee79ab9231f64363d33e60cedec9f2fec5e",
+   "date": "2026-09-13",
+   "edition": "morning",
+   "programme": "weather",
+   "programme_order": 2,
+   "segment_order": 0,
+   "region": "es-ES",
+   "region_label": "España",
+   "title": "El tiempo, domingo 13 de septiembre",
+   "title_en": "Today's weather, Sunday 13 September",
+   "headline_en": "AEMET has yellow warnings out for high temperatures in the north-west and the west",
+   "summary_en": [
+    "AEMET has yellow warnings out for high temperatures in the north-west and the west",
+    "Yellow wind warnings cover the Cadiz coast and the Strait"
+   ]
+  },
+  {
+   "id": "es-ES-El tiempo en Andalucía, domingo 13 de septiembre",
+   "file": "podcast-daily-2026-09-13-morning-weather-andalucia-es-ES.json",
+   "bytes": 3652,
+   "sha256": "145e6e11aef8663a199bac08022158bb3cb650d77c015702eb3569177d3dfe3c",
+   "date": "2026-09-13",
+   "edition": "morning",
+   "programme": "weather-andalucia",
+   "programme_order": 3,
+   "segment_order": 1,
+   "region": "es-ES",
+   "region_label": "España",
+   "title": "El tiempo en Andalucía, domingo 13 de septiembre",
+   "title_en": "Today's weather, Andalusia, Sunday 13 September",
+   "headline_en": "Sunday AEMET forecast for Sevilla, 13th September",
+   "summary_en": [
+    "Sunday AEMET forecast for Sevilla, 13th September",
+    "Sunday AEMET forecast for Córdoba, 13th September"
+   ]
+  },
+  {
+   "id": "es-ES-El tiempo en Canarias, domingo 13 de septiembre",
+   "file": "podcast-daily-2026-09-13-morning-weather-canarias-es-ES.json",
+   "bytes": 3687,
+   "sha256": "5f2cbfbdd1311765f7970e7e66db13bbdcffcb4f0c941a45f12fafefd009126e",
+   "date": "2026-09-13",
+   "edition": "morning",
+   "programme": "weather-canarias",
+   "programme_order": 4,
+   "segment_order": 2,
+   "region": "es-ES",
+   "region_label": "España",
+   "title": "El tiempo en Canarias, domingo 13 de septiembre",
+   "title_en": "Today's weather, Canary Islands, Sunday 13 September",
+   "headline_en": "Sunday AEMET forecast for Las Palmas de Gran Canaria, 13th September",
+   "summary_en": [
+    "Sunday AEMET forecast for Las Palmas de Gran Canaria, 13th September",
+    "Sunday AEMET forecast for Santa Cruz de Tenerife, 13th September"
+   ]
+  },
+  {
+   "id": "es-ES-El informativo de la mañana, miércoles 9 de septiembre",
+   "file": "podcast-daily-2026-09-09-morning-news-es-ES.json",
+   "bytes": 11494,
+   "sha256": "b2c14e5d78c4aef110ebf64aadf73ccc037dddc7f078db0656cf50b367c0d53f",
+   "date": "2026-09-09",
+   "edition": "morning",
+   "programme": "news",
+   "programme_order": 0,
+   "segment_order": null,
+   "region": "es-ES",
+   "region_label": "España",
+   "title": "El informativo de la mañana, miércoles 9 de septiembre",
+   "title_en": "The morning news, Wednesday 9 September",
+   "headline_en": "Washington says it destroyed five Iranian tankers as the two sides trade fresh attacks",
+   "summary_en": [
+    "Washington says it destroyed five Iranian tankers as the two sides trade fresh attacks",
+    "Spain records its worst PISA marks since the study began, in every subject",
+    "In PISA the best-off pupils fall furthest, and a twenty point gap opens between native and foreign students"
+   ]
+  },
+  {
+   "id": "es-ES-Los deportes, miércoles 9 de septiembre",
+   "file": "podcast-daily-2026-09-09-morning-sport-es-ES.json",
+   "bytes": 5212,
+   "sha256": "1ef8c45716a3319e0c814666fbb39a1cfd07bd9a7c289bac7e03f90385797c10",
+   "date": "2026-09-09",
+   "edition": "morning",
+   "programme": "sport",
+   "programme_order": 1,
+   "segment_order": null,
+   "region": "es-ES",
+   "region_label": "España",
+   "title": "Los deportes, miércoles 9 de septiembre",
+   "title_en": "Today's sport, Wednesday 9 September",
+   "headline_en": "Football: Barcelona begin the Champions League at home to Feyenoord at the Spotify Camp Nou",
+   "summary_en": [
+    "Football: Barcelona begin the Champions League at home to Feyenoord at the Spotify Camp Nou",
+    "Football: Atletico de Madrid open the Champions League at Anfield against Iraola's Liverpool"
+   ]
+  },
+  {
+   "id": "es-ES-El tiempo, miércoles 9 de septiembre",
+   "file": "podcast-daily-2026-09-09-morning-weather-es-ES.json",
+   "bytes": 8348,
+   "sha256": "fb573b5fed08be4b187157c125b39155e7376f007782f5da6f01aea96464e2ad",
+   "date": "2026-09-09",
+   "edition": "morning",
+   "programme": "weather",
+   "programme_order": 2,
+   "segment_order": 0,
+   "region": "es-ES",
+   "region_label": "España",
+   "title": "El tiempo, miércoles 9 de septiembre",
+   "title_en": "Today's weather, Wednesday 9 September",
+   "headline_en": "AEMET warns of a potentially very adverse day on the Mediterranean, with orange warnings in four regions",
+   "summary_en": [
+    "AEMET warns of a potentially very adverse day on the Mediterranean, with orange warnings in four regions",
+    "Wednesday AEMET forecast for Barcelona, 9th September"
+   ]
+  },
+  {
+   "id": "es-ES-El tiempo en Andalucía, miércoles 9 de septiembre",
+   "file": "podcast-daily-2026-09-09-morning-weather-andalucia-es-ES.json",
+   "bytes": 4742,
+   "sha256": "dc7eab69a0e89a9f39c948e5db0cc3c6053f91cc1e85f7db62d40d1eb6c62f14",
+   "date": "2026-09-09",
+   "edition": "morning",
+   "programme": "weather-andalucia",
+   "programme_order": 3,
+   "segment_order": 1,
+   "region": "es-ES",
+   "region_label": "España",
+   "title": "El tiempo en Andalucía, miércoles 9 de septiembre",
+   "title_en": "Today's weather, Andalusia, Wednesday 9 September",
+   "headline_en": "Wednesday AEMET forecast for Sevilla, 9th September",
+   "summary_en": [
+    "Wednesday AEMET forecast for Sevilla, 9th September",
+    "Wednesday AEMET forecast for Córdoba, 9th September"
+   ]
+  },
+  {
+   "id": "es-ES-El tiempo en Canarias, miércoles 9 de septiembre",
+   "file": "podcast-daily-2026-09-09-morning-weather-canarias-es-ES.json",
+   "bytes": 4240,
+   "sha256": "61f742f1867329d0cf6c6e73bbd89bd4c224f9e7163985f8cfb652de416e8dfb",
+   "date": "2026-09-09",
+   "edition": "morning",
+   "programme": "weather-canarias",
+   "programme_order": 4,
+   "segment_order": 2,
+   "region": "es-ES",
+   "region_label": "España",
+   "title": "El tiempo en Canarias, miércoles 9 de septiembre",
+   "title_en": "Today's weather, Canary Islands, Wednesday 9 September",
+   "headline_en": "AEMET has yellow heat warnings out over Gran Canaria and Fuerteventura through the day",
+   "summary_en": [
+    "AEMET has yellow heat warnings out over Gran Canaria and Fuerteventura through the day",
+    "Wednesday AEMET forecast for Las Palmas de Gran Canaria, 9th September"
+   ]
+  },
+  {
+   "id": "es-ES-El informativo de la mañana, martes 8 de septiembre",
+   "file": "podcast-daily-2026-09-08-morning-news-es-ES.json",
+   "bytes": 10948,
+   "sha256": "86945bb069dd3f49ec6ea993e88e4320ddb536199018a2e5719500f361422681",
+   "date": "2026-09-08",
+   "edition": "morning",
+   "programme": "news",
+   "programme_order": 0,
+   "segment_order": null,
+   "region": "es-ES",
+   "region_label": "España",
+   "title": "El informativo de la mañana, martes 8 de septiembre",
+   "title_en": "The morning news, Tuesday 8 September",
+   "headline_en": "Germany's far right is a step from leading a state government, with the left-populist Sahra Wagenknecht Alliance offering to make it possible",
+   "summary_en": [
+    "Germany's far right is a step from leading a state government, with the left-populist Sahra Wagenknecht Alliance offering to make it possible",
+    "The OECD publishes its PISA results today, and Spanish education is measured again",
+    "The party holding the key in Saxony-Anhalt is a pro-Russian split from the German left"
+   ]
+  },
+  {
+   "id": "es-ES-Los deportes, martes 8 de septiembre",
+   "file": "podcast-daily-2026-09-08-morning-sport-es-ES.json",
+   "bytes": 4599,
+   "sha256": "129665a11ee4ef7c8f365434510d7b1c0796e20eba56d28e03ae1bc737d75dbf",
+   "date": "2026-09-08",
+   "edition": "morning",
+   "programme": "sport",
+   "programme_order": 1,
+   "segment_order": null,
+   "region": "es-ES",
+   "region_label": "España",
+   "title": "Los deportes, martes 8 de septiembre",
+   "title_en": "Today's sport, Tuesday 8 September",
+   "headline_en": "Football: Real Madrid host Inter at the Bernabeu on the opening night of the Champions League",
+   "summary_en": [
+    "Football: Real Madrid host Inter at the Bernabeu on the opening night of the Champions League",
+    "Football: Mourinho takes a European match on the Madrid bench thirteen years on, against his old club"
+   ]
+  },
+  {
+   "id": "es-ES-El tiempo, martes 8 de septiembre",
+   "file": "podcast-daily-2026-09-08-morning-weather-es-ES.json",
+   "bytes": 7382,
+   "sha256": "327250d7ab7e6fd690be4b30c10833f2ee7c1409f1b082bdf8c7bf6c74dbf154",
+   "date": "2026-09-08",
+   "edition": "morning",
+   "programme": "weather",
+   "programme_order": 2,
+   "segment_order": 0,
+   "region": "es-ES",
+   "region_label": "España",
+   "title": "El tiempo, martes 8 de septiembre",
+   "title_en": "Today's weather, Tuesday 8 September",
+   "headline_en": "AEMET: a front reaches the north-west today, with heavy rain in Galicia and the west of the Cantabrian coast",
+   "summary_en": [
+    "AEMET: a front reaches the north-west today, with heavy rain in Galicia and the west of the Cantabrian coast",
+    "AEMET has yellow rain warnings out today for Asturias and the Lugo mountains"
+   ]
+  },
+  {
+   "id": "es-ES-El tiempo en Andalucía, martes 8 de septiembre",
+   "file": "podcast-daily-2026-09-08-morning-weather-andalucia-es-ES.json",
+   "bytes": 5064,
+   "sha256": "68f8b92e61432c9fa45e8ec7181ba289f6b7ad618563e4f968756250c394e0f5",
+   "date": "2026-09-08",
+   "edition": "morning",
+   "programme": "weather-andalucia",
+   "programme_order": 3,
+   "segment_order": 1,
+   "region": "es-ES",
+   "region_label": "España",
+   "title": "El tiempo en Andalucía, martes 8 de septiembre",
+   "title_en": "Today's weather, Andalusia, Tuesday 8 September",
+   "headline_en": "Córdoba, AEMET's Tuesday forecast: mostly clear, high 39 degrees, low 21",
+   "summary_en": [
+    "Córdoba, AEMET's Tuesday forecast: mostly clear, high 39 degrees, low 21",
+    "Sevilla, AEMET's Tuesday forecast: mostly clear, high 39 degrees, low 22"
+   ]
+  },
+  {
+   "id": "es-ES-El tiempo en Canarias, martes 8 de septiembre",
+   "file": "podcast-daily-2026-09-08-morning-weather-canarias-es-ES.json",
+   "bytes": 4955,
+   "sha256": "ec57dcfbcf33d49de493062491f9a9a5aeb4daec50acf5f51a6fed2f2289570a",
+   "date": "2026-09-08",
+   "edition": "morning",
+   "programme": "weather-canarias",
+   "programme_order": 4,
+   "segment_order": 2,
+   "region": "es-ES",
+   "region_label": "España",
+   "title": "El tiempo en Canarias, martes 8 de septiembre",
+   "title_en": "Today's weather, Canary Islands, Tuesday 8 September",
+   "headline_en": "AEMET has an orange heat warning over most of Gran Canaria for the whole of the daytime",
+   "summary_en": [
+    "AEMET has an orange heat warning over most of Gran Canaria for the whole of the daytime",
+    "AEMET has yellow heat warnings out over three zones of Tenerife today"
+   ]
+  },
+  {
+   "id": "es-ES-El informativo de la mañana, lunes 7 de septiembre",
+   "file": "podcast-daily-2026-09-07-morning-news-es-ES.json",
+   "bytes": 8614,
+   "sha256": "9dbb5d66e0cb783812bf18f09b0a6f4d612c4acd231b170227412ed8c663dab9",
+   "date": "2026-09-07",
+   "edition": "morning",
+   "programme": "news",
+   "programme_order": 0,
+   "segment_order": null,
+   "region": "es-ES",
+   "region_label": "España",
+   "title": "El informativo de la mañana, lunes 7 de septiembre",
+   "title_en": "The morning news, Monday 7 September",
+   "headline_en": "The far-right AfD wins the regional election in Germany's Saxony-Anhalt",
+   "summary_en": [
+    "The far-right AfD wins the regional election in Germany's Saxony-Anhalt",
+    "Schools in Ceuta go back on the 8th of September after the migration crisis",
+    "Exit polls give the German far-right AfD around 44 per cent in Saxony-Anhalt"
+   ]
+  },
+  {
+   "id": "es-ES-Los deportes, lunes 7 de septiembre",
+   "file": "podcast-daily-2026-09-07-morning-sport-es-ES.json",
+   "bytes": 3837,
+   "sha256": "7fb47ccc33a25a0bf8d2dc8bf62e7d3321d9da6f12e425b089e1bbcdeb81e5b3",
+   "date": "2026-09-07",
+   "edition": "morning",
+   "programme": "sport",
+   "programme_order": 1,
+   "segment_order": null,
+   "region": "es-ES",
+   "region_label": "España",
+   "title": "Los deportes, lunes 7 de septiembre",
+   "title_en": "Today's sport, Monday 7 September",
+   "headline_en": "Football: Sabadell host Cordoba at the Nova Creu Alta in Spain's second division",
+   "summary_en": [
+    "Football: Sabadell host Cordoba at the Nova Creu Alta in Spain's second division",
+    "Football: Real Madrid host Inter on the opening matchday of the Champions League"
+   ]
+  },
+  {
+   "id": "es-ES-El tiempo, lunes 7 de septiembre",
+   "file": "podcast-daily-2026-09-07-morning-weather-es-ES.json",
+   "bytes": 5725,
+   "sha256": "cebf2a3e043b4899824c0a85424e0f4774865763b90dfd215e837afbc2400df9",
+   "date": "2026-09-07",
+   "edition": "morning",
+   "programme": "weather",
+   "programme_order": 2,
+   "segment_order": 0,
+   "region": "es-ES",
+   "region_label": "España",
+   "title": "El tiempo, lunes 7 de septiembre",
+   "title_en": "Today's weather, Monday 7 September",
+   "headline_en": "A Coruña, AEMET's Monday forecast: mostly cloudy with light rain, high 24 degrees, low 18",
+   "summary_en": [
+    "A Coruña, AEMET's Monday forecast: mostly cloudy with light rain, high 24 degrees, low 18",
+    "Bilbao, AEMET's Monday forecast: cloudy with light rain, high 29 degrees, low 18"
+   ]
+  },
+  {
+   "id": "es-ES-El tiempo en Andalucía, lunes 7 de septiembre",
+   "file": "podcast-daily-2026-09-07-morning-weather-andalucia-es-ES.json",
+   "bytes": 4071,
+   "sha256": "b2b15f9f79955052853160072c19c034e227a00d745d64b08241e023bd0d38ff",
+   "date": "2026-09-07",
+   "edition": "morning",
+   "programme": "weather-andalucia",
+   "programme_order": 3,
+   "segment_order": 1,
+   "region": "es-ES",
+   "region_label": "España",
+   "title": "El tiempo en Andalucía, lunes 7 de septiembre",
+   "title_en": "Today's weather, Andalusia, Monday 7 September",
+   "headline_en": "Córdoba, AEMET's Monday forecast: clear all day, high 41 degrees, low 20",
+   "summary_en": [
+    "Córdoba, AEMET's Monday forecast: clear all day, high 41 degrees, low 20",
+    "Sevilla, AEMET's Monday forecast: mostly clear, high 40 degrees, low 24"
+   ]
+  },
+  {
+   "id": "es-ES-El tiempo en Canarias, lunes 7 de septiembre",
+   "file": "podcast-daily-2026-09-07-morning-weather-canarias-es-ES.json",
+   "bytes": 4051,
+   "sha256": "b0d2a0c6710cb2e1fdd40aa3c9eb1952e1fe9722f4fe92443de7455393ff7f5e",
+   "date": "2026-09-07",
+   "edition": "morning",
+   "programme": "weather-canarias",
+   "programme_order": 4,
+   "segment_order": 2,
+   "region": "es-ES",
+   "region_label": "España",
+   "title": "El tiempo en Canarias, lunes 7 de septiembre",
+   "title_en": "Today's weather, Canary Islands, Monday 7 September",
+   "headline_en": "Santa Cruz de Tenerife, AEMET's Monday forecast: broken cloud, high 32 degrees, low 24",
+   "summary_en": [
+    "Santa Cruz de Tenerife, AEMET's Monday forecast: broken cloud, high 32 degrees, low 24",
+    "Las Palmas de Gran Canaria, AEMET's Monday forecast: overcast, high 27 degrees, low 24"
+   ]
+  },
+  {
+   "id": "es-ES-El informativo de la mañana, domingo 6 de septiembre",
+   "file": "podcast-daily-2026-09-06-morning-news-es-ES.json",
+   "bytes": 9676,
+   "sha256": "508adc706a40ab8478a31c0869df9e0c6da3fb74df2008079144d2a287df91de",
+   "date": "2026-09-06",
+   "edition": "morning",
+   "programme": "news",
+   "programme_order": 0,
+   "segment_order": null,
+   "region": "es-ES",
+   "region_label": "España",
+   "title": "El informativo de la mañana, domingo 6 de septiembre",
+   "title_en": "The morning news, Sunday 6 September",
+   "headline_en": "Germany's Saxony-Anhalt votes in a regional election with the far-right AfD ahead in the polls",
+   "summary_en": [
+    "Germany's Saxony-Anhalt votes in a regional election with the far-right AfD ahead in the polls",
+    "Spain's government will declassify the Ceuta reports to back its case that nobody was warned",
+    "Spanish opposition leader Alberto Nunez Feijoo takes his party's case on Ceuta to European capitals"
+   ]
+  },
+  {
+   "id": "es-ES-Los deportes, domingo 6 de septiembre",
+   "file": "podcast-daily-2026-09-06-morning-sport-es-ES.json",
+   "bytes": 5277,
+   "sha256": "1e43432038e5bee60adc2c65c13eb91e563f048a1bed04c1e5b78932e1651d37",
+   "date": "2026-09-06",
+   "edition": "morning",
+   "programme": "sport",
+   "programme_order": 1,
+   "segment_order": null,
+   "region": "es-ES",
+   "region_label": "España",
+   "title": "Los deportes, domingo 6 de septiembre",
+   "title_en": "Today's sport, Sunday 6 September",
+   "headline_en": "Valencia host Barcelona at Mestalla in Spain's top football division",
+   "summary_en": [
+    "Valencia host Barcelona at Mestalla in Spain's top football division",
+    "Barcelona's last league visit to the old Mestalla football ground"
+   ]
+  },
+  {
+   "id": "es-ES-El tiempo, domingo 6 de septiembre",
+   "file": "podcast-daily-2026-09-06-morning-weather-es-ES.json",
+   "bytes": 5279,
+   "sha256": "87f4227f68665b9acaa91b12066281c5c448af1e2ca45f89c6e58d88763933a0",
+   "date": "2026-09-06",
+   "edition": "morning",
+   "programme": "weather",
+   "programme_order": 2,
+   "segment_order": 0,
+   "region": "es-ES",
+   "region_label": "España",
+   "title": "El tiempo, domingo 6 de septiembre",
+   "title_en": "Today's weather, Sunday 6 September",
+   "headline_en": "AEMET has a yellow thunderstorm warning out for south-western Asturias this morning",
+   "summary_en": [
+    "AEMET has a yellow thunderstorm warning out for south-western Asturias this morning",
+    "Sunday AEMET forecast for A Coruña, 6th September"
+   ]
+  },
+  {
+   "id": "es-ES-El tiempo en Andalucía, domingo 6 de septiembre",
+   "file": "podcast-daily-2026-09-06-morning-weather-andalucia-es-ES.json",
+   "bytes": 3930,
+   "sha256": "336ea240cc5a869e3cd1c86fe61f8b302135778b3511e72a718b66c55fb24b76",
+   "date": "2026-09-06",
+   "edition": "morning",
+   "programme": "weather-andalucia",
+   "programme_order": 3,
+   "segment_order": 1,
+   "region": "es-ES",
+   "region_label": "España",
+   "title": "El tiempo en Andalucía, domingo 6 de septiembre",
+   "title_en": "Today's weather, Andalusia, Sunday 6 September",
+   "headline_en": "AEMET has an orange heat warning out for the Cordoba and Seville countryside this afternoon",
+   "summary_en": [
+    "AEMET has an orange heat warning out for the Cordoba and Seville countryside this afternoon",
+    "Sunday AEMET forecast for Córdoba, 6th September"
+   ]
+  },
+  {
+   "id": "es-ES-El tiempo en Canarias, domingo 6 de septiembre",
+   "file": "podcast-daily-2026-09-06-morning-weather-canarias-es-ES.json",
+   "bytes": 3725,
+   "sha256": "678ed158f236e3ff7410d5a9241d85f3203225716f340014524c66a6c03da18d",
+   "date": "2026-09-06",
+   "edition": "morning",
+   "programme": "weather-canarias",
+   "programme_order": 4,
+   "segment_order": 2,
+   "region": "es-ES",
+   "region_label": "España",
+   "title": "El tiempo en Canarias, domingo 6 de septiembre",
+   "title_en": "Today's weather, Canary Islands, Sunday 6 September",
+   "headline_en": "Sunday AEMET forecast for Las Palmas de Gran Canaria, 6th September",
+   "summary_en": [
+    "Sunday AEMET forecast for Las Palmas de Gran Canaria, 6th September",
+    "Sunday AEMET forecast for Santa Cruz de Tenerife, 6th September"
+   ]
+  },
+  {
+   "id": "es-ES-El informativo de la mañana, sábado 5 de septiembre",
+   "file": "podcast-daily-2026-09-05-morning-news-es-ES.json",
+   "bytes": 7736,
+   "sha256": "852d2a67a00abca120c8914221a0cb1f078c27b011403eaaeb6db35122834e7a",
+   "date": "2026-09-05",
+   "edition": "morning",
+   "programme": "news",
+   "programme_order": 0,
+   "segment_order": null,
+   "region": "es-ES",
+   "region_label": "España",
+   "title": "El informativo de la mañana, sábado 5 de septiembre",
+   "title_en": "The morning news, Saturday 5 September",
+   "headline_en": "Spain's regional financing reform is approved with only two regions in favour",
+   "summary_en": [
+    "Spain's regional financing reform is approved with only two regions in favour",
+    "An Audiencia Nacional judge is examining the mass entry into Ceuta",
+    "Catalonia and the Canary Islands were the only regions to back the model"
+   ]
+  },
+  {
+   "id": "es-ES-Los deportes, sábado 5 de septiembre",
+   "file": "podcast-daily-2026-09-05-morning-sport-es-ES.json",
+   "bytes": 3942,
+   "sha256": "282ed289636fd515e144544b82d2e32554dbca20c9b51c940689ab81222e6b56",
+   "date": "2026-09-05",
+   "edition": "morning",
+   "programme": "sport",
+   "programme_order": 1,
+   "segment_order": null,
+   "region": "es-ES",
+   "region_label": "España",
+   "title": "Los deportes, sábado 5 de septiembre",
+   "title_en": "Today's sport, Saturday 5 September",
+   "headline_en": "Athletic host Atletico at San Mames",
+   "summary_en": [
+    "Athletic host Atletico at San Mames",
+    "Villarreal host Deportivo in the evening"
+   ]
+  },
+  {
+   "id": "es-ES-El tiempo, sábado 5 de septiembre",
+   "file": "podcast-daily-2026-09-05-morning-weather-es-ES.json",
+   "bytes": 6352,
+   "sha256": "6a1ef1da416d4349617cc15b5b8ddb47098547e75bb82fd3adc49fef62ed3d99",
+   "date": "2026-09-05",
+   "edition": "morning",
+   "programme": "weather",
+   "programme_order": 2,
+   "segment_order": 0,
+   "region": "es-ES",
+   "region_label": "España",
+   "title": "El tiempo, sábado 5 de septiembre",
+   "title_en": "Today's weather, Saturday 5 September",
+   "headline_en": "An orange heat warning covers Navarre, Aragon and inland Catalonia",
+   "summary_en": [
+    "An orange heat warning covers Navarre, Aragon and inland Catalonia",
+    "Yellow heat warnings reach Extremadura, Castile and Leon and other regions"
+   ]
+  },
+  {
+   "id": "es-ES-El tiempo en Andalucía, sábado 5 de septiembre",
+   "file": "podcast-daily-2026-09-05-morning-weather-andalucia-es-ES.json",
+   "bytes": 3821,
+   "sha256": "1249d6d1ab9909005f8710658ba1c9908ebca649a5763d6392d9f22478e91599",
+   "date": "2026-09-05",
+   "edition": "morning",
+   "programme": "weather-andalucia",
+   "programme_order": 3,
+   "segment_order": 1,
+   "region": "es-ES",
+   "region_label": "España",
+   "title": "El tiempo en Andalucía, sábado 5 de septiembre",
+   "title_en": "Today's weather, Andalusia, Saturday 5 September",
+   "headline_en": "A yellow heat warning covers Andalusia in the middle of the day",
+   "summary_en": [
+    "A yellow heat warning covers Andalusia in the middle of the day",
+    "Saturday AEMET forecast for Córdoba, 5th September"
+   ]
+  },
+  {
+   "id": "es-ES-El tiempo en Canarias, sábado 5 de septiembre",
+   "file": "podcast-daily-2026-09-05-morning-weather-canarias-es-ES.json",
+   "bytes": 3762,
+   "sha256": "0fd866d3ea41bf5d0f8964feda696a7272e9faf77f832a9cfe2fce5e91f43fe6",
+   "date": "2026-09-05",
+   "edition": "morning",
+   "programme": "weather-canarias",
+   "programme_order": 4,
+   "segment_order": 2,
+   "region": "es-ES",
+   "region_label": "España",
+   "title": "El tiempo en Canarias, sábado 5 de septiembre",
+   "title_en": "Today's weather, Canary Islands, Saturday 5 September",
+   "headline_en": "Saturday AEMET forecast for Las Palmas de Gran Canaria, 5th September",
+   "summary_en": [
+    "Saturday AEMET forecast for Las Palmas de Gran Canaria, 5th September",
+    "Saturday AEMET forecast for Santa Cruz de Tenerife, 5th September"
+   ]
+  },
+  {
+   "id": "es-ES-El informativo de la mañana, viernes 4 de septiembre",
+   "file": "podcast-daily-2026-09-04-morning-news-es-ES.json",
+   "bytes": 12077,
+   "sha256": "d88b8ff7b6cae7604cd68626dbb8d04962caf1c4cdc240d75dd2eb3d51260734",
+   "date": "2026-09-04",
+   "edition": "morning",
+   "programme": "news",
+   "programme_order": 0,
+   "segment_order": null,
+   "region": "es-ES",
+   "region_label": "España",
+   "title": "El informativo de la mañana, viernes 4 de septiembre",
+   "title_en": "The morning news, Friday 4 September",
+   "headline_en": "Volkswagen approves another fifty thousand job cuts, with Seat's future undecided",
+   "summary_en": [
+    "Volkswagen approves another fifty thousand job cuts, with Seat's future undecided",
+    "Sanchez opens the door to Moroccan involvement being proven over Ceuta",
+    "Volkswagen's supervisory board approves the Plan Futuro 2030 restructuring"
+   ]
+  },
+  {
+   "id": "es-ES-Los deportes, viernes 4 de septiembre",
+   "file": "podcast-daily-2026-09-04-morning-sport-es-ES.json",
+   "bytes": 3751,
+   "sha256": "484660a8305a7ee2776067f0490abfefb4a72ae1d55d4f92c375bc4334fb1c87",
+   "date": "2026-09-04",
+   "edition": "morning",
+   "programme": "sport",
+   "programme_order": 1,
+   "segment_order": null,
+   "region": "es-ES",
+   "region_label": "España",
+   "title": "Los deportes, viernes 4 de septiembre",
+   "title_en": "Today's sport, Friday 4 September",
+   "headline_en": "Betis host Real Madrid in LaLiga today",
+   "summary_en": [
+    "Betis host Real Madrid in LaLiga today",
+    "The match is played at La Cartuja in Seville"
+   ]
+  },
+  {
+   "id": "es-ES-El tiempo, viernes 4 de septiembre",
+   "file": "podcast-daily-2026-09-04-morning-weather-es-ES.json",
+   "bytes": 7683,
+   "sha256": "53c9b76ba2427cc0f5dd7f8ef73a323e2da973eea967fa77392191bb0bf6980f",
+   "date": "2026-09-04",
+   "edition": "morning",
+   "programme": "weather",
+   "programme_order": 2,
+   "segment_order": 0,
+   "region": "es-ES",
+   "region_label": "España",
+   "title": "El tiempo, viernes 4 de septiembre",
+   "title_en": "Today's weather, Friday 4 September",
+   "headline_en": "Aemet has high-temperature warnings out in fifteen communities today",
+   "summary_en": [
+    "Aemet has high-temperature warnings out in fifteen communities today",
+    "A stable day with cloud building from the south-west"
+   ]
+  },
+  {
+   "id": "es-ES-El tiempo en Andalucía, viernes 4 de septiembre",
+   "file": "podcast-daily-2026-09-04-morning-weather-andalucia-es-ES.json",
+   "bytes": 4050,
+   "sha256": "a63695bff6b1b286eeaf250052a48e9e265282f8f906d41171c103dbf3820569",
+   "date": "2026-09-04",
+   "edition": "morning",
+   "programme": "weather-andalucia",
+   "programme_order": 3,
+   "segment_order": 1,
+   "region": "es-ES",
+   "region_label": "España",
+   "title": "El tiempo en Andalucía, viernes 4 de septiembre",
+   "title_en": "Today's weather, Andalusia, Friday 4 September",
+   "headline_en": "An orange heat warning covers the Cordoba and Seville campinas",
+   "summary_en": [
+    "An orange heat warning covers the Cordoba and Seville campinas",
+    "Friday AEMET forecast for Córdoba, 4th September"
+   ]
+  },
+  {
+   "id": "es-ES-El tiempo en Canarias, viernes 4 de septiembre",
+   "file": "podcast-daily-2026-09-04-morning-weather-canarias-es-ES.json",
+   "bytes": 3831,
+   "sha256": "a675d0f2c663c493f5594a96be38420365417deaf5421c46bb0d63c5d128cd3f",
+   "date": "2026-09-04",
+   "edition": "morning",
+   "programme": "weather-canarias",
+   "programme_order": 4,
+   "segment_order": 2,
+   "region": "es-ES",
+   "region_label": "España",
+   "title": "El tiempo en Canarias, viernes 4 de septiembre",
+   "title_en": "Today's weather, Canary Islands, Friday 4 September",
+   "headline_en": "Temperatures rise in the Canary Islands today",
+   "summary_en": [
+    "Temperatures rise in the Canary Islands today",
+    "Friday AEMET forecast for Las Palmas de Gran Canaria, 4th September"
+   ]
+  },
+  {
+   "id": "es-ES-El informativo de la mañana, jueves 3 de septiembre",
+   "file": "podcast-daily-2026-09-03-morning-news-es-ES.json",
+   "bytes": 10015,
+   "sha256": "59082a72e029a1f0b40adbef48069a27b9689b40e4fc60a76be8a57cd3f9b1bd",
+   "date": "2026-09-03",
+   "edition": "morning",
+   "programme": "news",
+   "programme_order": 0,
+   "segment_order": null,
+   "region": "es-ES",
+   "region_label": "España",
+   "title": "El informativo de la mañana, jueves 3 de septiembre",
+   "title_en": "The morning news, Thursday 3 September",
+   "headline_en": "Germany blames Russia for the failed drone attack on Leipzig airport",
+   "summary_en": [
+    "Germany blames Russia for the failed drone attack on Leipzig airport",
+    "Sanchez appears before Congress over the Ceuta border crossing",
+    "A police report puts Moroccan officers at the July border crossing"
+   ]
+  },
+  {
+   "id": "es-ES-Los deportes, jueves 3 de septiembre",
+   "file": "podcast-daily-2026-09-03-morning-sport-es-ES.json",
+   "bytes": 4331,
+   "sha256": "078c531012d50241fcea36fdb64657c55881d8e6d668435cd0126c581c27c469",
+   "date": "2026-09-03",
+   "edition": "morning",
+   "programme": "sport",
+   "programme_order": 1,
+   "segment_order": null,
+   "region": "es-ES",
+   "region_label": "España",
+   "title": "Los deportes, jueves 3 de septiembre",
+   "title_en": "Today's sport, Thursday 3 September",
+   "headline_en": "Real Sociedad host Celta at Anoeta on Thursday night",
+   "summary_en": [
+    "Real Sociedad host Celta at Anoeta on Thursday night",
+    "Fort and Sarr are named in the Real Sociedad squad"
+   ]
+  },
+  {
+   "id": "es-ES-El tiempo, jueves 3 de septiembre",
+   "file": "podcast-daily-2026-09-03-morning-weather-es-ES.json",
+   "bytes": 5810,
+   "sha256": "e617e184bb9e8617f88d42f33dbfea37b5051fc9983034582f919294c7b8ff73",
+   "date": "2026-09-03",
+   "edition": "morning",
+   "programme": "weather",
+   "programme_order": 2,
+   "segment_order": 0,
+   "region": "es-ES",
+   "region_label": "España",
+   "title": "El tiempo, jueves 3 de septiembre",
+   "title_en": "Today's weather, Thursday 3 September",
+   "headline_en": "Aemet expects temperatures to rise again across the peninsula on Thursday",
+   "summary_en": [
+    "Aemet expects temperatures to rise again across the peninsula on Thursday",
+    "A yellow heat warning is in force across the Community of Madrid"
+   ]
+  },
+  {
+   "id": "es-ES-El tiempo en Andalucía, jueves 3 de septiembre",
+   "file": "podcast-daily-2026-09-03-morning-weather-andalucia-es-ES.json",
+   "bytes": 4282,
+   "sha256": "b97b68812fdace3cf09436f6e7ad80114dad5d67a427e59c1491e1bc709d63e7",
+   "date": "2026-09-03",
+   "edition": "morning",
+   "programme": "weather-andalucia",
+   "programme_order": 3,
+   "segment_order": 1,
+   "region": "es-ES",
+   "region_label": "España",
+   "title": "El tiempo en Andalucía, jueves 3 de septiembre",
+   "title_en": "Today's weather, Andalusia, Thursday 3 September",
+   "headline_en": "Thursday AEMET forecast for Córdoba, 3rd September",
+   "summary_en": [
+    "Thursday AEMET forecast for Córdoba, 3rd September",
+    "Thursday AEMET forecast for Sevilla, 3rd September"
+   ]
+  },
+  {
+   "id": "es-ES-El tiempo en Canarias, jueves 3 de septiembre",
+   "file": "podcast-daily-2026-09-03-morning-weather-canarias-es-ES.json",
+   "bytes": 4050,
+   "sha256": "819a493aa2598494d416a7adae804c7dab8cfed2f03bfd4e8040e69672040b84",
+   "date": "2026-09-03",
+   "edition": "morning",
+   "programme": "weather-canarias",
+   "programme_order": 4,
+   "segment_order": 2,
+   "region": "es-ES",
+   "region_label": "España",
+   "title": "El tiempo en Canarias, jueves 3 de septiembre",
+   "title_en": "Today's weather, Canary Islands, Thursday 3 September",
+   "headline_en": "Temperatures hold steady or rise slightly in the Canaries",
+   "summary_en": [
+    "Temperatures hold steady or rise slightly in the Canaries",
+    "Thursday AEMET forecast for Las Palmas de Gran Canaria, 3rd September"
+   ]
+  }
+ ]
 }

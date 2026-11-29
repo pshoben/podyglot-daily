@@ -1,0 +1,179 @@
+{
+ "title": "Le sport, dimanche 29 novembre",
+ "dialect": "fr-FR",
+ "speakers": {
+  "SPK1": {
+   "persona": "fr-FR-daily-sport",
+   "wpm": 191,
+   "rate_multiplier": 1.05,
+   "pitch_multiplier": 1.17
+  }
+ },
+ "channel": "daily",
+ "programme": "sport",
+ "date": "2026-11-29",
+ "voice_policy": "distinct_per_speaker",
+ "turns": [
+  {
+   "speaker": "SPK1",
+   "text": "À suivre aujourd'hui, la finale du Championnat des nations de rugby:",
+   "en": "Coming up today in rugby, the final of the Nations Championship:",
+   "prosody": {
+    "pause_ms": 240,
+    "rate": 1.04,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le Monde écrit que la France affronte l'Afrique du Sud dimanche,",
+   "en": "«Le Monde» writes that France take on South Africa on Sunday",
+   "prosody": {
+    "pause_ms": 240,
+    "rate": 1.01,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "au stade de Twickenham.",
+   "en": "at «Twickenham» stadium.",
+   "prosody": {
+    "pause_ms": 240,
+    "rate": 1.07,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "franceinfo écrit que, dans la capitale sud-africaine,",
+   "en": "«franceinfo» writes that, in the South African capital,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "la tension est palpable chez les supporters avant cette rencontre.",
+   "en": "tension is palpable among the supporters ahead of this match.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.04,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "L'Équipe et Ouest-France écrivent que le coup d'envoi de cette finale est fixé",
+   "en": "«L'Équipe» and «Ouest-France» write that kick-off for this final is set",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.0,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "à dix-sept heures quarante.",
+   "en": "for twenty to six this evening.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Au football, L'Équipe et Ouest-France écrivent qu'Auxerre reçoit l'Olympique de Marseille",
+   "en": "In football, «L'Équipe» and «Ouest-France» write that «Auxerre» host «Olympique de Marseille»",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.99,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "ce dimanche à quinze heures,",
+   "en": "this Sunday at three o'clock in the afternoon,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.96,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "pour la douzième journée de Ligue 1.",
+   "en": "in the twelfth round of «Ligue 1».",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.06,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Dans la NBA, Ouest-France écrit que les Washington Wizards,",
+   "en": "In the NBA, «Ouest-France» writes that the Washington Wizards,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.0,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "l'équipe des Français Bilal Coulibaly et Alex Sarr,",
+   "en": "the team of the Frenchmen «Bilal Coulibaly» and «Alex Sarr»,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.96,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "ont annoncé samedi un changement d'entraîneur.",
+   "en": "announced a change of coach on Saturday.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.07,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "L'Équipe écrit que l'entraîneur Brian Keefe est remplacé par le sélectionneur de l'Australie, Adam Caporn.",
+   "en": "«L'Équipe» writes that the coach «Brian Keefe» is being replaced by the national coach of Australia, «Adam Caporn».",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.0,
+    "pitch": 1.02
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Voilà pour le sport.",
+   "en": "That is it for sport.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 0.97
+   }
+  }
+ ],
+ "programme_order": 1,
+ "handover": "junction",
+ "title_en": "Today's sport, Sunday 29 November",
+ "edition": "morning",
+ "region": "fr-FR",
+ "region_label": "France",
+ "headline_en": "France face South Africa in the Nations Championship final at Twickenham on Sunday, kick-off 5.40 pm, L'Equipe and Ouest-France report",
+ "summary_en": [
+  "France face South Africa in the Nations Championship final at Twickenham on Sunday, kick-off 5.40 pm, L'Equipe and Ouest-France report",
+  "Auxerre host Marseille in Ligue 1 on Sunday at 3 pm, L'Equipe and Ouest-France report"
+ ]
+}
