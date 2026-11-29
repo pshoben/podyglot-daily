@@ -3,5 +3,680 @@
  "channel": "daily",
  "dialect": "es-MX",
  "base": "https://pshoben.github.io/podyglot-daily/",
- "episodes": []
+ "episodes": [
+  {
+   "id": "es-MX-El noticiario matutino, domingo 13 de septiembre",
+   "file": "podcast-daily-2026-09-13-morning-news-es-MX.json",
+   "bytes": 14068,
+   "sha256": "246ab86474f0c51da01c376d69f1c4d906556a48ced04d680741e272fb045527",
+   "date": "2026-09-13",
+   "edition": "morning",
+   "programme": "news",
+   "programme_order": 0,
+   "segment_order": null,
+   "region": "es-MX",
+   "region_label": "México",
+   "title": "El noticiario matutino, domingo 13 de septiembre",
+   "title_en": "The morning news, Sunday 13 September",
+   "headline_en": "Trump says the United States will keep an excellent relationship with Mexico",
+   "summary_en": [
+    "Trump says the United States will keep an excellent relationship with Mexico",
+    "ASEA says the Pemex crude spill off Campeche has been brought under control",
+    "The ozone contingency holds in the Valley of Mexico"
+   ]
+  },
+  {
+   "id": "es-MX-La agenda deportiva, domingo 13 de septiembre",
+   "file": "podcast-daily-2026-09-13-morning-sport-es-MX.json",
+   "bytes": 4702,
+   "sha256": "0ed56c9fa1e71ad1be2868f416bad68eb78a876f528f5186778a617d336a9609",
+   "date": "2026-09-13",
+   "edition": "morning",
+   "programme": "sport",
+   "programme_order": 1,
+   "segment_order": null,
+   "region": "es-MX",
+   "region_label": "México",
+   "title": "La agenda deportiva, domingo 13 de septiembre",
+   "title_en": "Today's sport, Sunday 13 September",
+   "headline_en": "Chivas host Pumas at the Estadio Akron in round eight of Liga MX",
+   "summary_en": [
+    "Chivas host Pumas at the Estadio Akron in round eight of Liga MX",
+    "Necaxa part company with their coach Martin Varini"
+   ]
+  },
+  {
+   "id": "es-MX-El clima, domingo 13 de septiembre",
+   "file": "podcast-daily-2026-09-13-morning-weather-es-MX.json",
+   "bytes": 4946,
+   "sha256": "be291f937d52ffdc24d1b888c0d781555ffa40fdf763a8cfe564930da18c7ed2",
+   "date": "2026-09-13",
+   "edition": "morning",
+   "programme": "weather",
+   "programme_order": 2,
+   "segment_order": null,
+   "region": "es-MX",
+   "region_label": "México",
+   "title": "El clima, domingo 13 de septiembre",
+   "title_en": "Today's weather, Sunday 13 September",
+   "headline_en": "Sunday forecast for Ciudad de México, 13th September",
+   "summary_en": [
+    "Sunday forecast for Ciudad de México, 13th September",
+    "Sunday forecast for Guadalajara, 13th September"
+   ]
+  },
+  {
+   "id": "es-MX-El noticiario matutino, martes 8 de septiembre",
+   "file": "podcast-daily-2026-09-08-morning-news-es-MX.json",
+   "bytes": 8908,
+   "sha256": "e3105c201e6b5cdd3488422528e80caebd867cc58c52fa3f596d1c774215ff31",
+   "date": "2026-09-08",
+   "edition": "morning",
+   "programme": "news",
+   "programme_order": 0,
+   "segment_order": null,
+   "region": "es-MX",
+   "region_label": "México",
+   "title": "El noticiario matutino, martes 8 de septiembre",
+   "title_en": "The morning news, Tuesday 8 September",
+   "headline_en": "Canada's retaliatory tariffs on 20 billion dollars of US goods come into force",
+   "summary_en": [
+    "Canada's retaliatory tariffs on 20 billion dollars of US goods come into force",
+    "Mexican 15-year-olds slip back in maths and reading in the 2025 PISA test",
+    "Six people die inside a minibus stranded during a storm in Tultitlan"
+   ]
+  },
+  {
+   "id": "es-MX-El clima, martes 8 de septiembre",
+   "file": "podcast-daily-2026-09-08-morning-weather-es-MX.json",
+   "bytes": 4820,
+   "sha256": "00ff5d475f2a7219289d2afac706c182d0c09e3f26e9ae43b6dacad2123501bb",
+   "date": "2026-09-08",
+   "edition": "morning",
+   "programme": "weather",
+   "programme_order": 2,
+   "segment_order": null,
+   "region": "es-MX",
+   "region_label": "México",
+   "title": "El clima, martes 8 de septiembre",
+   "title_en": "Today's weather, Tuesday 8 September",
+   "headline_en": "Drizzle over Mexico City, rain 92 per cent likely, 14 to 22 degrees",
+   "summary_en": [
+    "Drizzle over Mexico City, rain 92 per cent likely, 14 to 22 degrees",
+    "Guadalajara sits under showers, 17 to 25 degrees, with rain 98 per cent likely"
+   ]
+  },
+  {
+   "id": "es-MX-El noticiario matutino, lunes 7 de septiembre",
+   "file": "podcast-daily-2026-09-07-morning-news-es-MX.json",
+   "bytes": 10541,
+   "sha256": "e269f1895630de2db223a2e58499d05c8bb0ecd3334f11a8f84590317ab49f3c",
+   "date": "2026-09-07",
+   "edition": "morning",
+   "programme": "news",
+   "programme_order": 0,
+   "segment_order": null,
+   "region": "es-MX",
+   "region_label": "México",
+   "title": "El noticiario matutino, lunes 7 de septiembre",
+   "title_en": "The morning news, Monday 7 September",
+   "headline_en": "The United States and Iran harden their positions over the nuclear deal",
+   "summary_en": [
+    "The United States and Iran harden their positions over the nuclear deal",
+    "A fireworks explosion hits a village festival in the State of Mexico",
+    "La Jornada and Reforma put the State of Mexico blast toll at 10 dead and 81 hurt"
+   ]
+  },
+  {
+   "id": "es-MX-El clima, lunes 7 de septiembre",
+   "file": "podcast-daily-2026-09-07-morning-weather-es-MX.json",
+   "bytes": 4658,
+   "sha256": "53ccb2c2ea91a3f5a1c88c258687408a683acfd25cc0602dc6affd4ba46e04b3",
+   "date": "2026-09-07",
+   "edition": "morning",
+   "programme": "weather",
+   "programme_order": 2,
+   "segment_order": null,
+   "region": "es-MX",
+   "region_label": "México",
+   "title": "El clima, lunes 7 de septiembre",
+   "title_en": "Today's weather, Monday 7 September",
+   "headline_en": "The ECMWF model has Ciudad de México showery, a 98 per cent chance of rain, 14 to 21 degrees",
+   "summary_en": [
+    "The ECMWF model has Ciudad de México showery, a 98 per cent chance of rain, 14 to 21 degrees",
+    "Showers over Guadalajara, where the day runs from 16 to 29 degrees"
+   ]
+  },
+  {
+   "id": "es-MX-El noticiario matutino, sábado 5 de septiembre",
+   "file": "podcast-daily-2026-09-05-morning-news-es-MX.json",
+   "bytes": 7741,
+   "sha256": "bd2586c358510c259b8b35eb4e572c9ac27b74996f682c838663a877f19e4491",
+   "date": "2026-09-05",
+   "edition": "morning",
+   "programme": "news",
+   "programme_order": 0,
+   "segment_order": null,
+   "region": "es-MX",
+   "region_label": "México",
+   "title": "El noticiario matutino, sábado 5 de septiembre",
+   "title_en": "The morning news, Saturday 5 September",
+   "headline_en": "Trump renews his threat to halt trade over Federal Reserve rates",
+   "summary_en": [
+    "Trump renews his threat to halt trade over Federal Reserve rates",
+    "Morena federal deputy Zenyazen Escobar Garcia is found dead in Veracruz",
+    "Sheinbaum asks the attorney general to report on Escobar Garcia's death"
+   ]
+  },
+  {
+   "id": "es-MX-El clima, sábado 5 de septiembre",
+   "file": "podcast-daily-2026-09-05-morning-weather-es-MX.json",
+   "bytes": 5261,
+   "sha256": "d78f9a63ff23e3f2a57c90d69412b778237a48065fb076e8d9f1287ae9ae9228",
+   "date": "2026-09-05",
+   "edition": "morning",
+   "programme": "weather",
+   "programme_order": 2,
+   "segment_order": null,
+   "region": "es-MX",
+   "region_label": "México",
+   "title": "El clima, sábado 5 de septiembre",
+   "title_en": "Today's weather, Saturday 5 September",
+   "headline_en": "Saturday forecast for Monterrey, 5th September",
+   "summary_en": [
+    "Saturday forecast for Monterrey, 5th September",
+    "Saturday forecast for Ciudad de México, 5th September"
+   ]
+  },
+  {
+   "id": "es-MX-El noticiario matutino, viernes 4 de septiembre",
+   "file": "podcast-daily-2026-09-04-morning-news-es-MX.json",
+   "bytes": 8153,
+   "sha256": "98c902c22ad0300c8c7691a4d6b1d5f73bf77734c3f5d497ec1b0034f1abbf1f",
+   "date": "2026-09-04",
+   "edition": "morning",
+   "programme": "news",
+   "programme_order": 0,
+   "segment_order": null,
+   "region": "es-MX",
+   "region_label": "México",
+   "title": "El noticiario matutino, viernes 4 de septiembre",
+   "title_en": "The morning news, Friday 4 September",
+   "headline_en": "Israeli minister presents a plan to expel Palestinians from Gaza",
+   "summary_en": [
+    "Israeli minister presents a plan to expel Palestinians from Gaza",
+    "Salmonella outbreak at the Hospital General de México affects 135 doctors",
+    "Lorry drivers block the Mexicali to Calexico crossing over withdrawn visas"
+   ]
+  },
+  {
+   "id": "es-MX-El clima, viernes 4 de septiembre",
+   "file": "podcast-daily-2026-09-04-morning-weather-es-MX.json",
+   "bytes": 4839,
+   "sha256": "46347ea71fc5c823391add8d17163bc82d20c010d51f37d8107ceae3f3ed2028",
+   "date": "2026-09-04",
+   "edition": "morning",
+   "programme": "weather",
+   "programme_order": 2,
+   "segment_order": null,
+   "region": "es-MX",
+   "region_label": "México",
+   "title": "El clima, viernes 4 de septiembre",
+   "title_en": "Today's weather, Friday 4 September",
+   "headline_en": "Friday forecast for Ciudad de México, 4th September",
+   "summary_en": [
+    "Friday forecast for Ciudad de México, 4th September",
+    "Friday forecast for Guadalajara, 4th September"
+   ]
+  },
+  {
+   "id": "es-MX-El noticiario matutino, jueves 3 de septiembre",
+   "file": "podcast-daily-2026-09-03-morning-news-es-MX.json",
+   "bytes": 7528,
+   "sha256": "e103e9cf541fa99bdaf7b92a1aaebc76ef4f9f8767d008f6a9363018079673ba",
+   "date": "2026-09-03",
+   "edition": "morning",
+   "programme": "news",
+   "programme_order": 0,
+   "segment_order": null,
+   "region": "es-MX",
+   "region_label": "México",
+   "title": "El noticiario matutino, jueves 3 de septiembre",
+   "title_en": "The morning news, Thursday 3 September",
+   "headline_en": "Venezuela signs eight major agreements with foreign oil companies",
+   "summary_en": [
+    "Venezuela signs eight major agreements with foreign oil companies",
+    "The producer Luis de Llano has been detained in the Sasha Sokol case",
+    "Pemex is looking for new contract arrangements to bring in private investment"
+   ]
+  },
+  {
+   "id": "es-MX-La agenda deportiva, jueves 3 de septiembre",
+   "file": "podcast-daily-2026-09-03-morning-sport-es-MX.json",
+   "bytes": 4305,
+   "sha256": "bb3e0d72e673a7b39bffb298340186a65c627aeea4250219e7c42ec1709369de",
+   "date": "2026-09-03",
+   "edition": "morning",
+   "programme": "sport",
+   "programme_order": 1,
+   "segment_order": null,
+   "region": "es-MX",
+   "region_label": "México",
+   "title": "La agenda deportiva, jueves 3 de septiembre",
+   "title_en": "Today's sport, Thursday 3 September",
+   "headline_en": "Monterrey and Toluca meet in the Leagues Cup final on Sunday",
+   "summary_en": [
+    "Monterrey and Toluca meet in the Leagues Cup final on Sunday",
+    "The NFL is weighing more regular season games in Mexico"
+   ]
+  },
+  {
+   "id": "es-MX-El clima, jueves 3 de septiembre",
+   "file": "podcast-daily-2026-09-03-morning-weather-es-MX.json",
+   "bytes": 4744,
+   "sha256": "09820c227ad0ed00b08ea5731c1de5c7cc599ff3dc720e641765e2846495ba10",
+   "date": "2026-09-03",
+   "edition": "morning",
+   "programme": "weather",
+   "programme_order": 2,
+   "segment_order": null,
+   "region": "es-MX",
+   "region_label": "México",
+   "title": "El clima, jueves 3 de septiembre",
+   "title_en": "Today's weather, Thursday 3 September",
+   "headline_en": "Thursday forecast for Ciudad de México, 3rd September",
+   "summary_en": [
+    "Thursday forecast for Ciudad de México, 3rd September",
+    "Thursday forecast for Guadalajara, 3rd September"
+   ]
+  },
+  {
+   "id": "es-MX-El noticiario matutino, martes 1 de septiembre",
+   "file": "podcast-daily-2026-09-01-morning-news-es-MX.json",
+   "bytes": 9368,
+   "sha256": "b0afe7ea4a698f25c325b707ca9e8b67e0cbd35ceb7e1792ad8af3adb6a2f0e7",
+   "date": "2026-09-01",
+   "edition": "morning",
+   "programme": "news",
+   "programme_order": 0,
+   "segment_order": null,
+   "region": "es-MX",
+   "region_label": "México",
+   "title": "El noticiario matutino, martes 1 de septiembre",
+   "title_en": "The morning news, Tuesday 1 September",
+   "headline_en": "Trump threatens to hit Iran hard",
+   "summary_en": [
+    "Trump threatens to hit Iran hard",
+    "Sheinbaum delivers her second annual report today",
+    "Iran's president says he is looking for a peace deal"
+   ]
+  },
+  {
+   "id": "es-MX-La agenda deportiva, martes 1 de septiembre",
+   "file": "podcast-daily-2026-09-01-morning-sport-es-MX.json",
+   "bytes": 4219,
+   "sha256": "55db438cde1e9bacc6874779754062a2afee61492303dd64b54a2e60106bd05c",
+   "date": "2026-09-01",
+   "edition": "morning",
+   "programme": "sport",
+   "programme_order": 1,
+   "segment_order": null,
+   "region": "es-MX",
+   "region_label": "México",
+   "title": "La agenda deportiva, martes 1 de septiembre",
+   "title_en": "Today's sport, Tuesday 1 September",
+   "headline_en": "Santiago Gimenez signs for Porto",
+   "summary_en": [
+    "Santiago Gimenez signs for Porto",
+    "Tickets for the NFL's return to Mexico go on sale on the 14th of September"
+   ]
+  },
+  {
+   "id": "es-MX-El clima, martes 1 de septiembre",
+   "file": "podcast-daily-2026-09-01-morning-weather-es-MX.json",
+   "bytes": 4686,
+   "sha256": "58f063c57ba58db738a9dedf457e489bb04c737b6a776486974a48f00349880d",
+   "date": "2026-09-01",
+   "edition": "morning",
+   "programme": "weather",
+   "programme_order": 2,
+   "segment_order": null,
+   "region": "es-MX",
+   "region_label": "México",
+   "title": "El clima, martes 1 de septiembre",
+   "title_en": "Today's weather, Tuesday 1 September",
+   "headline_en": "Tuesday forecast for Ciudad de México, 1st September",
+   "summary_en": [
+    "Tuesday forecast for Ciudad de México, 1st September",
+    "Tuesday forecast for Guadalajara, 1st September"
+   ]
+  },
+  {
+   "id": "es-MX-El noticiario matutino, lunes 31 de agosto",
+   "file": "podcast-daily-2026-08-31-morning-news-es-MX.json",
+   "bytes": 9742,
+   "sha256": "f3211d936484c5033d840c117cab4864dcd56eed39a90f940f3674d53e5a7d86",
+   "date": "2026-08-31",
+   "edition": "morning",
+   "programme": "news",
+   "programme_order": 0,
+   "segment_order": null,
+   "region": "es-MX",
+   "region_label": "México",
+   "title": "El noticiario matutino, lunes 31 de agosto",
+   "title_en": "The morning news, Monday 31 August",
+   "headline_en": "The United States struck Iran again and Tehran fired back at bases in Jordan",
+   "summary_en": [
+    "The United States struck Iran again and Tehran fired back at bases in Jordan",
+    "Morena picks Higinio Martinez to preside over the Senate, for ratification today",
+    "Sheinbaum sends Congress a national-security screen on foreign investment"
+   ]
+  },
+  {
+   "id": "es-MX-El clima, lunes 31 de agosto",
+   "file": "podcast-daily-2026-08-31-morning-weather-es-MX.json",
+   "bytes": 4954,
+   "sha256": "5c28467f396b884fe14dc67299fcb016b7625b43da53326dc58a76ae66196f6e",
+   "date": "2026-08-31",
+   "edition": "morning",
+   "programme": "weather",
+   "programme_order": 2,
+   "segment_order": null,
+   "region": "es-MX",
+   "region_label": "México",
+   "title": "El clima, lunes 31 de agosto",
+   "title_en": "Today's weather, Monday 31 August",
+   "headline_en": "Monday forecast for Ciudad de México, 31st August",
+   "summary_en": [
+    "Monday forecast for Ciudad de México, 31st August",
+    "Monday forecast for Guadalajara, 31st August"
+   ]
+  },
+  {
+   "id": "es-MX-El noticiario matutino, domingo 30 de agosto",
+   "file": "podcast-daily-2026-08-30-morning-news-es-MX.json",
+   "bytes": 10329,
+   "sha256": "35b460d58eac6630c40e5005ac379cdb75e84117193ca3778275dfbd9585bd92",
+   "date": "2026-08-30",
+   "edition": "morning",
+   "programme": "news",
+   "programme_order": 0,
+   "segment_order": null,
+   "region": "es-MX",
+   "region_label": "México",
+   "title": "El noticiario matutino, domingo 30 de agosto",
+   "title_en": "The morning news, Sunday 30 August",
+   "headline_en": "The Venezuela oil deal is set to run twenty-five years",
+   "summary_en": [
+    "The Venezuela oil deal is set to run twenty-five years",
+    "Mexico confirms three smugglers' drones destroyed at the border",
+    "A searching mother and her daughter shot in Culiacan"
+   ]
+  },
+  {
+   "id": "es-MX-La agenda deportiva, domingo 30 de agosto",
+   "file": "podcast-daily-2026-08-30-morning-sport-es-MX.json",
+   "bytes": 4284,
+   "sha256": "9bee3873931852b688ac441e162ce23ce53417a0fd8d3322c5901e0398508ad8",
+   "date": "2026-08-30",
+   "edition": "morning",
+   "programme": "sport",
+   "programme_order": 1,
+   "segment_order": null,
+   "region": "es-MX",
+   "region_label": "México",
+   "title": "La agenda deportiva, domingo 30 de agosto",
+   "title_en": "Today's sport, Sunday 30 August",
+   "headline_en": "The Mexico City marathon is run this morning",
+   "summary_en": [
+    "The Mexico City marathon is run this morning",
+    "Pogacar faces surgery after a fall at the Vuelta"
+   ]
+  },
+  {
+   "id": "es-MX-El clima, domingo 30 de agosto",
+   "file": "podcast-daily-2026-08-30-morning-weather-es-MX.json",
+   "bytes": 5386,
+   "sha256": "b98b92105e46a7dfe6f3c6daffdb77d0ce710eb0880e20457e22794c7d1237e6",
+   "date": "2026-08-30",
+   "edition": "morning",
+   "programme": "weather",
+   "programme_order": 2,
+   "segment_order": null,
+   "region": "es-MX",
+   "region_label": "México",
+   "title": "El clima, domingo 30 de agosto",
+   "title_en": "Today's weather, Sunday 30 August",
+   "headline_en": "Rain across much of Mexico today",
+   "summary_en": [
+    "Rain across much of Mexico today",
+    "Drizzle in Mexico City, up to twenty-three degrees"
+   ]
+  },
+  {
+   "id": "es-MX-El noticiario matutino, sábado 29 de agosto",
+   "file": "podcast-daily-2026-08-29-morning-news-es-MX.json",
+   "bytes": 11080,
+   "sha256": "4cf3d5ec650dc4b1be23a95bbb8917f2bb021a72144e34f07b8446acece0122b",
+   "date": "2026-08-29",
+   "edition": "morning",
+   "programme": "news",
+   "programme_order": 0,
+   "segment_order": null,
+   "region": "es-MX",
+   "region_label": "México",
+   "title": "El noticiario matutino, sábado 29 de agosto",
+   "title_en": "The morning news, Saturday 29 August",
+   "headline_en": "Venezuela and the United States announce an oil agreement",
+   "summary_en": [
+    "Venezuela and the United States announce an oil agreement",
+    "A financial operator for Los Chapitos is arrested in Mexicali",
+    "Volkswagen cuts a production shift at its Puebla plant"
+   ]
+  },
+  {
+   "id": "es-MX-La agenda deportiva, sábado 29 de agosto",
+   "file": "podcast-daily-2026-08-29-morning-sport-es-MX.json",
+   "bytes": 5118,
+   "sha256": "76cbfd348f0910f8453f810ca5c886660b6d0181286589dc2ce80d148cc9e4da",
+   "date": "2026-08-29",
+   "edition": "morning",
+   "programme": "sport",
+   "programme_order": 1,
+   "segment_order": null,
+   "region": "es-MX",
+   "region_label": "México",
+   "title": "La agenda deportiva, sábado 29 de agosto",
+   "title_en": "Today's sport, Saturday 29 August",
+   "headline_en": "The Mexico City marathon is run on Sunday",
+   "summary_en": [
+    "The Mexico City marathon is run on Sunday",
+    "Rafael Marquez names the coaching staff for Mexico's 2030 campaign"
+   ]
+  },
+  {
+   "id": "es-MX-El clima, sábado 29 de agosto",
+   "file": "podcast-daily-2026-08-29-morning-weather-es-MX.json",
+   "bytes": 6169,
+   "sha256": "7b76415f50b15f88b9b7b6fb9f98e9d852fff6adcf9765901a800c3747724d4f",
+   "date": "2026-08-29",
+   "edition": "morning",
+   "programme": "weather",
+   "programme_order": 2,
+   "segment_order": null,
+   "region": "es-MX",
+   "region_label": "México",
+   "title": "El clima, sábado 29 de agosto",
+   "title_en": "Today's weather, Saturday 29 August",
+   "headline_en": "The monsoon and tropical wave 33 keep rain over much of Mexico",
+   "summary_en": [
+    "The monsoon and tropical wave 33 keep rain over much of Mexico",
+    "Previsión para Ciudad de México, sábado 2026-08-29"
+   ]
+  },
+  {
+   "id": "es-MX-El noticiario matutino, viernes 28 de agosto",
+   "file": "podcast-daily-2026-08-28-morning-news-es-MX.json",
+   "bytes": 8588,
+   "sha256": "24541feea988184d8b869bc09eeb3dd431f79c0761f0e709ea2e779fa2827c27",
+   "date": "2026-08-28",
+   "edition": "morning",
+   "programme": "news",
+   "programme_order": 0,
+   "segment_order": null,
+   "region": "es-MX",
+   "region_label": "México",
+   "title": "El noticiario matutino, viernes 28 de agosto",
+   "title_en": "The morning news, Friday 28 August",
+   "headline_en": "King Harald of Norway has died",
+   "summary_en": [
+    "King Harald of Norway has died",
+    "Sheinbaum meets the Ayotzinapa families and promises justice",
+    "Mexican exports passed 80 billion dollars in July"
+   ]
+  },
+  {
+   "id": "es-MX-El clima, viernes 28 de agosto",
+   "file": "podcast-daily-2026-08-28-morning-weather-es-MX.json",
+   "bytes": 4712,
+   "sha256": "9795700f8d5da610c704eb022b63c40c4eef3a9b158aeb075078f6f33f2d5d47",
+   "date": "2026-08-28",
+   "edition": "morning",
+   "programme": "weather",
+   "programme_order": 2,
+   "segment_order": null,
+   "region": "es-MX",
+   "region_label": "México",
+   "title": "El clima, viernes 28 de agosto",
+   "title_en": "Today's weather, Friday 28 August",
+   "headline_en": "Previsión para Ciudad de México, viernes 2026-08-28",
+   "summary_en": [
+    "Previsión para Ciudad de México, viernes 2026-08-28",
+    "Previsión para Guadalajara, viernes 2026-08-28"
+   ]
+  },
+  {
+   "id": "es-MX-El noticiario matutino, jueves 27 de agosto",
+   "file": "podcast-daily-2026-08-27-morning-news-es-MX.json",
+   "bytes": 14697,
+   "sha256": "f86cda62f52e843a2bc3f2cb7f22c34c6e13d9e78d463a08528e787edd559a11",
+   "date": "2026-08-27",
+   "edition": "morning",
+   "programme": "news",
+   "programme_order": 0,
+   "segment_order": null,
+   "region": "es-MX",
+   "region_label": "México",
+   "title": "El noticiario matutino, jueves 27 de agosto",
+   "title_en": "The morning news, Thursday 27 August",
+   "headline_en": "A glacier collapse sets off huge floods on the Nepal to Tibet border",
+   "summary_en": [
+    "A glacier collapse sets off huge floods on the Nepal to Tibet border",
+    "Senator Enrique Inzunza leaves Morena's group in the Senate",
+    "The Electoral Tribunal orders the party Somos Mexico to change its name"
+   ]
+  },
+  {
+   "id": "es-MX-El clima, jueves 27 de agosto",
+   "file": "podcast-daily-2026-08-27-morning-weather-es-MX.json",
+   "bytes": 4634,
+   "sha256": "5f9e21e2b1594e1eb44f60dbf90a2e7e52a11087160f7376ce4aa2d1adee5f59",
+   "date": "2026-08-27",
+   "edition": "morning",
+   "programme": "weather",
+   "programme_order": 2,
+   "segment_order": null,
+   "region": "es-MX",
+   "region_label": "México",
+   "title": "El clima, jueves 27 de agosto",
+   "title_en": "Today's weather, Thursday 27 August",
+   "headline_en": "Previsión para Monterrey, jueves 2026-08-27",
+   "summary_en": [
+    "Previsión para Monterrey, jueves 2026-08-27",
+    "Previsión para Ciudad de México, jueves 2026-08-27"
+   ]
+  },
+  {
+   "id": "es-MX-El noticiario matutino, miércoles 26 de agosto",
+   "file": "podcast-daily-2026-08-26-morning-news-es-MX.json",
+   "bytes": 15927,
+   "sha256": "61ab3e2bb49ef1b84bbf805a5af65dd74abc3196f3c2d7036ee0208fde311238",
+   "date": "2026-08-26",
+   "edition": "morning",
+   "programme": "news",
+   "programme_order": 0,
+   "segment_order": null,
+   "region": "es-MX",
+   "region_label": "México",
+   "title": "El noticiario matutino, miércoles 26 de agosto",
+   "title_en": "The morning news, Wednesday 26 August",
+   "headline_en": "Four killed in another American strike on a boat in the Caribbean",
+   "summary_en": [
+    "Four killed in another American strike on a boat in the Caribbean",
+    "Graciela Dominguez takes over as interim governor of Sinaloa",
+    "Canada answers Washington with tariffs of up to fifty per cent"
+   ]
+  },
+  {
+   "id": "es-MX-El clima, miércoles 26 de agosto",
+   "file": "podcast-daily-2026-08-26-morning-weather-es-MX.json",
+   "bytes": 4399,
+   "sha256": "5430c5bb52ba1d3257d3ac3c53c625fd8311f0c5862b9c8d977408258b2e4130",
+   "date": "2026-08-26",
+   "edition": "morning",
+   "programme": "weather",
+   "programme_order": 2,
+   "segment_order": null,
+   "region": "es-MX",
+   "region_label": "México",
+   "title": "El clima, miércoles 26 de agosto",
+   "title_en": "Today's weather, Wednesday 26 August",
+   "headline_en": "Previsión para Monterrey, miércoles 2026-08-26",
+   "summary_en": [
+    "Previsión para Monterrey, miércoles 2026-08-26",
+    "Previsión para Ciudad de México, miércoles 2026-08-26"
+   ]
+  },
+  {
+   "id": "es-MX-El noticiario matutino, martes 25 de agosto",
+   "file": "podcast-daily-2026-08-25-morning-news-es-MX.json",
+   "bytes": 13485,
+   "sha256": "93841e43f7b0e1e7e03e9623adaae1dac993533b3515dc6c659dd0c5dd4be452",
+   "date": "2026-08-25",
+   "edition": "morning",
+   "programme": "news",
+   "programme_order": 0,
+   "segment_order": null,
+   "region": "es-MX",
+   "region_label": "México",
+   "title": "El noticiario matutino, martes 25 de agosto",
+   "title_en": "The morning news, Tuesday 25 August",
+   "headline_en": "Trump raises tariffs on Canadian cars and steel to fifty per cent from 2027",
+   "summary_en": [
+    "Trump raises tariffs on Canadian cars and steel to fifty per cent from 2027",
+    "The Sinaloa Congress meets this morning to name an interim governor",
+    "Foreign direct investment reaches its highest first-half level on record"
+   ]
+  },
+  {
+   "id": "es-MX-El clima, martes 25 de agosto",
+   "file": "podcast-daily-2026-08-25-morning-weather-es-MX.json",
+   "bytes": 5309,
+   "sha256": "1100ac6829def107c5b0d4bf94c5ccf6f792fd25c956f2b4a08ca07dc296285b",
+   "date": "2026-08-25",
+   "edition": "morning",
+   "programme": "weather",
+   "programme_order": 2,
+   "segment_order": null,
+   "region": "es-MX",
+   "region_label": "México",
+   "title": "El clima, martes 25 de agosto",
+   "title_en": "Today's weather, Tuesday 25 August",
+   "headline_en": "Previsión para Ciudad de México, martes 2026-08-25",
+   "summary_en": [
+    "Previsión para Ciudad de México, martes 2026-08-25",
+    "Previsión para Guadalajara, martes 2026-08-25"
+   ]
+  }
+ ]
 }

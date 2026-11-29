@@ -3,5 +3,739 @@
  "channel": "daily",
  "dialect": "es-CO",
  "base": "https://pshoben.github.io/podyglot-daily/",
- "episodes": []
+ "episodes": [
+  {
+   "id": "es-CO-La actualidad de la mañana, domingo 13 de septiembre",
+   "file": "podcast-daily-2026-09-13-morning-news-es-CO.json",
+   "bytes": 17414,
+   "sha256": "fc3e4907739186716ee66dd24f7828b57c830e9db5a43905e730c607bf721ab1",
+   "date": "2026-09-13",
+   "edition": "morning",
+   "programme": "news",
+   "programme_order": 0,
+   "segment_order": null,
+   "region": "es-CO",
+   "region_label": "Colombia",
+   "title": "La actualidad de la mañana, domingo 13 de septiembre",
+   "title_en": "The morning news, Sunday 13 September",
+   "headline_en": "Anthropic's chief asks AI companies to slow down, and the heads of OpenAI and xAI say they agree",
+   "summary_en": [
+    "Anthropic's chief asks AI companies to slow down, and the heads of OpenAI and xAI say they agree",
+    "Search and rescue is under way for a light aircraft missing on the Condoto to Guaymaral route with five people on board",
+    "Trump hits back at the calls to slow artificial intelligence down"
+   ]
+  },
+  {
+   "id": "es-CO-La jornada deportiva, domingo 13 de septiembre",
+   "file": "podcast-daily-2026-09-13-morning-sport-es-CO.json",
+   "bytes": 6786,
+   "sha256": "60728d91a74f8c0c07b2ccd351a1d63dbd2d6cff8a4f9683f7b4f231bf0d29ed",
+   "date": "2026-09-13",
+   "edition": "morning",
+   "programme": "sport",
+   "programme_order": 1,
+   "segment_order": null,
+   "region": "es-CO",
+   "region_label": "Colombia",
+   "title": "La jornada deportiva, domingo 13 de septiembre",
+   "title_en": "Today's sport, Sunday 13 September",
+   "headline_en": "James Rodriguez is presented as an Atletico Nacional player at the Atanasio Girardot",
+   "summary_en": [
+    "James Rodriguez is presented as an Atletico Nacional player at the Atanasio Girardot",
+    "James Rodriguez says the Junior talks are in the past, and returns to Colombian football after 18 years"
+   ]
+  },
+  {
+   "id": "es-CO-El clima de hoy, domingo 13 de septiembre",
+   "file": "podcast-daily-2026-09-13-morning-weather-es-CO.json",
+   "bytes": 5280,
+   "sha256": "c0d83f0caab502e823c4774bb87aaf2bba6919503a783ea2ff5a57344060088c",
+   "date": "2026-09-13",
+   "edition": "morning",
+   "programme": "weather",
+   "programme_order": 2,
+   "segment_order": null,
+   "region": "es-CO",
+   "region_label": "Colombia",
+   "title": "El clima de hoy, domingo 13 de septiembre",
+   "title_en": "Today's weather, Sunday 13 September",
+   "headline_en": "Ideam expects rain to intensify in the Andean, Caribbean and Pacific regions through the day",
+   "summary_en": [
+    "Ideam expects rain to intensify in the Andean, Caribbean and Pacific regions through the day",
+    "Bogotá runs between 11 and 19 degrees, with drizzle and a 100 per cent chance of rain"
+   ]
+  },
+  {
+   "id": "es-CO-La actualidad de la mañana, miércoles 9 de septiembre",
+   "file": "podcast-daily-2026-09-09-morning-news-es-CO.json",
+   "bytes": 14147,
+   "sha256": "957011133f5397a28d246902752258533184f5c81a912809b9c19ddb24bf2020",
+   "date": "2026-09-09",
+   "edition": "morning",
+   "programme": "news",
+   "programme_order": 0,
+   "segment_order": null,
+   "region": "es-CO",
+   "region_label": "Colombia",
+   "title": "La actualidad de la mañana, miércoles 9 de septiembre",
+   "title_en": "The morning news, Wednesday 9 September",
+   "headline_en": "Brent crude back in three figures as the United States and Iran escalate, after Washington confirms five Iranian tankers destroyed",
+   "summary_en": [
+    "Brent crude back in three figures as the United States and Iran escalate, after Washington confirms five Iranian tankers destroyed",
+    "De La Espriella and Marco Rubio agree the Barranquilla Accords, and a new stage of cooperation",
+    "Government says lifting the gun-carry suspension is not free carry, and Indumil's website crashes"
+   ]
+  },
+  {
+   "id": "es-CO-La jornada deportiva, miércoles 9 de septiembre",
+   "file": "podcast-daily-2026-09-09-morning-sport-es-CO.json",
+   "bytes": 4701,
+   "sha256": "5e9ed613f449805daab61cfcec3af8c2cb42d9ba9492fee3f2a8bdb60610afe0",
+   "date": "2026-09-09",
+   "edition": "morning",
+   "programme": "sport",
+   "programme_order": 1,
+   "segment_order": null,
+   "region": "es-CO",
+   "region_label": "Colombia",
+   "title": "La jornada deportiva, miércoles 9 de septiembre",
+   "title_en": "Today's sport, Wednesday 9 September",
+   "headline_en": "Deportivo Pasto host Independiente Medellin tonight in the Copa BetPlay",
+   "summary_en": [
+    "Deportivo Pasto host Independiente Medellin tonight in the Copa BetPlay",
+    "Sporting Lisbon host Galatasaray in the Champions League, with a Colombian on each side"
+   ]
+  },
+  {
+   "id": "es-CO-El clima de hoy, miércoles 9 de septiembre",
+   "file": "podcast-daily-2026-09-09-morning-weather-es-CO.json",
+   "bytes": 4607,
+   "sha256": "3c5102e58ebcf6d8128bf59258ddfc2de8825e815d024fce6574b25731e50c9f",
+   "date": "2026-09-09",
+   "edition": "morning",
+   "programme": "weather",
+   "programme_order": 2,
+   "segment_order": null,
+   "region": "es-CO",
+   "region_label": "Colombia",
+   "title": "El clima de hoy, miércoles 9 de septiembre",
+   "title_en": "Today's weather, Wednesday 9 September",
+   "headline_en": "Cali: drizzle, a 94 per cent chance of rain and a high of 30 degrees",
+   "summary_en": [
+    "Cali: drizzle, a 94 per cent chance of rain and a high of 30 degrees",
+    "Bogotá runs between 12 and 21 degrees, with drizzle and rain almost certain at 97 per cent"
+   ]
+  },
+  {
+   "id": "es-CO-La actualidad de la mañana, martes 8 de septiembre",
+   "file": "podcast-daily-2026-09-08-morning-news-es-CO.json",
+   "bytes": 14097,
+   "sha256": "e781f19d53355adc5ff22b3d3e4c004800867a8652a2cbf7269594633d56f9eb",
+   "date": "2026-09-08",
+   "edition": "morning",
+   "programme": "news",
+   "programme_order": 0,
+   "segment_order": null,
+   "region": "es-CO",
+   "region_label": "Colombia",
+   "title": "La actualidad de la mañana, martes 8 de septiembre",
+   "title_en": "The morning news, Tuesday 8 September",
+   "headline_en": "Canada's retaliatory tariffs on United States goods take effect, and Trump threatens to stop Bombardier sales",
+   "summary_en": [
+    "Canada's retaliatory tariffs on United States goods take effect, and Trump threatens to stop Bombardier sales",
+    "Marco Rubio meets President De La Espriella in Barranquilla, the first visit to Colombia by a United States Secretary of State",
+    "Antioquia's government says FARC dissidents have threatened the mayors of three towns in the north of the department"
+   ]
+  },
+  {
+   "id": "es-CO-La jornada deportiva, martes 8 de septiembre",
+   "file": "podcast-daily-2026-09-08-morning-sport-es-CO.json",
+   "bytes": 4192,
+   "sha256": "7be4cf665248fbc72827980271d0b801fa8cdca4f9d56051b40ab52b431e3e24",
+   "date": "2026-09-08",
+   "edition": "morning",
+   "programme": "sport",
+   "programme_order": 1,
+   "segment_order": null,
+   "region": "es-CO",
+   "region_label": "Colombia",
+   "title": "La jornada deportiva, martes 8 de septiembre",
+   "title_en": "Today's sport, Tuesday 8 September",
+   "headline_en": "Football: Santa Fe open their Copa Sudamericana tie against Vasco da Gama at El Campin today, with three new signings arriving for the tie",
+   "summary_en": [
+    "Football: Santa Fe open their Copa Sudamericana tie against Vasco da Gama at El Campin today, with three new signings arriving for the tie",
+    "Cycling: the Vuelta a Espana starts its third and final week today with five Colombians in the race"
+   ]
+  },
+  {
+   "id": "es-CO-El clima de hoy, martes 8 de septiembre",
+   "file": "podcast-daily-2026-09-08-morning-weather-es-CO.json",
+   "bytes": 4928,
+   "sha256": "f570ac229e75b3e7adcfb7d8bef371c684e9fc72ff278222ad8940267d32331d",
+   "date": "2026-09-08",
+   "edition": "morning",
+   "programme": "weather",
+   "programme_order": 2,
+   "segment_order": null,
+   "region": "es-CO",
+   "region_label": "Colombia",
+   "title": "El clima de hoy, martes 8 de septiembre",
+   "title_en": "Today's weather, Tuesday 8 September",
+   "headline_en": "Medellín: drizzle but only an 18 per cent chance of rain, and a high of 29 degrees",
+   "summary_en": [
+    "Medellín: drizzle but only an 18 per cent chance of rain, and a high of 29 degrees",
+    "Cali reaches 31 degrees, with drizzle and a 21 per cent risk of rain"
+   ]
+  },
+  {
+   "id": "es-CO-La actualidad de la mañana, lunes 7 de septiembre",
+   "file": "podcast-daily-2026-09-07-morning-news-es-CO.json",
+   "bytes": 12439,
+   "sha256": "cf52897e89e54aebb8b435c54462487e527329c30adc3ca16f08134aef1d634a",
+   "date": "2026-09-07",
+   "edition": "morning",
+   "programme": "news",
+   "programme_order": 0,
+   "segment_order": null,
+   "region": "es-CO",
+   "region_label": "Colombia",
+   "title": "La actualidad de la mañana, lunes 7 de septiembre",
+   "title_en": "The morning news, Monday 7 September",
+   "headline_en": "US Secretary of State Marco Rubio meets President De La Espriella in Barranquilla on Tuesday",
+   "summary_en": [
+    "US Secretary of State Marco Rubio meets President De La Espriella in Barranquilla on Tuesday",
+    "About 40,000 Colombian traffic-camera tickets may have been issued irregularly, a government review finds",
+    "Roy Barreras quits politics and medicine to devote himself to literature"
+   ]
+  },
+  {
+   "id": "es-CO-El clima de hoy, lunes 7 de septiembre",
+   "file": "podcast-daily-2026-09-07-morning-weather-es-CO.json",
+   "bytes": 6402,
+   "sha256": "315f345339764dbc7b4f64f6bd0bbac29bd394fa7b05097b599124f04e498eed",
+   "date": "2026-09-07",
+   "edition": "morning",
+   "programme": "weather",
+   "programme_order": 2,
+   "segment_order": null,
+   "region": "es-CO",
+   "region_label": "Colombia",
+   "title": "El clima de hoy, lunes 7 de septiembre",
+   "title_en": "Today's weather, Monday 7 September",
+   "headline_en": "Ideam records 38 degrees or more in six Colombian towns, and lows below three degrees at Paipa",
+   "summary_en": [
+    "Ideam records 38 degrees or more in six Colombian towns, and lows below three degrees at Paipa",
+    "Bogotá: drizzle, a 94 per cent chance of rain and a high of 19 degrees"
+   ]
+  },
+  {
+   "id": "es-CO-La actualidad de la mañana, sábado 5 de septiembre",
+   "file": "podcast-daily-2026-09-05-morning-news-es-CO.json",
+   "bytes": 8076,
+   "sha256": "07fd5e08ef306c5f2cc400e2a532c9e2f61efec3199fc85fa2c693b3308ffdd8",
+   "date": "2026-09-05",
+   "edition": "morning",
+   "programme": "news",
+   "programme_order": 0,
+   "segment_order": null,
+   "region": "es-CO",
+   "region_label": "Colombia",
+   "title": "La actualidad de la mañana, sábado 5 de septiembre",
+   "title_en": "The morning news, Saturday 5 September",
+   "headline_en": "Colombian businessman Jaime Gilinski signs a 25-year Venezuelan oil block deal",
+   "summary_en": [
+    "Colombian businessman Jaime Gilinski signs a 25-year Venezuelan oil block deal",
+    "Drone swarm attacks a Colombian army battalion at Ocaña",
+    "Two soldiers dead in the Ocaña attack, El Tiempo and Semana report"
+   ]
+  },
+  {
+   "id": "es-CO-La jornada deportiva, sábado 5 de septiembre",
+   "file": "podcast-daily-2026-09-05-morning-sport-es-CO.json",
+   "bytes": 4718,
+   "sha256": "cb171344c033f2ad7adc621398190b6e3765a7374095df8154a711263b331b64",
+   "date": "2026-09-05",
+   "edition": "morning",
+   "programme": "sport",
+   "programme_order": 1,
+   "segment_order": null,
+   "region": "es-CO",
+   "region_label": "Colombia",
+   "title": "La jornada deportiva, sábado 5 de septiembre",
+   "title_en": "Today's sport, Saturday 5 September",
+   "headline_en": "Atlético Nacional and América de Cali meet in a Miami football friendly",
+   "summary_en": [
+    "Atlético Nacional and América de Cali meet in a Miami football friendly",
+    "Alberto Gamero back in charge at football club Millonarios"
+   ]
+  },
+  {
+   "id": "es-CO-El clima de hoy, sábado 5 de septiembre",
+   "file": "podcast-daily-2026-09-05-morning-weather-es-CO.json",
+   "bytes": 5777,
+   "sha256": "b14caf66c5e47cd5f6fe6bb9424bb96508111ad0bf3c840e51f92524356d0c62",
+   "date": "2026-09-05",
+   "edition": "morning",
+   "programme": "weather",
+   "programme_order": 2,
+   "segment_order": null,
+   "region": "es-CO",
+   "region_label": "Colombia",
+   "title": "El clima de hoy, sábado 5 de septiembre",
+   "title_en": "Today's weather, Saturday 5 September",
+   "headline_en": "Ideam puts 159 municipalities under a forest fire alert",
+   "summary_en": [
+    "Ideam puts 159 municipalities under a forest fire alert",
+    "Saturday forecast for Bogotá, 5th September"
+   ]
+  },
+  {
+   "id": "es-CO-La actualidad de la mañana, viernes 4 de septiembre",
+   "file": "podcast-daily-2026-09-04-morning-news-es-CO.json",
+   "bytes": 9219,
+   "sha256": "76a7c329a53d3092e93bf21c0d9989dc308324077eb0ad0ac8a12e4e067d9a48",
+   "date": "2026-09-04",
+   "edition": "morning",
+   "programme": "news",
+   "programme_order": 0,
+   "segment_order": null,
+   "region": "es-CO",
+   "region_label": "Colombia",
+   "title": "La actualidad de la mañana, viernes 4 de septiembre",
+   "title_en": "The morning news, Friday 4 September",
+   "headline_en": "Milei announces a decree on sanctions over the Malvinas waters",
+   "summary_en": [
+    "Milei announces a decree on sanctions over the Malvinas waters",
+    "Former governor Kiko Gómez moved to another prison after a cell search",
+    "Mancuso gives evidence in the Uribe massacres inquiry"
+   ]
+  },
+  {
+   "id": "es-CO-El clima de hoy, viernes 4 de septiembre",
+   "file": "podcast-daily-2026-09-04-morning-weather-es-CO.json",
+   "bytes": 5023,
+   "sha256": "d54f0a57028c36f13aafcf29959606b271548b06b17ab31afbd944780952e9bf",
+   "date": "2026-09-04",
+   "edition": "morning",
+   "programme": "weather",
+   "programme_order": 2,
+   "segment_order": null,
+   "region": "es-CO",
+   "region_label": "Colombia",
+   "title": "El clima de hoy, viernes 4 de septiembre",
+   "title_en": "Today's weather, Friday 4 September",
+   "headline_en": "Friday forecast for Bogotá, 4th September",
+   "summary_en": [
+    "Friday forecast for Bogotá, 4th September",
+    "Friday forecast for Cali, 4th September"
+   ]
+  },
+  {
+   "id": "es-CO-La actualidad de la mañana, martes 1 de septiembre",
+   "file": "podcast-daily-2026-09-01-morning-news-es-CO.json",
+   "bytes": 9070,
+   "sha256": "beaf74a3abbb29d782c49fab15366f0124d173d36824e9e9d060a2eb20b72efe",
+   "date": "2026-09-01",
+   "edition": "morning",
+   "programme": "news",
+   "programme_order": 0,
+   "segment_order": null,
+   "region": "es-CO",
+   "region_label": "Colombia",
+   "title": "La actualidad de la mañana, martes 1 de septiembre",
+   "title_en": "The morning news, Tuesday 1 September",
+   "headline_en": "The White House sets out the terms of the oil deal with Venezuela",
+   "summary_en": [
+    "The White House sets out the terms of the oil deal with Venezuela",
+    "A car bomb at the Los Patios police station kills one and wounds eleven",
+    "Washington is after 65,000 million barrels in seventeen fields"
+   ]
+  },
+  {
+   "id": "es-CO-La jornada deportiva, martes 1 de septiembre",
+   "file": "podcast-daily-2026-09-01-morning-sport-es-CO.json",
+   "bytes": 4323,
+   "sha256": "57537f5f70be7474854d8470b243f89e84ab376e4f3e35918d13fd991c5c9357",
+   "date": "2026-09-01",
+   "edition": "morning",
+   "programme": "sport",
+   "programme_order": 1,
+   "segment_order": null,
+   "region": "es-CO",
+   "region_label": "Colombia",
+   "title": "La jornada deportiva, martes 1 de septiembre",
+   "title_en": "Today's sport, Tuesday 1 September",
+   "headline_en": "Pogacar has surgery on his collarbone",
+   "summary_en": [
+    "Pogacar has surgery on his collarbone",
+    "Junior hunts a coach after Alfredo Arias leaves"
+   ]
+  },
+  {
+   "id": "es-CO-El clima de hoy, martes 1 de septiembre",
+   "file": "podcast-daily-2026-09-01-morning-weather-es-CO.json",
+   "bytes": 4500,
+   "sha256": "5c359a9187efd3f84f293709dd382809a96b8ce92a316b589f91f5b9f4c08e7d",
+   "date": "2026-09-01",
+   "edition": "morning",
+   "programme": "weather",
+   "programme_order": 2,
+   "segment_order": null,
+   "region": "es-CO",
+   "region_label": "Colombia",
+   "title": "El clima de hoy, martes 1 de septiembre",
+   "title_en": "Today's weather, Tuesday 1 September",
+   "headline_en": "Tuesday forecast for Cali, 1st September",
+   "summary_en": [
+    "Tuesday forecast for Cali, 1st September",
+    "Tuesday forecast for Bogotá, 1st September"
+   ]
+  },
+  {
+   "id": "es-CO-La actualidad de la mañana, lunes 31 de agosto",
+   "file": "podcast-daily-2026-08-31-morning-news-es-CO.json",
+   "bytes": 15079,
+   "sha256": "7b7d5ec0fd520f9dcff4af7b7efc9604e490cb2e60bc4c109d6a8dc40c95e447",
+   "date": "2026-08-31",
+   "edition": "morning",
+   "programme": "news",
+   "programme_order": 0,
+   "segment_order": null,
+   "region": "es-CO",
+   "region_label": "Colombia",
+   "title": "La actualidad de la mañana, lunes 31 de agosto",
+   "title_en": "The morning news, Monday 31 August",
+   "headline_en": "Iran and the United States exchange attacks for the first time in a month",
+   "summary_en": [
+    "Iran and the United States exchange attacks for the first time in a month",
+    "De La Espriella announces an anti-corruption search bloc under his own office",
+    "The president apologised, on a judge's order, for the religious act at his inauguration"
+   ]
+  },
+  {
+   "id": "es-CO-La jornada deportiva, lunes 31 de agosto",
+   "file": "podcast-daily-2026-08-31-morning-sport-es-CO.json",
+   "bytes": 4363,
+   "sha256": "693ee598d4462b71fc2c2e35e8883b3bfbd74f0c81ba67db1f7d12f5440e327a",
+   "date": "2026-08-31",
+   "edition": "morning",
+   "programme": "sport",
+   "programme_order": 1,
+   "segment_order": null,
+   "region": "es-CO",
+   "region_label": "Colombia",
+   "title": "La jornada deportiva, lunes 31 de agosto",
+   "title_en": "Today's sport, Monday 31 August",
+   "headline_en": "Daniel Munoz leaves Crystal Palace for Nottingham Forest on a three-year deal",
+   "summary_en": [
+    "Daniel Munoz leaves Crystal Palace for Nottingham Forest on a three-year deal"
+   ]
+  },
+  {
+   "id": "es-CO-El clima de hoy, lunes 31 de agosto",
+   "file": "podcast-daily-2026-08-31-morning-weather-es-CO.json",
+   "bytes": 4687,
+   "sha256": "8ef0b2eb269b0c6b9dcb47b4c7b4270156499109ddf3d8b4bbc2849390914679",
+   "date": "2026-08-31",
+   "edition": "morning",
+   "programme": "weather",
+   "programme_order": 2,
+   "segment_order": null,
+   "region": "es-CO",
+   "region_label": "Colombia",
+   "title": "El clima de hoy, lunes 31 de agosto",
+   "title_en": "Today's weather, Monday 31 August",
+   "headline_en": "Monday forecast for Bogotá, 31st August",
+   "summary_en": [
+    "Monday forecast for Bogotá, 31st August",
+    "Monday forecast for Medellín, 31st August"
+   ]
+  },
+  {
+   "id": "es-CO-La actualidad de la mañana, domingo 30 de agosto",
+   "file": "podcast-daily-2026-08-30-morning-news-es-CO.json",
+   "bytes": 8262,
+   "sha256": "741679f65fd5187b6d46fdddea1b24fb6d6d91e3d8ea3531134aa8e460322bc5",
+   "date": "2026-08-30",
+   "edition": "morning",
+   "programme": "news",
+   "programme_order": 0,
+   "segment_order": null,
+   "region": "es-CO",
+   "region_label": "Colombia",
+   "title": "La actualidad de la mañana, domingo 30 de agosto",
+   "title_en": "The morning news, Sunday 30 August",
+   "headline_en": "The government freezes petrol and diesel prices for September",
+   "summary_en": [
+    "The government freezes petrol and diesel prices for September",
+    "Three killed as a bus and a lorry collide near Manizales",
+    "Hospitals told to get ready for El Nino"
+   ]
+  },
+  {
+   "id": "es-CO-El clima de hoy, domingo 30 de agosto",
+   "file": "podcast-daily-2026-08-30-morning-weather-es-CO.json",
+   "bytes": 5361,
+   "sha256": "4b5dbc9aff7c7bff6a7509d4027e7c721a4b592ea9cc1e8aa3264a6d8f11ec71",
+   "date": "2026-08-30",
+   "edition": "morning",
+   "programme": "weather",
+   "programme_order": 2,
+   "segment_order": null,
+   "region": "es-CO",
+   "region_label": "Colombia",
+   "title": "El clima de hoy, domingo 30 de agosto",
+   "title_en": "Today's weather, Sunday 30 August",
+   "headline_en": "Ten hours of rain flood homes and roads in Quibdo",
+   "summary_en": [
+    "Ten hours of rain flood homes and roads in Quibdo",
+    "Drizzle all day in Bogota"
+   ]
+  },
+  {
+   "id": "es-CO-La actualidad de la mañana, sábado 29 de agosto",
+   "file": "podcast-daily-2026-08-29-morning-news-es-CO.json",
+   "bytes": 8352,
+   "sha256": "77cc0be9dbf3cacc877447669e4a8bdd269706dd94c8451c1247e552ab3773e9",
+   "date": "2026-08-29",
+   "edition": "morning",
+   "programme": "news",
+   "programme_order": 0,
+   "segment_order": null,
+   "region": "es-CO",
+   "region_label": "Colombia",
+   "title": "La actualidad de la mañana, sábado 29 de agosto",
+   "title_en": "The morning news, Saturday 29 August",
+   "headline_en": "Nepal and China are counting the victims of the border floods",
+   "summary_en": [
+    "Nepal and China are counting the victims of the border floods",
+    "A magnitude 3.9 earthquake shakes Choco early on Saturday",
+    "The finance minister announces a 21.9 trillion peso spending cut"
+   ]
+  },
+  {
+   "id": "es-CO-La jornada deportiva, sábado 29 de agosto",
+   "file": "podcast-daily-2026-08-29-morning-sport-es-CO.json",
+   "bytes": 4106,
+   "sha256": "ad112a20bbd8198e0cdaab1448ccf0036e6c1d0ce23465d494a677185097ff3f",
+   "date": "2026-08-29",
+   "edition": "morning",
+   "programme": "sport",
+   "programme_order": 1,
+   "segment_order": null,
+   "region": "es-CO",
+   "region_label": "Colombia",
+   "title": "La jornada deportiva, sábado 29 de agosto",
+   "title_en": "Today's sport, Saturday 29 August",
+   "headline_en": "IndyCar says the Barranquilla race is still under negotiation",
+   "summary_en": [
+    "IndyCar says the Barranquilla race is still under negotiation",
+    "A Santa Fe player speaks about his depression"
+   ]
+  },
+  {
+   "id": "es-CO-El clima de hoy, sábado 29 de agosto",
+   "file": "podcast-daily-2026-08-29-morning-weather-es-CO.json",
+   "bytes": 4637,
+   "sha256": "a37c6334f4e1a513719a694f0534da32ffb74561547329156bbda9b3e28d8828",
+   "date": "2026-08-29",
+   "edition": "morning",
+   "programme": "weather",
+   "programme_order": 2,
+   "segment_order": null,
+   "region": "es-CO",
+   "region_label": "Colombia",
+   "title": "El clima de hoy, sábado 29 de agosto",
+   "title_en": "Today's weather, Saturday 29 August",
+   "headline_en": "Previsión para Cali, sábado 2026-08-29",
+   "summary_en": [
+    "Previsión para Cali, sábado 2026-08-29",
+    "Previsión para Medellín, sábado 2026-08-29"
+   ]
+  },
+  {
+   "id": "es-CO-La actualidad de la mañana, viernes 28 de agosto",
+   "file": "podcast-daily-2026-08-28-morning-news-es-CO.json",
+   "bytes": 10829,
+   "sha256": "e54ba15730ea6da6cd402c1c119ec553519855c26638eb7ed6801f778f05a1d1",
+   "date": "2026-08-28",
+   "edition": "morning",
+   "programme": "news",
+   "programme_order": 0,
+   "segment_order": null,
+   "region": "es-CO",
+   "region_label": "Colombia",
+   "title": "La actualidad de la mañana, viernes 28 de agosto",
+   "title_en": "The morning news, Friday 28 August",
+   "headline_en": "The toll from the Himalayan floods is still rising",
+   "summary_en": [
+    "The toll from the Himalayan floods is still rising",
+    "A retired colonel admits responsibility for 38 murders before the JEP",
+    "The authorities suspect the Tolima fires were started deliberately"
+   ]
+  },
+  {
+   "id": "es-CO-El clima de hoy, viernes 28 de agosto",
+   "file": "podcast-daily-2026-08-28-morning-weather-es-CO.json",
+   "bytes": 4180,
+   "sha256": "3eacdea39f24776dc3734f534d2bf9477c74d054d3570ca3a0ea4042ae2bfb27",
+   "date": "2026-08-28",
+   "edition": "morning",
+   "programme": "weather",
+   "programme_order": 2,
+   "segment_order": null,
+   "region": "es-CO",
+   "region_label": "Colombia",
+   "title": "El clima de hoy, viernes 28 de agosto",
+   "title_en": "Today's weather, Friday 28 August",
+   "headline_en": "Previsión para Bogotá, viernes 2026-08-28",
+   "summary_en": [
+    "Previsión para Bogotá, viernes 2026-08-28",
+    "Previsión para Medellín, viernes 2026-08-28"
+   ]
+  },
+  {
+   "id": "es-CO-La actualidad de la mañana, jueves 27 de agosto",
+   "file": "podcast-daily-2026-08-27-morning-news-es-CO.json",
+   "bytes": 10838,
+   "sha256": "172706cf1eddcb0e7bc21f9594f43da9538878c13d68fd58087a3b19fa2c0b91",
+   "date": "2026-08-27",
+   "edition": "morning",
+   "programme": "news",
+   "programme_order": 0,
+   "segment_order": null,
+   "region": "es-CO",
+   "region_label": "Colombia",
+   "title": "La actualidad de la mañana, jueves 27 de agosto",
+   "title_en": "The morning news, Thursday 27 August",
+   "headline_en": "A torrent of mud buries buildings on the Nepal to China border",
+   "summary_en": [
+    "A torrent of mud buries buildings on the Nepal to China border",
+    "The president signs five extradition orders to the United States",
+    "The president travels to Ibague today over the Tolima fires"
+   ]
+  },
+  {
+   "id": "es-CO-El clima de hoy, jueves 27 de agosto",
+   "file": "podcast-daily-2026-08-27-morning-weather-es-CO.json",
+   "bytes": 5111,
+   "sha256": "fdd80f6e09290664628e2b92934104d96723d40b58385e615cfa2039a5157b1d",
+   "date": "2026-08-27",
+   "edition": "morning",
+   "programme": "weather",
+   "programme_order": 2,
+   "segment_order": null,
+   "region": "es-CO",
+   "region_label": "Colombia",
+   "title": "El clima de hoy, jueves 27 de agosto",
+   "title_en": "Today's weather, Thursday 27 August",
+   "headline_en": "Previsión para Bogotá, jueves 2026-08-27",
+   "summary_en": [
+    "Previsión para Bogotá, jueves 2026-08-27",
+    "Previsión para Cali, jueves 2026-08-27"
+   ]
+  },
+  {
+   "id": "es-CO-La actualidad de la mañana, miércoles 26 de agosto",
+   "file": "podcast-daily-2026-08-26-morning-news-es-CO.json",
+   "bytes": 14399,
+   "sha256": "03932e022981fcbbc694b70683c25f62de3d65d44537559ea1fdcf09b4c14665",
+   "date": "2026-08-26",
+   "edition": "morning",
+   "programme": "news",
+   "programme_order": 0,
+   "segment_order": null,
+   "region": "es-CO",
+   "region_label": "Colombia",
+   "title": "La actualidad de la mañana, miércoles 26 de agosto",
+   "title_en": "The morning news, Wednesday 26 August",
+   "headline_en": "The Constitutional Court upholds the pension reform and sends nine articles back",
+   "summary_en": [
+    "The Constitutional Court upholds the pension reform and sends nine articles back",
+    "Congress elects the nine magistrates of the electoral council",
+    "Washington suspends immigrant visa appointments worldwide"
+   ]
+  },
+  {
+   "id": "es-CO-El clima de hoy, miércoles 26 de agosto",
+   "file": "podcast-daily-2026-08-26-morning-weather-es-CO.json",
+   "bytes": 4533,
+   "sha256": "b9d984ec6bf32ca2178ad9ee82e437e3fbc95bf40ec7c72fc4be61e4ab80dc32",
+   "date": "2026-08-26",
+   "edition": "morning",
+   "programme": "weather",
+   "programme_order": 2,
+   "segment_order": null,
+   "region": "es-CO",
+   "region_label": "Colombia",
+   "title": "El clima de hoy, miércoles 26 de agosto",
+   "title_en": "Today's weather, Wednesday 26 August",
+   "headline_en": "Previsión para Bogotá, miércoles 2026-08-26",
+   "summary_en": [
+    "Previsión para Bogotá, miércoles 2026-08-26",
+    "Previsión para Cali, miércoles 2026-08-26"
+   ]
+  },
+  {
+   "id": "es-CO-La actualidad de la mañana, martes 25 de agosto",
+   "file": "podcast-daily-2026-08-25-morning-news-es-CO.json",
+   "bytes": 11719,
+   "sha256": "b18d4fbb5ab87e14cccc1fbf2a98cead91a442acb7ebbc7ceb38cb0ab0988aa8",
+   "date": "2026-08-25",
+   "edition": "morning",
+   "programme": "news",
+   "programme_order": 0,
+   "segment_order": null,
+   "region": "es-CO",
+   "region_label": "Colombia",
+   "title": "La actualidad de la mañana, martes 25 de agosto",
+   "title_en": "The morning news, Tuesday 25 August",
+   "headline_en": "Tolima at the limit as forest fires burn on",
+   "summary_en": [
+    "Tolima at the limit as forest fires burn on",
+    "The earthquake toll stands at 331 dead and 4,439 injured",
+    "The Contraloria opens an inquiry into electoral witness contracts"
+   ]
+  },
+  {
+   "id": "es-CO-La jornada deportiva, martes 25 de agosto",
+   "file": "podcast-daily-2026-08-25-morning-sport-es-CO.json",
+   "bytes": 5438,
+   "sha256": "9be8bc477763df81b0ece78d4f119d6bb5d55d05dcf72bf9fa815bf1e2f8d253",
+   "date": "2026-08-25",
+   "edition": "morning",
+   "programme": "sport",
+   "programme_order": 1,
+   "segment_order": null,
+   "region": "es-CO",
+   "region_label": "Colombia",
+   "title": "La jornada deportiva, martes 25 de agosto",
+   "title_en": "Today's sport, Tuesday 25 August",
+   "headline_en": "Santa Fe and Deportes Tolima play for a quarter-final place tonight",
+   "summary_en": [
+    "Santa Fe and Deportes Tolima play for a quarter-final place tonight",
+    "The 2027 Women's World Cup draw is set for the 11th of December in Rio de Janeiro"
+   ]
+  },
+  {
+   "id": "es-CO-El clima de hoy, martes 25 de agosto",
+   "file": "podcast-daily-2026-08-25-morning-weather-es-CO.json",
+   "bytes": 4436,
+   "sha256": "0434905bd641218bb7860be40568db4072cc7109697923fe0ae95ffda81f5dd1",
+   "date": "2026-08-25",
+   "edition": "morning",
+   "programme": "weather",
+   "programme_order": 2,
+   "segment_order": null,
+   "region": "es-CO",
+   "region_label": "Colombia",
+   "title": "El clima de hoy, martes 25 de agosto",
+   "title_en": "Today's weather, Tuesday 25 August",
+   "headline_en": "Previsión para Bogotá, martes 2026-08-25",
+   "summary_en": [
+    "Previsión para Bogotá, martes 2026-08-25",
+    "Previsión para Medellín, martes 2026-08-25"
+   ]
+  }
+ ]
 }

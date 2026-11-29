@@ -3,5 +3,580 @@
  "channel": "daily",
  "dialect": "es-CL",
  "base": "https://pshoben.github.io/podyglot-daily/",
- "episodes": []
+ "episodes": [
+  {
+   "id": "es-CL-Las noticias de la mañana, domingo 13 de septiembre",
+   "file": "podcast-daily-2026-09-13-morning-news-es-CL.json",
+   "bytes": 12140,
+   "sha256": "48477086b8270bfee7546c6fe4c000c112298ec8a707a1c0082ac293c1e0188c",
+   "date": "2026-09-13",
+   "edition": "morning",
+   "programme": "news",
+   "programme_order": 0,
+   "segment_order": null,
+   "region": "es-CL",
+   "region_label": "Chile",
+   "title": "Las noticias de la mañana, domingo 13 de septiembre",
+   "title_en": "The morning news, Sunday 13 September",
+   "headline_en": "Trump says he would like to see a unified Ireland, and Dublin plays the remarks down",
+   "summary_en": [
+    "Trump says he would like to see a unified Ireland, and Dublin plays the remarks down",
+    "President Kast takes part in his first evangelical Te Deum and calls for national unity",
+    "The care home that burned in Pitrufquén was operating without authorisation"
+   ]
+  },
+  {
+   "id": "es-CL-El estado del tiempo, domingo 13 de septiembre",
+   "file": "podcast-daily-2026-09-13-morning-weather-es-CL.json",
+   "bytes": 5065,
+   "sha256": "5ec3e3d3e44525c82265b3150adec2537821ec0f1000448caff43bd5414eb93e",
+   "date": "2026-09-13",
+   "edition": "morning",
+   "programme": "weather",
+   "programme_order": 2,
+   "segment_order": null,
+   "region": "es-CL",
+   "region_label": "Chile",
+   "title": "El estado del tiempo, domingo 13 de septiembre",
+   "title_en": "Today's weather, Sunday 13 September",
+   "headline_en": "Sunday forecast for Santiago, 13th September",
+   "summary_en": [
+    "Sunday forecast for Santiago, 13th September",
+    "Sunday forecast for Valparaíso, 13th September"
+   ]
+  },
+  {
+   "id": "es-CL-Las noticias de la mañana, miércoles 9 de septiembre",
+   "file": "podcast-daily-2026-09-09-morning-news-es-CL.json",
+   "bytes": 8791,
+   "sha256": "15f61e49450859e9baea25933e7419b1490368e6703e6751a9dec0a4792e6636",
+   "date": "2026-09-09",
+   "edition": "morning",
+   "programme": "news",
+   "programme_order": 0,
+   "segment_order": null,
+   "region": "es-CL",
+   "region_label": "Chile",
+   "title": "Las noticias de la mañana, miércoles 9 de septiembre",
+   "title_en": "The morning news, Wednesday 9 September",
+   "headline_en": "Chile's foreign ministry summons the United States ambassador over his claim that US intelligence blames the 2019 unrest on left-wing organisations",
+   "summary_en": [
+    "Chile's foreign ministry summons the United States ambassador over his claim that US intelligence blames the 2019 unrest on left-wing organisations",
+    "Chile's August inflation comes in at 0.6 per cent, above what analysts projected, and the opposition turns on President Kast's economic team",
+    "Chile's electoral court rejects by three votes to two a request to remove Santiago's metropolitan governor Claudio Orrego"
+   ]
+  },
+  {
+   "id": "es-CL-El estado del tiempo, miércoles 9 de septiembre",
+   "file": "podcast-daily-2026-09-09-morning-weather-es-CL.json",
+   "bytes": 4573,
+   "sha256": "fa3f5a6384942fc9c1e9d58c409f7ada7658bae00827fcf0c7b8526eb1aa78d7",
+   "date": "2026-09-09",
+   "edition": "morning",
+   "programme": "weather",
+   "programme_order": 2,
+   "segment_order": null,
+   "region": "es-CL",
+   "region_label": "Chile",
+   "title": "El estado del tiempo, miércoles 9 de septiembre",
+   "title_en": "Today's weather, Wednesday 9 September",
+   "headline_en": "Cloud over Santiago on Wednesday, a 49 per cent chance of rain and a high of 17 degrees",
+   "summary_en": [
+    "Cloud over Santiago on Wednesday, a 49 per cent chance of rain and a high of 17 degrees",
+    "Cloud over Valparaíso on Wednesday, a 43 per cent chance of rain and a high of 19 degrees"
+   ]
+  },
+  {
+   "id": "es-CL-Las noticias de la mañana, martes 8 de septiembre",
+   "file": "podcast-daily-2026-09-08-morning-news-es-CL.json",
+   "bytes": 10595,
+   "sha256": "67164e52a7882b19d386ef13d21ea66d1405a0e111c56853fd5e19933ae636ed",
+   "date": "2026-09-08",
+   "edition": "morning",
+   "programme": "news",
+   "programme_order": 0,
+   "segment_order": null,
+   "region": "es-CL",
+   "region_label": "Chile",
+   "title": "Las noticias de la mañana, martes 8 de septiembre",
+   "title_en": "The morning news, Tuesday 8 September",
+   "headline_en": "Chile's opposition files an interpellation against foreign minister Francisco Perez Mackenna over the Strait of Magellan row with Argentina",
+   "summary_en": [
+    "Chile's opposition files an interpellation against foreign minister Francisco Perez Mackenna over the Strait of Magellan row with Argentina",
+    "Chile's government drops its plan to delay school decentralisation to 2040 and a Senate committee brings the date back to 2030",
+    "Chile's Senate votes on the universal creche bill on Tuesday, with the article that funds it in doubt"
+   ]
+  },
+  {
+   "id": "es-CL-El estado del tiempo, martes 8 de septiembre",
+   "file": "podcast-daily-2026-09-08-morning-weather-es-CL.json",
+   "bytes": 4711,
+   "sha256": "6fe3c8dace7d1157fb399eac6069f4e126bab0684e29f32ca0225312939a101d",
+   "date": "2026-09-08",
+   "edition": "morning",
+   "programme": "weather",
+   "programme_order": 2,
+   "segment_order": null,
+   "region": "es-CL",
+   "region_label": "Chile",
+   "title": "El estado del tiempo, martes 8 de septiembre",
+   "title_en": "Today's weather, Tuesday 8 September",
+   "headline_en": "Drizzle in the sky over Valparaíso on Tuesday, with a high of 17 degrees and a low of 3",
+   "summary_en": [
+    "Drizzle in the sky over Valparaíso on Tuesday, with a high of 17 degrees and a low of 3",
+    "Cloud over Santiago on Tuesday, a 22 percent chance of rain and a high of 17 degrees"
+   ]
+  },
+  {
+   "id": "es-CL-Las noticias de la mañana, lunes 7 de septiembre",
+   "file": "podcast-daily-2026-09-07-morning-news-es-CL.json",
+   "bytes": 8122,
+   "sha256": "72083687c996bdbe97bfc52dd2009325da82f4087cea97b941e469df3178ca4f",
+   "date": "2026-09-07",
+   "edition": "morning",
+   "programme": "news",
+   "programme_order": 0,
+   "segment_order": null,
+   "region": "es-CL",
+   "region_label": "Chile",
+   "title": "Las noticias de la mañana, lunes 7 de septiembre",
+   "title_en": "The morning news, Monday 7 September",
+   "headline_en": "German far right wins the Saxony-Anhalt regional election",
+   "summary_en": [
+    "German far right wins the Saxony-Anhalt regional election",
+    "Cadem poll on how Chileans now see Argentina",
+    "The AfD, the far-right party behind the eastern German result"
+   ]
+  },
+  {
+   "id": "es-CL-El estado del tiempo, lunes 7 de septiembre",
+   "file": "podcast-daily-2026-09-07-morning-weather-es-CL.json",
+   "bytes": 4784,
+   "sha256": "ef131cd85394caadc6934a91878714d8896e1131c0cffcc851b6eece50c48c42",
+   "date": "2026-09-07",
+   "edition": "morning",
+   "programme": "weather",
+   "programme_order": 2,
+   "segment_order": null,
+   "region": "es-CL",
+   "region_label": "Chile",
+   "title": "El estado del tiempo, lunes 7 de septiembre",
+   "title_en": "Today's weather, Monday 7 September",
+   "headline_en": "Cloudy over Santiago, a high of 18 and no rain",
+   "summary_en": [
+    "Cloudy over Santiago, a high of 18 and no rain",
+    "Valparaíso cloudy too, a high of 16 and a low of 2"
+   ]
+  },
+  {
+   "id": "es-CL-Las noticias de la mañana, sábado 5 de septiembre",
+   "file": "podcast-daily-2026-09-05-morning-news-es-CL.json",
+   "bytes": 9217,
+   "sha256": "c999d7446bddb150d6e70f9c76d22bc36bf99d22fe55199af80a1b03a2d889ad",
+   "date": "2026-09-05",
+   "edition": "morning",
+   "programme": "news",
+   "programme_order": 0,
+   "segment_order": null,
+   "region": "es-CL",
+   "region_label": "Chile",
+   "title": "Las noticias de la mañana, sábado 5 de septiembre",
+   "title_en": "The morning news, Saturday 5 September",
+   "headline_en": "Chile's opposition and part of the right condemn Milei's remarks about Allende",
+   "summary_en": [
+    "Chile's opposition and part of the right condemn Milei's remarks about Allende",
+    "Camilo Escalona, a defining figure of Chilean socialism, has died",
+    "Chile and Argentina sign a joint declaration on the Strait of Magellan"
+   ]
+  },
+  {
+   "id": "es-CL-El estado del tiempo, sábado 5 de septiembre",
+   "file": "podcast-daily-2026-09-05-morning-weather-es-CL.json",
+   "bytes": 5057,
+   "sha256": "be3b2a63c27e840d26c2388f7c3e0d6eeac528deb55aae5be3b43da660f38b70",
+   "date": "2026-09-05",
+   "edition": "morning",
+   "programme": "weather",
+   "programme_order": 2,
+   "segment_order": null,
+   "region": "es-CL",
+   "region_label": "Chile",
+   "title": "El estado del tiempo, sábado 5 de septiembre",
+   "title_en": "Today's weather, Saturday 5 September",
+   "headline_en": "Saturday forecast for Santiago, 5th September",
+   "summary_en": [
+    "Saturday forecast for Santiago, 5th September",
+    "Saturday forecast for Valparaíso, 5th September"
+   ]
+  },
+  {
+   "id": "es-CL-Las noticias de la mañana, viernes 4 de septiembre",
+   "file": "podcast-daily-2026-09-04-morning-news-es-CL.json",
+   "bytes": 8023,
+   "sha256": "9389fad3dd78113a4c9808728b7f735e1d0d1ecc25df62ab78acc64d4a354f01",
+   "date": "2026-09-04",
+   "edition": "morning",
+   "programme": "news",
+   "programme_order": 0,
+   "segment_order": null,
+   "region": "es-CL",
+   "region_label": "Chile",
+   "title": "Las noticias de la mañana, viernes 4 de septiembre",
+   "title_en": "The morning news, Friday 4 September",
+   "headline_en": "A foiled plot against the mayor of San Bernardo raises pressure over protection for officials",
+   "summary_en": [
+    "A foiled plot against the mayor of San Bernardo raises pressure over protection for officials",
+    "Opposition parties criticise Milei's remarks on Allende at a rival forum",
+    "The former Senate president Camilo Escalona has deteriorated seriously in hospital"
+   ]
+  },
+  {
+   "id": "es-CL-El estado del tiempo, viernes 4 de septiembre",
+   "file": "podcast-daily-2026-09-04-morning-weather-es-CL.json",
+   "bytes": 4740,
+   "sha256": "c54806de5aba6b22d6615cc50c2d0077cf44315eb9b21af56e951950ee61499a",
+   "date": "2026-09-04",
+   "edition": "morning",
+   "programme": "weather",
+   "programme_order": 2,
+   "segment_order": null,
+   "region": "es-CL",
+   "region_label": "Chile",
+   "title": "El estado del tiempo, viernes 4 de septiembre",
+   "title_en": "Today's weather, Friday 4 September",
+   "headline_en": "Friday forecast for Santiago, 4th September",
+   "summary_en": [
+    "Friday forecast for Santiago, 4th September",
+    "Friday forecast for Valparaíso, 4th September"
+   ]
+  },
+  {
+   "id": "es-CL-Las noticias de la mañana, martes 1 de septiembre",
+   "file": "podcast-daily-2026-09-01-morning-news-es-CL.json",
+   "bytes": 9244,
+   "sha256": "089d6ba9898fa66f63eac6abb10934ca491266018624303a088ed13b5557530b",
+   "date": "2026-09-01",
+   "edition": "morning",
+   "programme": "news",
+   "programme_order": 0,
+   "segment_order": null,
+   "region": "es-CL",
+   "region_label": "Chile",
+   "title": "Las noticias de la mañana, martes 1 de septiembre",
+   "title_en": "The morning news, Tuesday 1 September",
+   "headline_en": "Trump opens the door to reviewing the American position on the Malvinas",
+   "summary_en": [
+    "Trump opens the door to reviewing the American position on the Malvinas",
+    "Economic activity fell one and a half per cent in July",
+    "Deputies seek an inquiry into the Cerimedo case"
+   ]
+  },
+  {
+   "id": "es-CL-El estado del tiempo, martes 1 de septiembre",
+   "file": "podcast-daily-2026-09-01-morning-weather-es-CL.json",
+   "bytes": 4591,
+   "sha256": "3ced9ac5228206ab487d5ba4aada611672f1b0b75c94ce7947da8842a28696a7",
+   "date": "2026-09-01",
+   "edition": "morning",
+   "programme": "weather",
+   "programme_order": 2,
+   "segment_order": null,
+   "region": "es-CL",
+   "region_label": "Chile",
+   "title": "El estado del tiempo, martes 1 de septiembre",
+   "title_en": "Today's weather, Tuesday 1 September",
+   "headline_en": "Tuesday forecast for Concepción, 1st September",
+   "summary_en": [
+    "Tuesday forecast for Concepción, 1st September",
+    "Tuesday forecast for Santiago, 1st September"
+   ]
+  },
+  {
+   "id": "es-CL-Las noticias de la mañana, lunes 31 de agosto",
+   "file": "podcast-daily-2026-08-31-morning-news-es-CL.json",
+   "bytes": 8586,
+   "sha256": "349dbc057d0b225d2dddc52d88f08cfc8554d901c82325ec0a33fc6578d6cf0b",
+   "date": "2026-08-31",
+   "edition": "morning",
+   "programme": "news",
+   "programme_order": 0,
+   "segment_order": null,
+   "region": "es-CL",
+   "region_label": "Chile",
+   "title": "Las noticias de la mañana, lunes 31 de agosto",
+   "title_en": "The morning news, Monday 31 August",
+   "headline_en": "The United States hit Iranian launchers at Larak, Iran struck back, and oil rose",
+   "summary_en": [
+    "The United States hit Iranian launchers at Larak, Iran struck back, and oil rose",
+    "Kast goes to Magallanes amid the sovereignty impasse with Argentina",
+    "What Venezuela gains and gives up in the oil deal with the United States"
+   ]
+  },
+  {
+   "id": "es-CL-El estado del tiempo, lunes 31 de agosto",
+   "file": "podcast-daily-2026-08-31-morning-weather-es-CL.json",
+   "bytes": 5007,
+   "sha256": "5086d8b22e83fc4f264b2461c96f7668a8eefccb7e3a0ba62deae5805a602ce5",
+   "date": "2026-08-31",
+   "edition": "morning",
+   "programme": "weather",
+   "programme_order": 2,
+   "segment_order": null,
+   "region": "es-CL",
+   "region_label": "Chile",
+   "title": "El estado del tiempo, lunes 31 de agosto",
+   "title_en": "Today's weather, Monday 31 August",
+   "headline_en": "Monday forecast for Santiago, 31st August",
+   "summary_en": [
+    "Monday forecast for Santiago, 31st August",
+    "Monday forecast for Valparaíso, 31st August"
+   ]
+  },
+  {
+   "id": "es-CL-Las noticias de la mañana, domingo 30 de agosto",
+   "file": "podcast-daily-2026-08-30-morning-news-es-CL.json",
+   "bytes": 7371,
+   "sha256": "c4394dbfb54ff303ba5a50d41971edd656a02d73b5e481331172917c2543815a",
+   "date": "2026-08-30",
+   "edition": "morning",
+   "programme": "news",
+   "programme_order": 0,
+   "segment_order": null,
+   "region": "es-CL",
+   "region_label": "Chile",
+   "title": "Las noticias de la mañana, domingo 30 de agosto",
+   "title_en": "The morning news, Sunday 30 August",
+   "headline_en": "Delcy Rodriguez sets the oil deal at twenty-five years",
+   "summary_en": [
+    "Delcy Rodriguez sets the oil deal at twenty-five years",
+    "Rescuers drill into flooded tunnels in Nepal",
+    "Nepal's flood toll reaches seven hundred and sixty-eight"
+   ]
+  },
+  {
+   "id": "es-CL-El estado del tiempo, domingo 30 de agosto",
+   "file": "podcast-daily-2026-08-30-morning-weather-es-CL.json",
+   "bytes": 4878,
+   "sha256": "31cff87ca78bdfb60615357dbed486946f415ba62828bf5fa33a61a391d1e2fc",
+   "date": "2026-08-30",
+   "edition": "morning",
+   "programme": "weather",
+   "programme_order": 2,
+   "segment_order": null,
+   "region": "es-CL",
+   "region_label": "Chile",
+   "title": "El estado del tiempo, domingo 30 de agosto",
+   "title_en": "Today's weather, Sunday 30 August",
+   "headline_en": "Drizzle all day in Santiago",
+   "summary_en": [
+    "Drizzle all day in Santiago",
+    "Cloud over Valparaiso, with little rain"
+   ]
+  },
+  {
+   "id": "es-CL-Las noticias de la mañana, sábado 29 de agosto",
+   "file": "podcast-daily-2026-08-29-morning-news-es-CL.json",
+   "bytes": 7579,
+   "sha256": "b84eaa6d39c77465a0a2438e4b815b9532da748bc2612d6b06cb4531e50a77fd",
+   "date": "2026-08-29",
+   "edition": "morning",
+   "programme": "news",
+   "programme_order": 0,
+   "segment_order": null,
+   "region": "es-CL",
+   "region_label": "Chile",
+   "title": "Las noticias de la mañana, sábado 29 de agosto",
+   "title_en": "The morning news, Saturday 29 August",
+   "headline_en": "The missing after the Nepal floods rise to nearly two thousand",
+   "summary_en": [
+    "The missing after the Nepal floods rise to nearly two thousand",
+    "Chilean unemployment reaches 9.5 per cent, its highest in five years",
+    "A Brazilian judge frees a Chilean accused of racism to electronic monitoring"
+   ]
+  },
+  {
+   "id": "es-CL-El estado del tiempo, sábado 29 de agosto",
+   "file": "podcast-daily-2026-08-29-morning-weather-es-CL.json",
+   "bytes": 4507,
+   "sha256": "a8d8dff1cafb73a954f265b591d1f383d1097d1b93c76faa0e7463d670a35c02",
+   "date": "2026-08-29",
+   "edition": "morning",
+   "programme": "weather",
+   "programme_order": 2,
+   "segment_order": null,
+   "region": "es-CL",
+   "region_label": "Chile",
+   "title": "El estado del tiempo, sábado 29 de agosto",
+   "title_en": "Today's weather, Saturday 29 August",
+   "headline_en": "Previsión para Concepción, sábado 2026-08-29",
+   "summary_en": [
+    "Previsión para Concepción, sábado 2026-08-29",
+    "Previsión para Santiago, sábado 2026-08-29"
+   ]
+  },
+  {
+   "id": "es-CL-Las noticias de la mañana, viernes 28 de agosto",
+   "file": "podcast-daily-2026-08-28-morning-news-es-CL.json",
+   "bytes": 7538,
+   "sha256": "44d4e9c95f9e2a21530ceedb7a2b81e9d75513f06a87447c2ecd6f1d5e2c1c92",
+   "date": "2026-08-28",
+   "edition": "morning",
+   "programme": "news",
+   "programme_order": 0,
+   "segment_order": null,
+   "region": "es-CL",
+   "region_label": "Chile",
+   "title": "Las noticias de la mañana, viernes 28 de agosto",
+   "title_en": "The morning news, Friday 28 August",
+   "headline_en": "An off duty carabinero is murdered in Renca",
+   "summary_en": [
+    "An off duty carabinero is murdered in Renca",
+    "Kast calls for the security laws to move",
+    "Kast restores the first lady's cabinet"
+   ]
+  },
+  {
+   "id": "es-CL-El estado del tiempo, viernes 28 de agosto",
+   "file": "podcast-daily-2026-08-28-morning-weather-es-CL.json",
+   "bytes": 4405,
+   "sha256": "11bb934d39189f3239af79e6b26e0e3f17ba79d2e444f8b99a6b33940a3b26ca",
+   "date": "2026-08-28",
+   "edition": "morning",
+   "programme": "weather",
+   "programme_order": 2,
+   "segment_order": null,
+   "region": "es-CL",
+   "region_label": "Chile",
+   "title": "El estado del tiempo, viernes 28 de agosto",
+   "title_en": "Today's weather, Friday 28 August",
+   "headline_en": "Previsión para Santiago, viernes 2026-08-28",
+   "summary_en": [
+    "Previsión para Santiago, viernes 2026-08-28",
+    "Previsión para Valparaíso, viernes 2026-08-28"
+   ]
+  },
+  {
+   "id": "es-CL-Las noticias de la mañana, jueves 27 de agosto",
+   "file": "podcast-daily-2026-08-27-morning-news-es-CL.json",
+   "bytes": 9583,
+   "sha256": "6d3db180147f0a885e5f574d0d00189e70ffcc5d3a447c009e4516c252578adc",
+   "date": "2026-08-27",
+   "edition": "morning",
+   "programme": "news",
+   "programme_order": 0,
+   "segment_order": null,
+   "region": "es-CL",
+   "region_label": "Chile",
+   "title": "Las noticias de la mañana, jueves 27 de agosto",
+   "title_en": "The morning news, Thursday 27 August",
+   "headline_en": "Argentina's defence minister calls Santiago over the Magellan Strait",
+   "summary_en": [
+    "Argentina's defence minister calls Santiago over the Magellan Strait",
+    "President Kast restores the First Lady's office",
+    "The Chen clan ruling puts the security reform back in play"
+   ]
+  },
+  {
+   "id": "es-CL-El estado del tiempo, jueves 27 de agosto",
+   "file": "podcast-daily-2026-08-27-morning-weather-es-CL.json",
+   "bytes": 4810,
+   "sha256": "8963294ebc029ae1e53ca61b473082f03d46fd8f4a84243d5037c7057b44f8ae",
+   "date": "2026-08-27",
+   "edition": "morning",
+   "programme": "weather",
+   "programme_order": 2,
+   "segment_order": null,
+   "region": "es-CL",
+   "region_label": "Chile",
+   "title": "El estado del tiempo, jueves 27 de agosto",
+   "title_en": "Today's weather, Thursday 27 August",
+   "headline_en": "Previsión para Santiago, jueves 2026-08-27",
+   "summary_en": [
+    "Previsión para Santiago, jueves 2026-08-27",
+    "Previsión para Concepción, jueves 2026-08-27"
+   ]
+  },
+  {
+   "id": "es-CL-Las noticias de la mañana, miércoles 26 de agosto",
+   "file": "podcast-daily-2026-08-26-morning-news-es-CL.json",
+   "bytes": 11201,
+   "sha256": "fb753fe9bc38a3e4c94fcda9498c623fb78bbcaf2fb1fb151c76c306ab8baf2d",
+   "date": "2026-08-26",
+   "edition": "morning",
+   "programme": "news",
+   "programme_order": 0,
+   "segment_order": null,
+   "region": "es-CL",
+   "region_label": "Chile",
+   "title": "Las noticias de la mañana, miércoles 26 de agosto",
+   "title_en": "The morning news, Wednesday 26 August",
+   "headline_en": "The Constitutional Court upholds free reconnection after a catastrophe",
+   "summary_en": [
+    "The Constitutional Court upholds free reconnection after a catastrophe",
+    "Argentina corrects its general over the Strait of Magellan",
+    "Mexico weighs Bachelet's chances before a key meeting on the UN race"
+   ]
+  },
+  {
+   "id": "es-CL-El estado del tiempo, miércoles 26 de agosto",
+   "file": "podcast-daily-2026-08-26-morning-weather-es-CL.json",
+   "bytes": 4793,
+   "sha256": "5311801631979fac5cfbd973c83fe98134ece43da0df2ac90e3e93d39fce00e6",
+   "date": "2026-08-26",
+   "edition": "morning",
+   "programme": "weather",
+   "programme_order": 2,
+   "segment_order": null,
+   "region": "es-CL",
+   "region_label": "Chile",
+   "title": "El estado del tiempo, miércoles 26 de agosto",
+   "title_en": "Today's weather, Wednesday 26 August",
+   "headline_en": "Previsión para Santiago, miércoles 2026-08-26",
+   "summary_en": [
+    "Previsión para Santiago, miércoles 2026-08-26",
+    "Previsión para Valparaíso, miércoles 2026-08-26"
+   ]
+  },
+  {
+   "id": "es-CL-Las noticias de la mañana, martes 25 de agosto",
+   "file": "podcast-daily-2026-08-25-morning-news-es-CL.json",
+   "bytes": 10098,
+   "sha256": "9f37c1fff7dfa3fedb6cc2ecdb63f9db41054d6b1244601292d519a5206e0432",
+   "date": "2026-08-25",
+   "edition": "morning",
+   "programme": "news",
+   "programme_order": 0,
+   "segment_order": null,
+   "region": "es-CL",
+   "region_label": "Chile",
+   "title": "Las noticias de la mañana, martes 25 de agosto",
+   "title_en": "The morning news, Tuesday 25 August",
+   "headline_en": "Chile sends a note of protest to Argentina over the Strait of Magellan",
+   "summary_en": [
+    "Chile sends a note of protest to Argentina over the Strait of Magellan",
+    "The Senate president calls on the government to withdraw the state of exception from its security reform",
+    "A court official is arrested over leaks to criminal gangs"
+   ]
+  },
+  {
+   "id": "es-CL-El estado del tiempo, martes 25 de agosto",
+   "file": "podcast-daily-2026-08-25-morning-weather-es-CL.json",
+   "bytes": 4525,
+   "sha256": "85b2a4e8440348a2d4a669de4e10e08160ddc8e025a5dc519001a14ee5b230d4",
+   "date": "2026-08-25",
+   "edition": "morning",
+   "programme": "weather",
+   "programme_order": 2,
+   "segment_order": null,
+   "region": "es-CL",
+   "region_label": "Chile",
+   "title": "El estado del tiempo, martes 25 de agosto",
+   "title_en": "Today's weather, Tuesday 25 August",
+   "headline_en": "Previsión para Santiago, martes 2026-08-25",
+   "summary_en": [
+    "Previsión para Santiago, martes 2026-08-25",
+    "Previsión para Valparaíso, martes 2026-08-25"
+   ]
+  }
+ ]
 }
