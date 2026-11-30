@@ -5,6 +5,47 @@
  "base": "https://pshoben.github.io/podyglot-daily/",
  "episodes": [
   {
+   "id": "fr-FR-Le journal du matin, lundi 30 novembre",
+   "file": "podcast-daily-2026-11-30-morning-news-fr-FR.json",
+   "bytes": 8935,
+   "sha256": "06650996eb654f2c114bf5d3a913a66cd8fdfa13a74b85018f83f15e2884dbca",
+   "date": "2026-11-30",
+   "edition": "morning",
+   "programme": "news",
+   "programme_order": 0,
+   "segment_order": null,
+   "region": "fr-FR",
+   "region_label": "France",
+   "title": "Le journal du matin, lundi 30 novembre",
+   "title_en": "The morning news, Monday 30 November",
+   "headline_en": "The Paris appeal court gives its decision on Monday afternoon in the Libyan financing case of former president Nicolas Sarkozy, France 24 and Le Figaro report",
+   "summary_en": [
+    "The Paris appeal court gives its decision on Monday afternoon in the Libyan financing case of former president Nicolas Sarkozy, France 24 and Le Figaro report",
+    "The right wins Spain's early legislative elections and can govern with the far right, Le Monde and Le Figaro report",
+    "Fourteen French athletes are arrested in Chile after entering a sacred archaeological site, Ouest-France reports"
+   ]
+  },
+  {
+   "id": "fr-FR-La météo, lundi 30 novembre",
+   "file": "podcast-daily-2026-11-30-morning-weather-fr-FR.json",
+   "bytes": 5610,
+   "sha256": "e65805ff3b90dd421c7f4c103c90cc0c5c8467498e8572c0562ff9afea2ea3cc",
+   "date": "2026-11-30",
+   "edition": "morning",
+   "programme": "weather",
+   "programme_order": 2,
+   "segment_order": null,
+   "region": "fr-FR",
+   "region_label": "France",
+   "title": "La météo, lundi 30 novembre",
+   "title_en": "Today's weather, Monday 30 November",
+   "headline_en": "Marseille today: overcast, 10 to 14 degrees, wind up to 9 km/h, per the Météo-France models",
+   "summary_en": [
+    "Marseille today: overcast, 10 to 14 degrees, wind up to 9 km/h, per the Météo-France models",
+    "Bordeaux today: overcast, 7 to 9 degrees, wind up to 8 km/h, per the Météo-France models"
+   ]
+  },
+  {
    "id": "fr-FR-Le journal du matin, dimanche 29 novembre",
    "file": "podcast-daily-2026-11-29-morning-news-fr-FR.json",
    "bytes": 12537,
@@ -795,67 +836,6 @@
    "summary_en": [
     "Marseille today: overcast, 12 to 17 degrees, wind up to 27 km/h, per the Météo-France models",
     "Bordeaux today: light rain, 10 to 17 degrees, wind up to 14 km/h, per the Météo-France models"
-   ]
-  },
-  {
-   "id": "fr-FR-Le journal du matin, mercredi 21 octobre",
-   "file": "podcast-daily-2026-10-21-morning-news-fr-FR.json",
-   "bytes": 9401,
-   "sha256": "69d8d0722135361f96c2a1798cc5e7ba65040ac9a93a60ef7b706ad3be8ebd8c",
-   "date": "2026-10-21",
-   "edition": "morning",
-   "programme": "news",
-   "programme_order": 0,
-   "segment_order": null,
-   "region": "fr-FR",
-   "region_label": "France",
-   "title": "Le journal du matin, mercredi 21 octobre",
-   "title_en": "The morning news, Wednesday 21 October",
-   "headline_en": "New curfews have been decreed for the night of Wednesday to Thursday in certain sectors of several cities, including Paris and Lyon, after the violence of 17 October",
-   "summary_en": [
-    "New curfews have been decreed for the night of Wednesday to Thursday in certain sectors of several cities, including Paris and Lyon, after the violence of 17 October",
-    "Russian President Vladimir Putin announced on Wednesday the release of an American held in Russia and accused of having served as a mercenary for Ukraine",
-    "France Televisions: a new curfew has been decreed for the night of Wednesday to Thursday in certain sectors of Paris such as Place de la Republique"
-   ]
-  },
-  {
-   "id": "fr-FR-Le sport, mercredi 21 octobre",
-   "file": "podcast-daily-2026-10-21-morning-sport-fr-FR.json",
-   "bytes": 5738,
-   "sha256": "117e1362ed9fb93fc6e22cc5d6659824ddbc0ef444b693206c3d7ddc75e97cfb",
-   "date": "2026-10-21",
-   "edition": "morning",
-   "programme": "sport",
-   "programme_order": 1,
-   "segment_order": null,
-   "region": "fr-FR",
-   "region_label": "France",
-   "title": "Le sport, mercredi 21 octobre",
-   "title_en": "Today's sport, Wednesday 21 October",
-   "headline_en": "Football: Rennes travel to Juventus in Turin on Thursday 22 October for the third round of the Europa League, kick-off 6.45pm",
-   "summary_en": [
-    "Football: Rennes travel to Juventus in Turin on Thursday 22 October for the third round of the Europa League, kick-off 6.45pm",
-    "Rennes will be without striker Estéban Lepaul at Juventus, the rest of the squad is available"
-   ]
-  },
-  {
-   "id": "fr-FR-La météo, mercredi 21 octobre",
-   "file": "podcast-daily-2026-10-21-morning-weather-fr-FR.json",
-   "bytes": 5073,
-   "sha256": "5506bd72cf15d8e8c52d377524bcea5ac9946434a2bc840d13b4e38e8d2bf79e",
-   "date": "2026-10-21",
-   "edition": "morning",
-   "programme": "weather",
-   "programme_order": 2,
-   "segment_order": null,
-   "region": "fr-FR",
-   "region_label": "France",
-   "title": "La météo, mercredi 21 octobre",
-   "title_en": "Today's weather, Wednesday 21 October",
-   "headline_en": "Marseille: overcast, 13 to 18 degrees, wind up to 33 kilometres an hour",
-   "summary_en": [
-    "Marseille: overcast, 13 to 18 degrees, wind up to 33 kilometres an hour",
-    "Bordeaux: light rain, 12 to 17 degrees, wind up to 24 kilometres an hour"
    ]
   }
  ]
