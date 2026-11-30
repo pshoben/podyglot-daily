@@ -1,56 +1,56 @@
 {
  "schema": 1,
  "base": "https://pshoben.github.io/podyglot-daily/archive/",
- "generated": "2026-11-29T12:21:59.900Z",
- "archived_before": "2026-08-25",
+ "generated": "2026-11-30T06:23:42.476Z",
+ "archived_before": "2026-10-22",
  "live_window_days": 14,
  "channels": [
   {
    "dialect": "es-AR",
-   "episodes": 23,
-   "archived_before": "2026-08-25",
+   "episodes": 56,
+   "archived_before": null,
    "index": "daily/es-AR/index.json"
   },
   {
    "dialect": "es-CL",
-   "episodes": 17,
-   "archived_before": "2026-08-25",
+   "episodes": 45,
+   "archived_before": null,
    "index": "daily/es-CL/index.json"
   },
   {
    "dialect": "es-CO",
-   "episodes": 20,
-   "archived_before": "2026-08-25",
+   "episodes": 56,
+   "archived_before": null,
    "index": "daily/es-CO/index.json"
   },
   {
    "dialect": "es-ES",
-   "episodes": 96,
-   "archived_before": "2026-09-03",
+   "episodes": 165,
+   "archived_before": null,
    "index": "daily/es-ES/index.json"
   },
   {
    "dialect": "es-MX",
-   "episodes": 22,
-   "archived_before": "2026-08-25",
+   "episodes": 55,
+   "archived_before": null,
    "index": "daily/es-MX/index.json"
   },
   {
    "dialect": "fr-BE",
-   "episodes": 48,
-   "archived_before": "2026-09-04",
+   "episodes": 84,
+   "archived_before": null,
    "index": "daily/fr-BE/index.json"
   },
   {
    "dialect": "fr-CA",
-   "episodes": 25,
-   "archived_before": "2026-08-26",
+   "episodes": 53,
+   "archived_before": null,
    "index": "daily/fr-CA/index.json"
   },
   {
    "dialect": "fr-FR",
-   "episodes": 110,
-   "archived_before": "2026-10-21",
+   "episodes": 113,
+   "archived_before": "2026-10-22",
    "index": "daily/fr-FR/index.json"
   }
  ]
