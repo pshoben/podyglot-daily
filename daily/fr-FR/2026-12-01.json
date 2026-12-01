@@ -1,0 +1,72 @@
+{
+ "schema": 1,
+ "channel": "daily",
+ "dialect": "fr-FR",
+ "date": "2026-12-01",
+ "episodes": [
+  {
+   "id": "fr-FR-Le journal du matin, mardi premier décembre",
+   "file": "podcast-daily-2026-12-01-morning-news-fr-FR.json",
+   "bytes": 13683,
+   "sha256": "298fc858038137e48579966aa2b34ee573de23e08e21938bc51e60c771bd5e44",
+   "date": "2026-12-01",
+   "edition": "morning",
+   "programme": "news",
+   "programme_order": 0,
+   "segment_order": null,
+   "region": "fr-FR",
+   "region_label": "France",
+   "title": "Le journal du matin, mardi premier décembre",
+   "title_en": "The morning news, Tuesday 1 December",
+   "headline_en": "Former president Nicolas Sarkozy is sentenced on appeal to five years in prison in the Libyan financing case, Le Monde and Le Figaro report",
+   "summary_en": [
+    "Former president Nicolas Sarkozy is sentenced on appeal to five years in prison in the Libyan financing case, Le Monde and Le Figaro report",
+    "The US company Anthropic announces it is slowing the development of its new AI model by six weeks, Le Monde and franceinfo report",
+    "Unions call a new day of strike on Tuesday 1 December for better pay, franceinfo and Le Monde report"
+   ]
+  },
+  {
+   "id": "fr-FR-Le sport, mardi premier décembre",
+   "file": "podcast-daily-2026-12-01-morning-sport-fr-FR.json",
+   "bytes": 5127,
+   "sha256": "c78cc8d814caac8c6418872f4a50da0476111aa7b308fd95e28ae3ea6c6f0a1f",
+   "date": "2026-12-01",
+   "edition": "morning",
+   "programme": "sport",
+   "programme_order": 1,
+   "segment_order": null,
+   "region": "fr-FR",
+   "region_label": "France",
+   "title": "Le sport, mardi premier décembre",
+   "title_en": "Today's sport, Tuesday 1 December",
+   "headline_en": "The short-course swimming world championships begin on Tuesday in Beijing with Léon Marchand, franceinfo and Ouest-France report",
+   "summary_en": [
+    "The short-course swimming world championships begin on Tuesday in Beijing with Léon Marchand, franceinfo and Ouest-France report",
+    "Saint-Pierre-de-Milizac, a National 2 club, drew Paris Saint-Germain in the Coupe de France round of 32, franceinfo and Ouest-France report"
+   ]
+  },
+  {
+   "id": "fr-FR-La météo, mardi premier décembre",
+   "file": "podcast-daily-2026-12-01-morning-weather-fr-FR.json",
+   "bytes": 5333,
+   "sha256": "cfba18596aeb8eeb7ae194538f26ee8c1b2aadd9c08f1264b3d22c491a538c21",
+   "date": "2026-12-01",
+   "edition": "morning",
+   "programme": "weather",
+   "programme_order": 2,
+   "segment_order": null,
+   "region": "fr-FR",
+   "region_label": "France",
+   "title": "La météo, mardi premier décembre",
+   "title_en": "Today's weather, Tuesday 1 December",
+   "headline_en": "Marseille today: drizzle, 11 to 14 degrees, wind up to 9 km/h, per the Météo-France models",
+   "summary_en": [
+    "Marseille today: drizzle, 11 to 14 degrees, wind up to 9 km/h, per the Météo-France models",
+    "Bordeaux today: overcast, 6 to 9 degrees, wind up to 12 km/h, per the Météo-France models"
+   ]
+  }
+ ],
+ "content": "df0e52e0abe832a9600d5d785eb12d9450770bf277471d3bca1c4ffdfd9d45c8",
+ "rev": 1,
+ "updated": "2026-12-01T06:25:53.257Z"
+}
