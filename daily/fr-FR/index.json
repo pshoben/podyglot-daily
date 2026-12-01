@@ -5,6 +5,67 @@
  "base": "https://pshoben.github.io/podyglot-daily/",
  "episodes": [
   {
+   "id": "fr-FR-Le journal du matin, mardi premier décembre",
+   "file": "podcast-daily-2026-12-01-morning-news-fr-FR.json",
+   "bytes": 13683,
+   "sha256": "298fc858038137e48579966aa2b34ee573de23e08e21938bc51e60c771bd5e44",
+   "date": "2026-12-01",
+   "edition": "morning",
+   "programme": "news",
+   "programme_order": 0,
+   "segment_order": null,
+   "region": "fr-FR",
+   "region_label": "France",
+   "title": "Le journal du matin, mardi premier décembre",
+   "title_en": "The morning news, Tuesday 1 December",
+   "headline_en": "Former president Nicolas Sarkozy is sentenced on appeal to five years in prison in the Libyan financing case, Le Monde and Le Figaro report",
+   "summary_en": [
+    "Former president Nicolas Sarkozy is sentenced on appeal to five years in prison in the Libyan financing case, Le Monde and Le Figaro report",
+    "The US company Anthropic announces it is slowing the development of its new AI model by six weeks, Le Monde and franceinfo report",
+    "Unions call a new day of strike on Tuesday 1 December for better pay, franceinfo and Le Monde report"
+   ]
+  },
+  {
+   "id": "fr-FR-Le sport, mardi premier décembre",
+   "file": "podcast-daily-2026-12-01-morning-sport-fr-FR.json",
+   "bytes": 5127,
+   "sha256": "c78cc8d814caac8c6418872f4a50da0476111aa7b308fd95e28ae3ea6c6f0a1f",
+   "date": "2026-12-01",
+   "edition": "morning",
+   "programme": "sport",
+   "programme_order": 1,
+   "segment_order": null,
+   "region": "fr-FR",
+   "region_label": "France",
+   "title": "Le sport, mardi premier décembre",
+   "title_en": "Today's sport, Tuesday 1 December",
+   "headline_en": "The short-course swimming world championships begin on Tuesday in Beijing with Léon Marchand, franceinfo and Ouest-France report",
+   "summary_en": [
+    "The short-course swimming world championships begin on Tuesday in Beijing with Léon Marchand, franceinfo and Ouest-France report",
+    "Saint-Pierre-de-Milizac, a National 2 club, drew Paris Saint-Germain in the Coupe de France round of 32, franceinfo and Ouest-France report"
+   ]
+  },
+  {
+   "id": "fr-FR-La météo, mardi premier décembre",
+   "file": "podcast-daily-2026-12-01-morning-weather-fr-FR.json",
+   "bytes": 5333,
+   "sha256": "cfba18596aeb8eeb7ae194538f26ee8c1b2aadd9c08f1264b3d22c491a538c21",
+   "date": "2026-12-01",
+   "edition": "morning",
+   "programme": "weather",
+   "programme_order": 2,
+   "segment_order": null,
+   "region": "fr-FR",
+   "region_label": "France",
+   "title": "La météo, mardi premier décembre",
+   "title_en": "Today's weather, Tuesday 1 December",
+   "headline_en": "Marseille today: drizzle, 11 to 14 degrees, wind up to 9 km/h, per the Météo-France models",
+   "summary_en": [
+    "Marseille today: drizzle, 11 to 14 degrees, wind up to 9 km/h, per the Météo-France models",
+    "Bordeaux today: overcast, 6 to 9 degrees, wind up to 12 km/h, per the Météo-France models"
+   ]
+  },
+  {
    "id": "fr-FR-Le journal du matin, lundi 30 novembre",
    "file": "podcast-daily-2026-11-30-morning-news-fr-FR.json",
    "bytes": 8935,
@@ -775,67 +836,6 @@
    "summary_en": [
     "Paris today: heavy rain, 11 to 16 degrees, wind up to 30 km/h, per the Météo-France models",
     "Strasbourg today: light rain, 9 to 16 degrees, wind up to 37 km/h, per the Météo-France models"
-   ]
-  },
-  {
-   "id": "fr-FR-Le journal du matin, jeudi 22 octobre",
-   "file": "podcast-daily-2026-10-22-morning-news-fr-FR.json",
-   "bytes": 8467,
-   "sha256": "f90da60fc09e8d422239c0e8de45191a20e8e587a4a2873bbca4dc9c06109e7e",
-   "date": "2026-10-22",
-   "edition": "morning",
-   "programme": "news",
-   "programme_order": 0,
-   "segment_order": null,
-   "region": "fr-FR",
-   "region_label": "France",
-   "title": "Le journal du matin, jeudi 22 octobre",
-   "title_en": "The morning news, Thursday 22 October",
-   "headline_en": "Prime Minister Sébastien Lecornu is due to receive the political parties at Matignon on Thursday 22 October, after the violence of the 17 October mobilisation",
-   "summary_en": [
-    "Prime Minister Sébastien Lecornu is due to receive the political parties at Matignon on Thursday 22 October, after the violence of the 17 October mobilisation",
-    "New Russian strikes on Ukraine came a few hours after the Russian-American talks",
-    "At Matignon, La France insoumise wants to ask the Prime Minister for 'excuses', according to Le Figaro and Liberation"
-   ]
-  },
-  {
-   "id": "fr-FR-Le sport, jeudi 22 octobre",
-   "file": "podcast-daily-2026-10-22-morning-sport-fr-FR.json",
-   "bytes": 4477,
-   "sha256": "e8bf81090bfe504818c74d2ded7c5ea634a473d65870c84d15e43c947eb8988e",
-   "date": "2026-10-22",
-   "edition": "morning",
-   "programme": "sport",
-   "programme_order": 1,
-   "segment_order": null,
-   "region": "fr-FR",
-   "region_label": "France",
-   "title": "Le sport, jeudi 22 octobre",
-   "title_en": "Today's sport, Thursday 22 October",
-   "headline_en": "Football: Marseille travel to Austria to face Sturm Graz on Thursday at 6.45pm in the Europa League",
-   "summary_en": [
-    "Football: Marseille travel to Austria to face Sturm Graz on Thursday at 6.45pm in the Europa League",
-    "Football: Lyon face Hoffenheim on Thursday at 9pm in the Europa League"
-   ]
-  },
-  {
-   "id": "fr-FR-La météo, jeudi 22 octobre",
-   "file": "podcast-daily-2026-10-22-morning-weather-fr-FR.json",
-   "bytes": 5213,
-   "sha256": "84c9965e91461e452bd1244e5fcab22377091f744bae689664705d972659f5ab",
-   "date": "2026-10-22",
-   "edition": "morning",
-   "programme": "weather",
-   "programme_order": 2,
-   "segment_order": null,
-   "region": "fr-FR",
-   "region_label": "France",
-   "title": "La météo, jeudi 22 octobre",
-   "title_en": "Today's weather, Thursday 22 October",
-   "headline_en": "Marseille today: overcast, 12 to 17 degrees, wind up to 27 km/h, per the Météo-France models",
-   "summary_en": [
-    "Marseille today: overcast, 12 to 17 degrees, wind up to 27 km/h, per the Météo-France models",
-    "Bordeaux today: light rain, 10 to 17 degrees, wind up to 14 km/h, per the Météo-France models"
    ]
   }
  ]

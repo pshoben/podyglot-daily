@@ -1,0 +1,189 @@
+{
+ "title": "Le sport, mardi premier décembre",
+ "dialect": "fr-FR",
+ "speakers": {
+  "SPK1": {
+   "persona": "fr-FR-daily-sport",
+   "wpm": 191,
+   "rate_multiplier": 1.05,
+   "pitch_multiplier": 1.17
+  }
+ },
+ "channel": "daily",
+ "programme": "sport",
+ "date": "2026-12-01",
+ "voice_policy": "distinct_per_speaker",
+ "turns": [
+  {
+   "speaker": "SPK1",
+   "text": "À suivre aujourd'hui, les championnats du monde de natation en petit bassin,",
+   "en": "Coming up today, the short-course swimming world championships,",
+   "prosody": {
+    "pause_ms": 240,
+    "rate": 1.01,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "qui commencent ce mardi à Pékin avec le Français Léon Marchand,",
+   "en": "which begin this Tuesday in Beijing with the Frenchman «Léon Marchand»,",
+   "prosody": {
+    "pause_ms": 240,
+    "rate": 1.02,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "écrivent franceinfo et Ouest-France.",
+   "en": "«franceinfo» and «Ouest-France» write.",
+   "prosody": {
+    "pause_ms": 240,
+    "rate": 1.06,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "franceinfo écrit que le nageur participera à six courses, dont quatre en individuel.",
+   "en": "«franceinfo» writes that the swimmer will take part in six races, four of them individual.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.0,
+    "pitch": 1.02
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Libération écrit que le Toulousain dispute à partir de ce mardi ses premiers championnats du monde dans une piscine de vingt-cinq mètres.",
+   "en": "«Libération» writes that the Toulouse swimmer is competing from this Tuesday in his first world championships in a twenty-five-metre pool.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.02
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "En Coupe de France, franceinfo écrit que le petit club de Nationale 2",
+   "en": "In the «Coupe de France», «franceinfo» writes that the small National 2 club",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Saint-Pierre-de-Milizac recevra le Paris Saint-Germain,",
+   "en": "«Saint-Pierre-de-Milizac» will host «Paris Saint-Germain»,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "à l'issue du tirage au sort des trente-deuxièmes de finale de lundi.",
+   "en": "following Monday's draw for the round of thirty-two.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.1,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "La chaîne ajoute que Lens ira défier Reipertswiller,",
+   "en": "The channel adds that «Lens» will go and take on «Reipertswiller»,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "un club alsacien de Régional 1.",
+   "en": "an Alsatian Regional 1 club.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.04,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "L'Équipe écrit que Saint-Paul-en-Jarez,",
+   "en": "«L'Équipe» writes that «Saint-Paul-en-Jarez»,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "pensionnaire de Régional 3,",
+   "en": "a Regional 3 side,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.97,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "se mesurera à Troyes, club de Ligue 1.",
+   "en": "will take on «Troyes», a «Ligue 1» club.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Ouest-France écrit que Milizac affrontera le Paris Saint-Germain juste avant Noël.",
+   "en": "«Ouest-France» writes that «Milizac» will face «Paris Saint-Germain» just before Christmas.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.02
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Ouest-France ajoute que Troyes défiera le petit poucet de Régional 3.",
+   "en": "«Ouest-France» adds that «Troyes» will take on the minnow of Regional 3.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.02
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Voilà pour le sport.",
+   "en": "That is it for sport.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 0.97
+   }
+  }
+ ],
+ "programme_order": 1,
+ "handover": "junction",
+ "title_en": "Today's sport, Tuesday 1 December",
+ "edition": "morning",
+ "region": "fr-FR",
+ "region_label": "France",
+ "headline_en": "The short-course swimming world championships begin on Tuesday in Beijing with Léon Marchand, franceinfo and Ouest-France report",
+ "summary_en": [
+  "The short-course swimming world championships begin on Tuesday in Beijing with Léon Marchand, franceinfo and Ouest-France report",
+  "Saint-Pierre-de-Milizac, a National 2 club, drew Paris Saint-Germain in the Coupe de France round of 32, franceinfo and Ouest-France report"
+ ]
+}
