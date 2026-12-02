@@ -1,0 +1,370 @@
+{
+ "title": "Le journal du matin, mercredi 2 décembre",
+ "dialect": "fr-FR",
+ "speakers": {
+  "SPK1": {
+   "persona": "fr-FR-daily-news",
+   "wpm": 191,
+   "rate_multiplier": 0.96,
+   "pitch_multiplier": 0.94
+  }
+ },
+ "channel": "daily",
+ "programme": "news",
+ "date": "2026-12-02",
+ "voice_policy": "distinct_per_speaker",
+ "turns": [
+  {
+   "speaker": "SPK1",
+   "text": "Mercredi deux décembre. Le journal du matin.",
+   "en": "Wednesday 2nd December. The morning news.",
+   "prosody": {
+    "pause_ms": 240,
+    "rate": 1.0,
+    "pitch": 1.02
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le Premier ministre Sébastien Lecornu veut un budget adopté avant Noël et n'exclut pas de recourir au quarante-neuf trois,",
+   "en": "The Prime Minister, «Sébastien Lecornu», wants a budget adopted before Christmas and does not rule out using the 49.3,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.0,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "selon Le Monde et franceinfo.",
+   "en": "according to «Le Monde» and «franceinfo».",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.06,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "À l'international, l'investisseur américain Warren Buffett est mort à l'âge de quatre-vingt-seize ans,",
+   "en": "Internationally, the American investor «Warren Buffett» has died at the age of ninety-six,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.0,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "selon Le Monde, Le Figaro et franceinfo.",
+   "en": "according to «Le Monde», «Le Figaro» and «franceinfo».",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.06,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "On commence par le budget:",
+   "en": "We begin with the budget:",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le Monde écrit que le Premier ministre est prêt à recourir au quarante-neuf trois pour faire adopter les budgets de l'État et de la Sécurité sociale.",
+   "en": "«Le Monde» writes that the Prime Minister is ready to use the 49.3 to pass the state and social security budgets.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.06,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le journal ajoute que Sébastien Lecornu répète vouloir un budget",
+   "en": "The paper adds that «Sébastien Lecornu» repeats that he wants a budget",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.0,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "« dans les temps, avant Noël ».",
+   "en": "\"on time, before Christmas\".",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.07,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "On passe à autre chose, avec la mort de Warren Buffett:",
+   "en": "Turning to something else, the death of «Warren Buffett»:",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le Monde écrit que l'homme d'affaires et investisseur, grand donateur à des œuvres philanthropiques,",
+   "en": "«Le Monde» writes that the businessman and investor, a major donor to philanthropic causes,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "s'est éteint mardi à l'âge de quatre-vingt-seize ans.",
+   "en": "died on Tuesday at the age of ninety-six.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.06,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le Figaro écrit que l'ancien PDG de la holding Berkshire Hathaway,",
+   "en": "«Le Figaro» writes that the former chief executive of the holding company «Berkshire Hathaway»,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "surnommé l'« Oracle d'Omaha », s'est éteint mardi.",
+   "en": "nicknamed the \"Oracle of Omaha\", died on Tuesday.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le journal ajoute que, de Bill Gates à Tim Cook,",
+   "en": "The paper adds that, from Bill Gates to Tim Cook,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.99,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "les grandes figures de la tech et de la finance ont salué sa mémoire.",
+   "en": "leading figures in tech and finance have paid tribute to his memory.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "franceinfo écrit que l'investisseur américain,",
+   "en": "«franceinfo» writes that the American investor,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "l'un des hommes les plus riches de la planète,",
+   "en": "one of the richest men on the planet,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.95,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "est mort à quatre-vingt-seize ans.",
+   "en": "died at the age of ninety-six.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.04,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Dans le reste de l'actualité,",
+   "en": "In the rest of the news,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le Monde écrit que le président de la République, Emmanuel Macron,",
+   "en": "«Le Monde» writes that the president of the Republic, «Emmanuel Macron»,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.0,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "n'écarte pas l'idée de se représenter à partir de deux mille trente-deux.",
+   "en": "does not rule out running again from 2032.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.09,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le journal rapporte que le président,",
+   "en": "The paper reports that the president,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.03,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "limité à deux mandats d'affilée mais autorisé à concourir en deux mille trente-deux,",
+   "en": "limited to two consecutive terms but allowed to run in 2032,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.99,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "a déclaré au média américain Politico qu'il ignorait s'il serait « la bonne personne au bon moment ».",
+   "en": "told the American outlet Politico that he did not know whether he would be \"the right person at the right time\".",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.08,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le Figaro écrit que le chef de l'État conditionne son retour",
+   "en": "«Le Figaro» writes that the head of state makes his return conditional",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "au « projet » et à la « personne » que les Français souhaiteront envoyer à l'Élysée dans six ans.",
+   "en": "on the \"project\" and the \"person\" that the French will want to send to the «Élysée» in six years.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.06,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Pour finir, Le Monde écrit que le patron de l'entreprise américaine Nvidia, Jensen Huang,",
+   "en": "To finish, «Le Monde» writes that the head of the American company «Nvidia», «Jensen Huang»,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "a été longuement entendu mardi à huis clos",
+   "en": "was heard at length on Tuesday, behind closed doors,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.0,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "par deux commissions de la Chambre des représentants.",
+   "en": "by two committees of the House of Representatives.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.07,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le journal ajoute que le dirigeant dément avoir violé les règles américaines d'exportation, sans convaincre.",
+   "en": "The paper adds that the executive denies having broken American export rules, without convincing.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.99,
+    "pitch": 1.02
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "franceinfo écrit qu'après cette audition devant le Congrès,",
+   "en": "«franceinfo» writes that after this hearing before Congress,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.0,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "le patron de Nvidia a été jugé « très naïf » face à la Chine.",
+   "en": "the head of «Nvidia» was judged \"very naive\" in the face of China.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.06,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Voilà pour l'essentiel.",
+   "en": "That is the main news.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 0.97
+   }
+  }
+ ],
+ "programme_order": 0,
+ "handover": "junction",
+ "title_en": "The morning news, Wednesday 2 December",
+ "edition": "morning",
+ "region": "fr-FR",
+ "region_label": "France",
+ "headline_en": "Prime Minister Sébastien Lecornu wants the 2027 budget adopted before Christmas and does not rule out using the 49.3, Le Monde and franceinfo report",
+ "summary_en": [
+  "Prime Minister Sébastien Lecornu wants the 2027 budget adopted before Christmas and does not rule out using the 49.3, Le Monde and franceinfo report",
+  "The American investor Warren Buffett has died at the age of 96, Le Monde, Le Figaro and franceinfo report",
+  "President Emmanuel Macron does not rule out running again in 2032, Le Monde and Le Figaro report"
+ ]
+}

@@ -2,7 +2,7 @@
  "schema": 1,
  "base": "https://pshoben.github.io/podyglot-daily/",
  "live_window_days": 14,
- "archived_before": "2026-10-25",
+ "archived_before": "2026-10-26",
  "channels": [
   {
    "channel": "daily",
@@ -86,10 +86,10 @@
    "dialect": "fr-FR",
    "index": "daily/fr-FR/index.json",
    "live": true,
-   "episodes": 41,
-   "latest_date": "2026-12-01",
-   "archived": 116,
-   "archived_before": "2026-10-25",
+   "episodes": 40,
+   "latest_date": "2026-12-02",
+   "archived": 119,
+   "archived_before": "2026-10-26",
    "archive": "archive/daily/fr-FR/index.json"
   }
  ]

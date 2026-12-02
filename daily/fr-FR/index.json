@@ -5,6 +5,47 @@
  "base": "https://pshoben.github.io/podyglot-daily/",
  "episodes": [
   {
+   "id": "fr-FR-Le journal du matin, mercredi 2 décembre",
+   "file": "podcast-daily-2026-12-02-morning-news-fr-FR.json",
+   "bytes": 10133,
+   "sha256": "7cef5f839a625da46ee8ac162ecfc4c4b6ce6ee3e6201955ae5bd614e485e6ac",
+   "date": "2026-12-02",
+   "edition": "morning",
+   "programme": "news",
+   "programme_order": 0,
+   "segment_order": null,
+   "region": "fr-FR",
+   "region_label": "France",
+   "title": "Le journal du matin, mercredi 2 décembre",
+   "title_en": "The morning news, Wednesday 2 December",
+   "headline_en": "Prime Minister Sébastien Lecornu wants the 2027 budget adopted before Christmas and does not rule out using the 49.3, Le Monde and franceinfo report",
+   "summary_en": [
+    "Prime Minister Sébastien Lecornu wants the 2027 budget adopted before Christmas and does not rule out using the 49.3, Le Monde and franceinfo report",
+    "The American investor Warren Buffett has died at the age of 96, Le Monde, Le Figaro and franceinfo report",
+    "President Emmanuel Macron does not rule out running again in 2032, Le Monde and Le Figaro report"
+   ]
+  },
+  {
+   "id": "fr-FR-La météo, mercredi 2 décembre",
+   "file": "podcast-daily-2026-12-02-morning-weather-fr-FR.json",
+   "bytes": 5997,
+   "sha256": "b60dbfc90e4b877e4c0701a1283822a467fd3e626ccc6c9ca7150725d67578e0",
+   "date": "2026-12-02",
+   "edition": "morning",
+   "programme": "weather",
+   "programme_order": 2,
+   "segment_order": null,
+   "region": "fr-FR",
+   "region_label": "France",
+   "title": "La météo, mercredi 2 décembre",
+   "title_en": "Today's weather, Wednesday 2 December",
+   "headline_en": "Marseille today: overcast, 8 to 15 degrees, wind up to 13 km/h, per the Météo-France models",
+   "summary_en": [
+    "Marseille today: overcast, 8 to 15 degrees, wind up to 13 km/h, per the Météo-France models",
+    "Bordeaux today: overcast, 5 to 12 degrees, wind up to 9 km/h, per the Météo-France models"
+   ]
+  },
+  {
    "id": "fr-FR-Le journal du matin, mardi premier décembre",
    "file": "podcast-daily-2026-12-01-morning-news-fr-FR.json",
    "bytes": 13683,
@@ -775,67 +816,6 @@
    "summary_en": [
     "Lille today: drizzle, 8 to 13 degrees, wind up to 22 km/h, per the Météo-France models",
     "Paris today: overcast, 9 to 14 degrees, wind up to 18 km/h, per the Météo-France models"
-   ]
-  },
-  {
-   "id": "fr-FR-Le journal du matin, dimanche 25 octobre",
-   "file": "podcast-daily-2026-10-25-morning-news-fr-FR.json",
-   "bytes": 8456,
-   "sha256": "d571ed939eede2a21ea121858009e94396f867e55343733f1da441e4940714aa",
-   "date": "2026-10-25",
-   "edition": "morning",
-   "programme": "news",
-   "programme_order": 0,
-   "segment_order": null,
-   "region": "fr-FR",
-   "region_label": "France",
-   "title": "Le journal du matin, dimanche 25 octobre",
-   "title_en": "The morning news, Sunday 25 October",
-   "headline_en": "The anti-terrorist prosecutor announced on Sunday morning that the custody of the suspect in Friday's attack at Trappes and La Verrière is suspended for a psychiatric observation of up to 48 hours",
-   "summary_en": [
-    "The anti-terrorist prosecutor announced on Sunday morning that the custody of the suspect in Friday's attack at Trappes and La Verrière is suspended for a psychiatric observation of up to 48 hours",
-    "Serbia votes today in legislative elections, after a student protest movement against the power of Aleksandar Vucic",
-    "Ouest-France writes that Friday's attack at Trappes and La Verrière left one dead and five injured"
-   ]
-  },
-  {
-   "id": "fr-FR-Le sport, dimanche 25 octobre",
-   "file": "podcast-daily-2026-10-25-morning-sport-fr-FR.json",
-   "bytes": 4665,
-   "sha256": "c40ee30f895ddd42fceb3c238d52212ba49bfdaa96c31cc42efabb98316b84c0",
-   "date": "2026-10-25",
-   "edition": "morning",
-   "programme": "sport",
-   "programme_order": 1,
-   "segment_order": null,
-   "region": "fr-FR",
-   "region_label": "France",
-   "title": "Le sport, dimanche 25 octobre",
-   "title_en": "Today's sport, Sunday 25 October",
-   "headline_en": "Football: the New Orleans Saints face the Pittsburgh Steelers at the Stade de France on Sunday 25 October, at 2.30pm according to L'Equipe",
-   "summary_en": [
-    "Football: the New Orleans Saints face the Pittsburgh Steelers at the Stade de France on Sunday 25 October, at 2.30pm according to L'Equipe",
-    "The Clasico, FC Barcelona against Real Madrid, is at the Camp Nou on Sunday evening at 9pm; Ouest-France says Vinícius Jr is suspended"
-   ]
-  },
-  {
-   "id": "fr-FR-La météo, dimanche 25 octobre",
-   "file": "podcast-daily-2026-10-25-morning-weather-fr-FR.json",
-   "bytes": 5139,
-   "sha256": "13d6ec6dbe49fc2b27edb843bf961b4fa5f7474bdb806d9f7286f4c441f48361",
-   "date": "2026-10-25",
-   "edition": "morning",
-   "programme": "weather",
-   "programme_order": 2,
-   "segment_order": null,
-   "region": "fr-FR",
-   "region_label": "France",
-   "title": "La météo, dimanche 25 octobre",
-   "title_en": "Today's weather, Sunday 25 October",
-   "headline_en": "Paris today: heavy rain, 11 to 16 degrees, wind up to 30 km/h, per the Météo-France models",
-   "summary_en": [
-    "Paris today: heavy rain, 11 to 16 degrees, wind up to 30 km/h, per the Météo-France models",
-    "Strasbourg today: light rain, 9 to 16 degrees, wind up to 37 km/h, per the Météo-France models"
    ]
   }
  ]
