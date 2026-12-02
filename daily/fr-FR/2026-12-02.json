@@ -1,0 +1,52 @@
+{
+ "schema": 1,
+ "channel": "daily",
+ "dialect": "fr-FR",
+ "date": "2026-12-02",
+ "episodes": [
+  {
+   "id": "fr-FR-Le journal du matin, mercredi 2 décembre",
+   "file": "podcast-daily-2026-12-02-morning-news-fr-FR.json",
+   "bytes": 10133,
+   "sha256": "7cef5f839a625da46ee8ac162ecfc4c4b6ce6ee3e6201955ae5bd614e485e6ac",
+   "date": "2026-12-02",
+   "edition": "morning",
+   "programme": "news",
+   "programme_order": 0,
+   "segment_order": null,
+   "region": "fr-FR",
+   "region_label": "France",
+   "title": "Le journal du matin, mercredi 2 décembre",
+   "title_en": "The morning news, Wednesday 2 December",
+   "headline_en": "Prime Minister Sébastien Lecornu wants the 2027 budget adopted before Christmas and does not rule out using the 49.3, Le Monde and franceinfo report",
+   "summary_en": [
+    "Prime Minister Sébastien Lecornu wants the 2027 budget adopted before Christmas and does not rule out using the 49.3, Le Monde and franceinfo report",
+    "The American investor Warren Buffett has died at the age of 96, Le Monde, Le Figaro and franceinfo report",
+    "President Emmanuel Macron does not rule out running again in 2032, Le Monde and Le Figaro report"
+   ]
+  },
+  {
+   "id": "fr-FR-La météo, mercredi 2 décembre",
+   "file": "podcast-daily-2026-12-02-morning-weather-fr-FR.json",
+   "bytes": 5997,
+   "sha256": "b60dbfc90e4b877e4c0701a1283822a467fd3e626ccc6c9ca7150725d67578e0",
+   "date": "2026-12-02",
+   "edition": "morning",
+   "programme": "weather",
+   "programme_order": 2,
+   "segment_order": null,
+   "region": "fr-FR",
+   "region_label": "France",
+   "title": "La météo, mercredi 2 décembre",
+   "title_en": "Today's weather, Wednesday 2 December",
+   "headline_en": "Marseille today: overcast, 8 to 15 degrees, wind up to 13 km/h, per the Météo-France models",
+   "summary_en": [
+    "Marseille today: overcast, 8 to 15 degrees, wind up to 13 km/h, per the Météo-France models",
+    "Bordeaux today: overcast, 5 to 12 degrees, wind up to 9 km/h, per the Météo-France models"
+   ]
+  }
+ ],
+ "content": "4dd1624fd15ba305c6a8dd1ca9aadb0eb348c42bbe7b231d6c5d864af5850fd4",
+ "rev": 1,
+ "updated": "2026-12-02T06:26:22.611Z"
+}
