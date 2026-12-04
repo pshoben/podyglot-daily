@@ -1,0 +1,229 @@
+{
+ "title": "La météo, vendredi 4 décembre",
+ "dialect": "fr-FR",
+ "speakers": {
+  "SPK1": {
+   "persona": "fr-FR-daily-weather",
+   "wpm": 191,
+   "rate_multiplier": 0.75,
+   "pitch_multiplier": 0.63
+  }
+ },
+ "channel": "daily",
+ "programme": "weather",
+ "date": "2026-12-04",
+ "voice_policy": "distinct_per_speaker",
+ "turns": [
+  {
+   "speaker": "SPK1",
+   "text": "Les six villes ont le même ciel couvert aujourd'hui,",
+   "en": "The six cities have the same overcast sky today,",
+   "prosody": {
+    "pause_ms": 240,
+    "rate": 1.03,
+    "pitch": 1.1
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "d'après les modèles de Météo-France,",
+   "en": "according to the «Météo-France» models,",
+   "prosody": {
+    "pause_ms": 240,
+    "rate": 1.01,
+    "pitch": 1.075
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "mais pas les mêmes températures:",
+   "en": "but not the same temperatures:",
+   "prosody": {
+    "pause_ms": 240,
+    "rate": 1.01,
+    "pitch": 1.05
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "de un à quatre degrés à Strasbourg,",
+   "en": "one to four degrees in «Strasbourg»,",
+   "prosody": {
+    "pause_ms": 240,
+    "rate": 1.02,
+    "pitch": 1.025
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "de neuf à quinze à Marseille.",
+   "en": "nine to fifteen in «Marseille».",
+   "prosody": {
+    "pause_ms": 240,
+    "rate": 1.1,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Marseille a les températures les plus hautes des six villes, de neuf à quinze degrés,",
+   "en": "«Marseille» has the highest temperatures of the six cities, nine to fifteen degrees,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "et le vent y souffle à dix kilomètres par heure, pas davantage.",
+   "en": "and the wind blows at ten kilometres an hour, no more.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.06,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "À Bordeaux, l'écart est le plus large de la liste:",
+   "en": "In «Bordeaux», the range is the widest on the list:",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "trois degrés au plus froid, onze au plus doux,",
+   "en": "three degrees at the coldest, eleven at the mildest,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.0,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "avec huit kilomètres par heure de vent.",
+   "en": "with winds of eight kilometres an hour.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.1,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Lyon est la moins ventée des six villes: six kilomètres par heure,",
+   "en": "«Lyon» is the least windy of the six cities: six kilometres an hour,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.0,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "et de quatre à huit degrés sur le thermomètre.",
+   "en": "and four to eight degrees on the thermometer.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Strasbourg est la plus froide:",
+   "en": "«Strasbourg» is the coldest:",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.99,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "un degré au plus bas, quatre au plus haut,",
+   "en": "one degree at the lowest, four at the highest,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.96,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "et dix kilomètres par heure de vent, autant qu'à Marseille.",
+   "en": "and winds of ten kilometres an hour, the same as in «Marseille».",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.04,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Sur Paris, le mercure marque de cinq à huit degrés,",
+   "en": "In Paris, the thermometer reads five to eight degrees,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.99,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "et le vent est de sept kilomètres par heure.",
+   "en": "and the wind is seven kilometres an hour.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.06,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Lille aura de sept à neuf degrés,",
+   "en": "«Lille» will have seven to nine degrees,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "et le vent sera de sept kilomètres par heure.",
+   "en": "and the wind will be seven kilometres an hour.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.06,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Voilà pour la météo.",
+   "en": "That is it for the weather.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 0.97
+   }
+  }
+ ],
+ "programme_order": 2,
+ "handover": "junction",
+ "title_en": "Today's weather, Friday 4 December",
+ "edition": "morning",
+ "region": "fr-FR",
+ "region_label": "France",
+ "headline_en": "Marseille today: overcast, 9 to 15 degrees, wind up to 10 km/h, per the Météo-France models",
+ "summary_en": [
+  "Marseille today: overcast, 9 to 15 degrees, wind up to 10 km/h, per the Météo-France models",
+  "Bordeaux today: overcast, 3 to 11 degrees, wind up to 8 km/h, per the Météo-France models"
+ ]
+}

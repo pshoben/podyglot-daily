@@ -1,0 +1,72 @@
+{
+ "schema": 1,
+ "channel": "daily",
+ "dialect": "fr-FR",
+ "date": "2026-12-04",
+ "episodes": [
+  {
+   "id": "fr-FR-Le journal du matin, vendredi 4 décembre",
+   "file": "podcast-daily-2026-12-04-morning-news-fr-FR.json",
+   "bytes": 11395,
+   "sha256": "d9e0257a053142971c431d1d128ca77d2ab688dfff4bca8de6460114ebe15330",
+   "date": "2026-12-04",
+   "edition": "morning",
+   "programme": "news",
+   "programme_order": 0,
+   "segment_order": null,
+   "region": "fr-FR",
+   "region_label": "France",
+   "title": "Le journal du matin, vendredi 4 décembre",
+   "title_en": "The morning news, Friday 4 December",
+   "headline_en": "A national tribute to the victims of the racist attack at Trappes, in the Yvelines, is held on Friday at the Invalides in Paris, Le Figaro and RFI report",
+   "summary_en": [
+    "A national tribute to the victims of the racist attack at Trappes, in the Yvelines, is held on Friday at the Invalides in Paris, Le Figaro and RFI report",
+    "Paris hosts an international conference on the Russian shadow fleet on Friday, at the initiative of France and the United Kingdom, Le Monde, Le Figaro and Libération report",
+    "Marine Le Pen sets out her foreign policy and wants to reverse the recognition of a Palestinian state, Le Figaro and Le Monde report"
+   ]
+  },
+  {
+   "id": "fr-FR-Le sport, vendredi 4 décembre",
+   "file": "podcast-daily-2026-12-04-morning-sport-fr-FR.json",
+   "bytes": 4536,
+   "sha256": "cd9230aae42655ffa97601ea655c8724804c51e3c582c449ecf4a5f2cdc01d1e",
+   "date": "2026-12-04",
+   "edition": "morning",
+   "programme": "sport",
+   "programme_order": 1,
+   "segment_order": null,
+   "region": "fr-FR",
+   "region_label": "France",
+   "title": "Le sport, vendredi 4 décembre",
+   "title_en": "Today's sport, Friday 4 December",
+   "headline_en": "Paris Saint-Germain play at Toulouse in Ligue 1 on Friday evening at 8.45 pm, L'Équipe and Ouest-France report",
+   "summary_en": [
+    "Paris Saint-Germain play at Toulouse in Ligue 1 on Friday evening at 8.45 pm, L'Équipe and Ouest-France report",
+    "Montpellier host Nantes in Ligue 2 on Friday at 8 pm, L'Équipe and Ouest-France report"
+   ]
+  },
+  {
+   "id": "fr-FR-La météo, vendredi 4 décembre",
+   "file": "podcast-daily-2026-12-04-morning-weather-fr-FR.json",
+   "bytes": 5458,
+   "sha256": "85f099c34b1377f6c0a357594cc6c80fc650be5c09c4c8b64369ba66f677a832",
+   "date": "2026-12-04",
+   "edition": "morning",
+   "programme": "weather",
+   "programme_order": 2,
+   "segment_order": null,
+   "region": "fr-FR",
+   "region_label": "France",
+   "title": "La météo, vendredi 4 décembre",
+   "title_en": "Today's weather, Friday 4 December",
+   "headline_en": "Marseille today: overcast, 9 to 15 degrees, wind up to 10 km/h, per the Météo-France models",
+   "summary_en": [
+    "Marseille today: overcast, 9 to 15 degrees, wind up to 10 km/h, per the Météo-France models",
+    "Bordeaux today: overcast, 3 to 11 degrees, wind up to 8 km/h, per the Météo-France models"
+   ]
+  }
+ ],
+ "content": "aba95a0f8186702cb4f6ec316046f7488bf775670afe4e0e8abef29429a9b7a8",
+ "rev": 1,
+ "updated": "2026-12-04T06:30:39.234Z"
+}

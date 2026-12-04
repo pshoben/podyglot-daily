@@ -1,0 +1,159 @@
+{
+ "title": "Le sport, vendredi 4 décembre",
+ "dialect": "fr-FR",
+ "speakers": {
+  "SPK1": {
+   "persona": "fr-FR-daily-sport",
+   "wpm": 191,
+   "rate_multiplier": 1.05,
+   "pitch_multiplier": 1.17
+  }
+ },
+ "channel": "daily",
+ "programme": "sport",
+ "date": "2026-12-04",
+ "voice_policy": "distinct_per_speaker",
+ "turns": [
+  {
+   "speaker": "SPK1",
+   "text": "Sur les terrains de football ce vendredi soir,",
+   "en": "On the football pitches this Friday evening,",
+   "prosody": {
+    "pause_ms": 240,
+    "rate": 1.02,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "le Paris Saint-Germain joue à Toulouse à vingt heures quarante-cinq, écrivent L'Équipe et Ouest-France.",
+   "en": "«Paris Saint-Germain» play at «Toulouse» at a quarter to nine in the evening, «L'Équipe» and «Ouest-France» write.",
+   "prosody": {
+    "pause_ms": 240,
+    "rate": 1.06,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "L'Équipe écrit que Toulouse sera privé de son capitaine Rasmus Nicolaisen, forfait pour cette rencontre.",
+   "en": "«L'Équipe» writes that «Toulouse» will be without their captain «Rasmus Nicolaisen», who is out of the match.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.99,
+    "pitch": 1.02
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Ouest-France écrit que le PSG sera sans Fabián Ruiz,",
+   "en": "«Ouest-France» writes that «Paris Saint-Germain» will be without «Fabián Ruiz»,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.98,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "mais pourra compter sur le retour d'Achraf Hakimi.",
+   "en": "but can count on the return of «Achraf Hakimi».",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.04,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "En Ligue 2, L'Équipe et Ouest-France écrivent que Montpellier reçoit Nantes",
+   "en": "In «Ligue 2», «L'Équipe» and «Ouest-France» write that «Montpellier» host «Nantes»",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.98,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "ce vendredi soir à vingt heures.",
+   "en": "this Friday evening at eight o'clock.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.06,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Ouest-France ajoute que Guingamp se déplace à Grenoble, et Laval à Annecy, également ce vendredi.",
+   "en": "«Ouest-France» adds that «Guingamp» travel to «Grenoble», and «Laval» to «Annecy», also this Friday.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.02
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Pour les droits de télévision de la Ligue 1, de deux mille vingt-sept à deux mille trente-deux,",
+   "en": "On the television rights to «Ligue 1» from 2027 to 2032,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "franceinfo écrit que la décision sur l'appel d'offres est attendue vendredi à dix-neuf heures.",
+   "en": "«franceinfo» writes that the decision on the tender is expected on Friday at seven in the evening.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.07,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Ouest-France écrit que la Ligue de football professionnelle doit rendre sa décision finale",
+   "en": "«Ouest-France» writes that the «Ligue de football professionnelle» is due to give its final decision",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "vendredi vers dix-neuf heures.",
+   "en": "on Friday at around seven in the evening.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.04,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Voilà pour le sport.",
+   "en": "That is it for sport.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 0.97
+   }
+  }
+ ],
+ "programme_order": 1,
+ "handover": "junction",
+ "title_en": "Today's sport, Friday 4 December",
+ "edition": "morning",
+ "region": "fr-FR",
+ "region_label": "France",
+ "headline_en": "Paris Saint-Germain play at Toulouse in Ligue 1 on Friday evening at 8.45 pm, L'Équipe and Ouest-France report",
+ "summary_en": [
+  "Paris Saint-Germain play at Toulouse in Ligue 1 on Friday evening at 8.45 pm, L'Équipe and Ouest-France report",
+  "Montpellier host Nantes in Ligue 2 on Friday at 8 pm, L'Équipe and Ouest-France report"
+ ]
+}
