@@ -1,0 +1,320 @@
+{
+ "title": "Le journal du matin, samedi 5 décembre",
+ "dialect": "fr-FR",
+ "speakers": {
+  "SPK1": {
+   "persona": "fr-FR-daily-news",
+   "wpm": 191,
+   "rate_multiplier": 0.96,
+   "pitch_multiplier": 0.94
+  }
+ },
+ "channel": "daily",
+ "programme": "news",
+ "date": "2026-12-05",
+ "voice_policy": "distinct_per_speaker",
+ "turns": [
+  {
+   "speaker": "SPK1",
+   "text": "Samedi cinq décembre. Le journal du matin.",
+   "en": "Saturday 5th December. The morning news.",
+   "prosody": {
+    "pause_ms": 240,
+    "rate": 0.98,
+    "pitch": 1.02
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Pour la présidentielle de deux mille vingt-sept,",
+   "en": "For the 2027 presidential election,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.04,
+    "pitch": 1.08
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Jean-Luc Mélenchon et Raphaël Glucksmann, candidat du Parti socialiste et de Place publique,",
+   "en": "«Jean-Luc Mélenchon» and «Raphaël Glucksmann», the «Parti socialiste» and «Place publique» candidate,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.055
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "tiennent chacun un meeting,",
+   "en": "are each holding a rally,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.0,
+    "pitch": 1.03
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "écrivent Le Monde et Le Figaro.",
+   "en": "«Le Monde» and «Le Figaro» write.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.08,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "À l'international,",
+   "en": "Internationally,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.1
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "la publication d'un prétendu échange entre le président français et le Premier ministre britannique,",
+   "en": "the publication of a purported exchange between the French president and the British Prime Minister,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.075
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "vraisemblablement faux,",
+   "en": "which is probably fake,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.0,
+    "pitch": 1.05
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "provoque des tensions avec Moscou,",
+   "en": "is causing tension with Moscow,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.025
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "écrivent Le Monde et franceinfo.",
+   "en": "«Le Monde» and «franceinfo» write.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.1,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "On commence par la présidentielle:",
+   "en": "We begin with the presidential race:",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.99,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le Monde écrit que Jean-Luc Mélenchon et Raphaël Glucksmann s'affrontent à distance,",
+   "en": "«Le Monde» writes that «Jean-Luc Mélenchon» and «Raphaël Glucksmann» are taking each other on from a distance,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.97,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "entre Le Havre et Paris.",
+   "en": "between «Le Havre» and Paris.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.06,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le journal ajoute que La France insoumise affiche une forme d'assurance,",
+   "en": "The paper adds that «La France insoumise» is showing a degree of confidence,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "alors que le candidat du Parti socialiste et de Place publique",
+   "en": "while the «Parti socialiste» and «Place publique» candidate",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "cherche à franchir un cap pour s'imposer comme le troisième homme de la campagne.",
+   "en": "is looking to take the next step and establish himself as the campaign's third man.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.08,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Dans le reste de l'actualité,",
+   "en": "In the rest of the news,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le Monde écrit que Moscou manie la propagande pour écarter les Européens des pourparlers de paix sur l'Ukraine.",
+   "en": "«Le Monde» writes that Moscow is using propaganda to push Europeans out of the peace talks on Ukraine.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.03,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le journal écrit qu'après la publication d'un échange vraisemblablement faux entre le président français et le Premier ministre britannique,",
+   "en": "The paper writes that after the publication of an exchange between the French president and the British Prime Minister that is probably fake,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.03,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "des responsables russes ont accusé les Européens de haine anti-russe.",
+   "en": "Russian officials accused Europeans of anti-Russian hatred.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.06,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le journal ajoute qu'un message usurpant l'identité d'une journaliste du Monde a été diffusé jeudi pour tenter de crédibiliser un complot.",
+   "en": "The paper adds that a message impersonating a «Le Monde» journalist was circulated on Thursday in an attempt to lend credibility to a plot.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.98,
+    "pitch": 1.02
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Autre sujet maintenant:",
+   "en": "Turning to something else:",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.99,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le Monde écrit que le groupe américain de puces d'intelligence artificielle Nvidia",
+   "en": "«Le Monde» writes that the American artificial intelligence chip group «Nvidia»",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.97,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "reconnaît des « faiblesses importantes » dans ses contrôles internes.",
+   "en": "is acknowledging \"significant weaknesses\" in its internal controls.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.03,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le journal ajoute que le président américain, Donald Trump,",
+   "en": "The paper adds that the American president, Donald Trump,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.03,
+    "pitch": 1.08
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "maintient son soutien au patron de Nvidia, Jensen Huang,",
+   "en": "maintains his support for the head of «Nvidia», «Jensen Huang»,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.0,
+    "pitch": 1.055
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "qui doit de nouveau être entendu par des parlementaires américains le dix décembre,",
+   "en": "who is due to be heard again by American lawmakers on 10th December,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.03
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "lors d'une audition à huis clos.",
+   "en": "at a closed-door hearing.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.06,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Voilà pour l'essentiel.",
+   "en": "That is the main news.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 0.97
+   }
+  }
+ ],
+ "programme_order": 0,
+ "handover": "junction",
+ "title_en": "The morning news, Saturday 5 December",
+ "edition": "morning",
+ "region": "fr-FR",
+ "region_label": "France",
+ "headline_en": "On the left, Jean-Luc Mélenchon and Raphaël Glucksmann each hold a rally for the 2027 presidential race, Le Monde and Le Figaro report",
+ "summary_en": [
+  "On the left, Jean-Luc Mélenchon and Raphaël Glucksmann each hold a rally for the 2027 presidential race, Le Monde and Le Figaro report",
+  "A purported exchange between the French president and the British prime minister, probably fake, causes tension with Moscow, Le Monde and franceinfo report",
+  "Nvidia acknowledges significant weaknesses in its internal controls and its chief executive is to be heard again by US lawmakers on 10 December, Le Monde reports"
+ ]
+}

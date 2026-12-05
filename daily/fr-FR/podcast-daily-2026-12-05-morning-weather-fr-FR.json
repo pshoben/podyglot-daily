@@ -1,0 +1,219 @@
+{
+ "title": "La météo, samedi 5 décembre",
+ "dialect": "fr-FR",
+ "speakers": {
+  "SPK1": {
+   "persona": "fr-FR-daily-weather",
+   "wpm": 191,
+   "rate_multiplier": 0.75,
+   "pitch_multiplier": 0.63
+  }
+ },
+ "channel": "daily",
+ "programme": "weather",
+ "date": "2026-12-05",
+ "voice_policy": "distinct_per_speaker",
+ "turns": [
+  {
+   "speaker": "SPK1",
+   "text": "Bruine sur Strasbourg, Paris et Lille aujourd'hui,",
+   "en": "Drizzle in «Strasbourg», Paris and «Lille» today,",
+   "prosody": {
+    "pause_ms": 240,
+    "rate": 1.01,
+    "pitch": 1.08
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "ciel couvert sur Bordeaux et Lyon,",
+   "en": "overcast skies in «Bordeaux» and «Lyon»,",
+   "prosody": {
+    "pause_ms": 240,
+    "rate": 0.98,
+    "pitch": 1.055
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "des nuages épars sur Marseille:",
+   "en": "scattered clouds in «Marseille»:",
+   "prosody": {
+    "pause_ms": 240,
+    "rate": 1.01,
+    "pitch": 1.03
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "voilà le tableau dressé par les modèles de Météo-France.",
+   "en": "that is the picture painted by the «Météo-France» models.",
+   "prosody": {
+    "pause_ms": 240,
+    "rate": 1.1,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Les nuages sont épars sur Marseille, qui affiche les températures les plus hautes:",
+   "en": "Clouds are scattered over «Marseille», which has the highest temperatures:",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "dix degrés au minimum, quatorze au maximum,",
+   "en": "a low of ten degrees and a high of fourteen,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.98,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "avec un vent limité à dix kilomètres par heure.",
+   "en": "with winds of up to ten kilometres an hour.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.08,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Bordeaux a le vent le plus fort de la liste, à douze kilomètres par heure,",
+   "en": "«Bordeaux» has the strongest wind on the list, at twelve kilometres an hour,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.99,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "sous un ciel couvert, avec de cinq à huit degrés.",
+   "en": "under an overcast sky, with temperatures of five to eight degrees.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "À Lyon, le ciel est couvert, de quatre à six degrés,",
+   "en": "In «Lyon» the sky is overcast, with temperatures of four to six degrees,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.99,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "et le vent y souffle jusqu'à neuf kilomètres par heure.",
+   "en": "and winds of up to nine kilometres an hour.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.04,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "La bruine tombe sur Strasbourg, seule ville où le mercure passe sous zéro:",
+   "en": "Drizzle falls on «Strasbourg», the only city where the mercury drops below zero:",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.03,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "le thermomètre descend à moins un degré et monte à quatre;",
+   "en": "the thermometer falls to minus one degree and climbs to four;",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "le vent, de huit kilomètres par heure, est le plus faible des six.",
+   "en": "the wind, at eight kilometres an hour, is the lightest of the six.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.09,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Paris reçoit la même bruine,",
+   "en": "Paris gets the same drizzle,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "avec un vent de onze kilomètres par heure et des températures de cinq à sept degrés.",
+   "en": "with winds of up to eleven kilometres an hour and temperatures of five to seven degrees.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.04,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Lille a aussi de la bruine, entre six et huit degrés,",
+   "en": "«Lille» also has drizzle, between six and eight degrees,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.98,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "avec dix kilomètres par heure de vent maximal.",
+   "en": "with winds of up to ten kilometres an hour.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.07,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Voilà pour la météo.",
+   "en": "That is it for the weather.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 0.97
+   }
+  }
+ ],
+ "programme_order": 2,
+ "handover": "junction",
+ "title_en": "Today's weather, Saturday 5 December",
+ "edition": "morning",
+ "region": "fr-FR",
+ "region_label": "France",
+ "headline_en": "Marseille today: scattered clouds, 10 to 14 degrees, winds of up to 10 km/h, per the Météo-France models",
+ "summary_en": [
+  "Marseille today: scattered clouds, 10 to 14 degrees, winds of up to 10 km/h, per the Météo-France models",
+  "Bordeaux today: overcast, 5 to 8 degrees, winds of up to 12 km/h, per the Météo-France models"
+ ]
+}

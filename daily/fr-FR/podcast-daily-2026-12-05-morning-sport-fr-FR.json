@@ -1,0 +1,219 @@
+{
+ "title": "Le sport, samedi 5 décembre",
+ "dialect": "fr-FR",
+ "speakers": {
+  "SPK1": {
+   "persona": "fr-FR-daily-sport",
+   "wpm": 191,
+   "rate_multiplier": 1.05,
+   "pitch_multiplier": 1.17
+  }
+ },
+ "channel": "daily",
+ "programme": "sport",
+ "date": "2026-12-05",
+ "voice_policy": "distinct_per_speaker",
+ "turns": [
+  {
+   "speaker": "SPK1",
+   "text": "Au programme ce samedi en Ligue 1,",
+   "en": "On the programme this Saturday in «Ligue 1»,",
+   "prosody": {
+    "pause_ms": 240,
+    "rate": 1.0,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "le Paris FC reçoit Le Mans ce soir à vingt heures quarante-cinq,",
+   "en": "«Paris FC» host «Le Mans» this evening at a quarter to nine,",
+   "prosody": {
+    "pause_ms": 240,
+    "rate": 0.97,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "écrivent L'Équipe et Ouest-France.",
+   "en": "«L'Équipe» and «Ouest-France» write.",
+   "prosody": {
+    "pause_ms": 240,
+    "rate": 1.06,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "L'Équipe précise que le match est diffusé en direct sur Ligue 1+.",
+   "en": "«L'Équipe» says the match is shown live on «Ligue 1+».",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.02
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le journal écrit aussi qu'Auxerre se rend à Lille samedi à dix-sept heures quinze,",
+   "en": "The paper also writes that «Auxerre» travel to «Lille» on Saturday at a quarter past five in the afternoon,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "et que Lens et Le Havre jouent samedi soir à vingt heures quarante-cinq.",
+   "en": "and that «Lens» and «Le Havre» play on Saturday evening at a quarter to nine.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.1,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Ouest-France écrit que Monaco reçoit Angers à vingt heures quarante-cinq,",
+   "en": "«Ouest-France» writes that «Monaco» host «Angers» at a quarter to nine in the evening,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.98,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "et que Lorient se rend à Strasbourg,",
+   "en": "and that «Lorient» travel to «Strasbourg»,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.95,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "pour cette treizième journée.",
+   "en": "in this 13th round.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.04,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "En rugby,",
+   "en": "In rugby,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "L'Équipe et Ouest-France écrivent que Toulouse reçoit le Racing 92 en Top 14 ce samedi.",
+   "en": "«L'Équipe» and «Ouest-France» write that «Toulouse» host «Racing 92» in the «Top 14» this Saturday.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.04,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "L'Équipe précise que le coup d'envoi est à quatorze heures trente.",
+   "en": "«L'Équipe» says kick-off is at half past two in the afternoon.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.02
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Au handball,",
+   "en": "In handball,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.98,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "L'Équipe et Ouest-France écrivent que les Bleues entament l'Euro féminin samedi face à la Pologne.",
+   "en": "«L'Équipe» and «Ouest-France» write that the French women begin the European Championship on Saturday against Poland.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.07,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Ouest-France précise que la Pologne est l'un des cinq pays hôtes de la compétition.",
+   "en": "«Ouest-France» says that Poland is one of the five host countries of the competition.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.0,
+    "pitch": 1.02
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Pour les droits de télévision de la Ligue 1, de deux mille vingt-sept à deux mille trente-deux,",
+   "en": "On the television rights to «Ligue 1» from 2027 to 2032,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "L'Équipe, Ouest-France et franceinfo écrivent que la Ligue de football professionnel a repoussé sa décision sur l'appel d'offres.",
+   "en": "«L'Équipe», «Ouest-France» and «franceinfo» write that the «Ligue de football professionnel» has postponed its decision on the tender.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.09,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "L'Équipe ajoute que les dirigeants de clubs oscillent entre espoir et inquiétude pour le futur.",
+   "en": "«L'Équipe» adds that club leaders are swinging between hope and worry for the future.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.99,
+    "pitch": 1.02
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Voilà pour le sport.",
+   "en": "That is it for sport.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 0.97
+   }
+  }
+ ],
+ "programme_order": 1,
+ "handover": "junction",
+ "title_en": "Today's sport, Saturday 5 December",
+ "edition": "morning",
+ "region": "fr-FR",
+ "region_label": "France",
+ "headline_en": "Paris FC host Le Mans in Ligue 1 on Saturday evening at 8.45 pm, L'Équipe and Ouest-France report",
+ "summary_en": [
+  "Paris FC host Le Mans in Ligue 1 on Saturday evening at 8.45 pm, L'Équipe and Ouest-France report",
+  "More Ligue 1 on Saturday: Lille v Auxerre at 5.15 pm and Lens v Le Havre in the evening, L'Équipe reports; Monaco v Angers and Strasbourg v Lorient, Ouest-France reports"
+ ]
+}
