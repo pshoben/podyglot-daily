@@ -1,0 +1,51 @@
+{
+ "schema": 1,
+ "channel": "daily",
+ "dialect": "fr-FR",
+ "date": "2026-12-06",
+ "episodes": [
+  {
+   "id": "fr-FR-Le journal du matin, dimanche 6 décembre",
+   "file": "podcast-daily-2026-12-06-morning-news-fr-FR.json",
+   "bytes": 8018,
+   "sha256": "ab18038f5bf4477e5c91ba7cd5cbd52d85d962d834edf6b9db69598feff54a1b",
+   "date": "2026-12-06",
+   "edition": "morning",
+   "programme": "news",
+   "programme_order": 0,
+   "segment_order": null,
+   "region": "fr-FR",
+   "region_label": "France",
+   "title": "Le journal du matin, dimanche 6 décembre",
+   "title_en": "The morning news, Sunday 6 December",
+   "headline_en": "Marine Le Pen, the National Rally candidate, goes to Rome for a rally of Giorgia Meloni's party on Sunday, Le Monde, Le Figaro and Libération report",
+   "summary_en": [
+    "Marine Le Pen, the National Rally candidate, goes to Rome for a rally of Giorgia Meloni's party on Sunday, Le Monde, Le Figaro and Libération report",
+    "In Vannes the Canon français banquet took place on Saturday on a tense day without serious incident, Le Monde reports; opponents demonstrated calmly, franceinfo reports"
+   ]
+  },
+  {
+   "id": "fr-FR-La météo, dimanche 6 décembre",
+   "file": "podcast-daily-2026-12-06-morning-weather-fr-FR.json",
+   "bytes": 6095,
+   "sha256": "54f39919b582f34868eac87f3933a5af8f0e9203473b42bc7750be3b0cb8b959",
+   "date": "2026-12-06",
+   "edition": "morning",
+   "programme": "weather",
+   "programme_order": 2,
+   "segment_order": null,
+   "region": "fr-FR",
+   "region_label": "France",
+   "title": "La météo, dimanche 6 décembre",
+   "title_en": "Today's weather, Sunday 6 December",
+   "headline_en": "Marseille today: clear sky, 9 to 16 degrees, winds of up to 10 km/h, per the Météo-France models",
+   "summary_en": [
+    "Marseille today: clear sky, 9 to 16 degrees, winds of up to 10 km/h, per the Météo-France models",
+    "Bordeaux today: overcast, 5 to 8 degrees, winds of up to 14 km/h, per the Météo-France models"
+   ]
+  }
+ ],
+ "content": "f98b360a9d2e7daf3d907167319afe43103e0974a200c51405a151a3a6c3ceb3",
+ "rev": 1,
+ "updated": "2026-12-06T06:30:06.569Z"
+}
