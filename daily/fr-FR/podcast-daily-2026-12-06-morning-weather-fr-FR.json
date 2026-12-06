@@ -1,0 +1,249 @@
+{
+ "title": "La météo, dimanche 6 décembre",
+ "dialect": "fr-FR",
+ "speakers": {
+  "SPK1": {
+   "persona": "fr-FR-daily-weather",
+   "wpm": 191,
+   "rate_multiplier": 0.75,
+   "pitch_multiplier": 0.63
+  }
+ },
+ "channel": "daily",
+ "programme": "weather",
+ "date": "2026-12-06",
+ "voice_policy": "distinct_per_speaker",
+ "turns": [
+  {
+   "speaker": "SPK1",
+   "text": "Marseille est la seule des six villes à avoir un ciel dégagé aujourd'hui;",
+   "en": "«Marseille» is the only one of the six cities with a clear sky today;",
+   "prosody": {
+    "pause_ms": 240,
+    "rate": 1.05,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "les cinq autres sont sous un ciel couvert,",
+   "en": "the other five are under overcast skies,",
+   "prosody": {
+    "pause_ms": 240,
+    "rate": 0.98,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "d'après les modèles de Météo-France.",
+   "en": "according to the «Météo-France» models.",
+   "prosody": {
+    "pause_ms": 240,
+    "rate": 1.06,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Sous son ciel dégagé, Marseille voit la température varier de neuf à seize degrés;",
+   "en": "Under its clear sky, «Marseille» sees temperatures ranging from nine to sixteen degrees;",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "quant au vent, le maximum est de dix kilomètres par heure.",
+   "en": "as for the wind, the maximum is ten kilometres an hour.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.06,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Quatorze kilomètres par heure: c'est le vent maximal à Bordeaux, comme à Lille,",
+   "en": "Fourteen kilometres an hour: that is the maximum wind in «Bordeaux», as in «Lille»,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.03,
+    "pitch": 1.08
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "la valeur la plus forte de la liste;",
+   "en": "the highest figure on the list;",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.98,
+    "pitch": 1.055
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "à Bordeaux, le ciel est couvert,",
+   "en": "in «Bordeaux» the sky is overcast,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.03
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "et il fait de cinq à huit degrés.",
+   "en": "and temperatures run from five to eight degrees.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.06,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le ciel de Lyon sera couvert;",
+   "en": "The sky in «Lyon» will be overcast;",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.99,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "on y relèvera de un à quatre degrés,",
+   "en": "temperatures will run from one to four degrees,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.96,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "et le vent ne dépassera pas dix kilomètres par heure.",
+   "en": "and the wind will not exceed ten kilometres an hour.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Strasbourg a la seule minimale négative de la liste, moins deux degrés,",
+   "en": "«Strasbourg» has the only negative low on the list, minus two degrees,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 1.08
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "pour une maximale de quatre; le ciel est couvert,",
+   "en": "with a high of four; the sky is overcast,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.99,
+    "pitch": 1.055
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "et c'est là que le vent souffle le moins,",
+   "en": "and that is where the wind blows least,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.03
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "à neuf kilomètres par heure.",
+   "en": "at nine kilometres an hour.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.07,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Sur Paris, le ciel est couvert et le thermomètre marquera de deux à six degrés;",
+   "en": "In Paris, the sky is overcast and the thermometer will read between two and six degrees;",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.98,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "le vent montera à dix kilomètres par heure.",
+   "en": "the wind will rise to ten kilometres an hour.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.07,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Lille a l'écart le plus mince de la liste, un seul degré,",
+   "en": "«Lille» has the narrowest range on the list, a single degree,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "entre quatre et cinq,",
+   "en": "between four and five,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "avec un ciel couvert et un vent de quatorze kilomètres par heure.",
+   "en": "with an overcast sky and a wind of fourteen kilometres an hour.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.09,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Voilà pour la météo.",
+   "en": "That is it for the weather.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 0.97
+   }
+  }
+ ],
+ "programme_order": 2,
+ "handover": "junction",
+ "title_en": "Today's weather, Sunday 6 December",
+ "edition": "morning",
+ "region": "fr-FR",
+ "region_label": "France",
+ "headline_en": "Marseille today: clear sky, 9 to 16 degrees, winds of up to 10 km/h, per the Météo-France models",
+ "summary_en": [
+  "Marseille today: clear sky, 9 to 16 degrees, winds of up to 10 km/h, per the Météo-France models",
+  "Bordeaux today: overcast, 5 to 8 degrees, winds of up to 14 km/h, per the Météo-France models"
+ ]
+}

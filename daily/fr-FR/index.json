@@ -5,6 +5,46 @@
  "base": "https://pshoben.github.io/podyglot-daily/",
  "episodes": [
   {
+   "id": "fr-FR-Le journal du matin, dimanche 6 décembre",
+   "file": "podcast-daily-2026-12-06-morning-news-fr-FR.json",
+   "bytes": 8018,
+   "sha256": "ab18038f5bf4477e5c91ba7cd5cbd52d85d962d834edf6b9db69598feff54a1b",
+   "date": "2026-12-06",
+   "edition": "morning",
+   "programme": "news",
+   "programme_order": 0,
+   "segment_order": null,
+   "region": "fr-FR",
+   "region_label": "France",
+   "title": "Le journal du matin, dimanche 6 décembre",
+   "title_en": "The morning news, Sunday 6 December",
+   "headline_en": "Marine Le Pen, the National Rally candidate, goes to Rome for a rally of Giorgia Meloni's party on Sunday, Le Monde, Le Figaro and Libération report",
+   "summary_en": [
+    "Marine Le Pen, the National Rally candidate, goes to Rome for a rally of Giorgia Meloni's party on Sunday, Le Monde, Le Figaro and Libération report",
+    "In Vannes the Canon français banquet took place on Saturday on a tense day without serious incident, Le Monde reports; opponents demonstrated calmly, franceinfo reports"
+   ]
+  },
+  {
+   "id": "fr-FR-La météo, dimanche 6 décembre",
+   "file": "podcast-daily-2026-12-06-morning-weather-fr-FR.json",
+   "bytes": 6095,
+   "sha256": "54f39919b582f34868eac87f3933a5af8f0e9203473b42bc7750be3b0cb8b959",
+   "date": "2026-12-06",
+   "edition": "morning",
+   "programme": "weather",
+   "programme_order": 2,
+   "segment_order": null,
+   "region": "fr-FR",
+   "region_label": "France",
+   "title": "La météo, dimanche 6 décembre",
+   "title_en": "Today's weather, Sunday 6 December",
+   "headline_en": "Marseille today: clear sky, 9 to 16 degrees, winds of up to 10 km/h, per the Météo-France models",
+   "summary_en": [
+    "Marseille today: clear sky, 9 to 16 degrees, winds of up to 10 km/h, per the Météo-France models",
+    "Bordeaux today: overcast, 5 to 8 degrees, winds of up to 14 km/h, per the Météo-France models"
+   ]
+  },
+  {
    "id": "fr-FR-Le journal du matin, samedi 5 décembre",
    "file": "podcast-daily-2026-12-05-morning-news-fr-FR.json",
    "bytes": 8647,
@@ -755,67 +795,6 @@
    "summary_en": [
     "Marseille today: overcast, 14 to 16 degrees, wind up to 30 km/h, per the Météo-France models",
     "Bordeaux today: rain, 12 to 17 degrees, wind up to 23 km/h, per the Météo-France models"
-   ]
-  },
-  {
-   "id": "fr-FR-Le journal du matin, jeudi 19 novembre",
-   "file": "podcast-daily-2026-11-19-morning-news-fr-FR.json",
-   "bytes": 12718,
-   "sha256": "98acbbf99ec0799fbc9d5c1028bc5cd8692a6d91405e54b44fa7f7753668f210",
-   "date": "2026-11-19",
-   "edition": "morning",
-   "programme": "news",
-   "programme_order": 0,
-   "segment_order": null,
-   "region": "fr-FR",
-   "region_label": "France",
-   "title": "Le journal du matin, jeudi 19 novembre",
-   "title_en": "The morning news, Thursday 19 November",
-   "headline_en": "Marine Tondelier, the Ecologists' presidential candidate, said on Wednesday she is ready to work on a coalition around Jean-Luc Mélenchon",
-   "summary_en": [
-    "Marine Tondelier, the Ecologists' presidential candidate, said on Wednesday she is ready to work on a coalition around Jean-Luc Mélenchon",
-    "In Shenzhen, in southern China, the American, Russian and Chinese presidents meet on Thursday for an unprecedented three-way summit",
-    "Le Figaro: Tondelier sees \"a possible path\" if the Insoumis want to open coalition work"
-   ]
-  },
-  {
-   "id": "fr-FR-Le sport, jeudi 19 novembre",
-   "file": "podcast-daily-2026-11-19-morning-sport-fr-FR.json",
-   "bytes": 5418,
-   "sha256": "c5f5f44e100b23b2bc1700edd1ace559f607b74e23d6d43288dd193a2d5cb027",
-   "date": "2026-11-19",
-   "edition": "morning",
-   "programme": "sport",
-   "programme_order": 1,
-   "segment_order": null,
-   "region": "fr-FR",
-   "region_label": "France",
-   "title": "Le sport, jeudi 19 novembre",
-   "title_en": "Today's sport, Thursday 19 November",
-   "headline_en": "Tennis: Arthur Fils plays Alexander Zverev at the ATP Finals this Thursday",
-   "summary_en": [
-    "Tennis: Arthur Fils plays Alexander Zverev at the ATP Finals this Thursday",
-    "Carlos Alcaraz felt a hamstring problem at the ATP Finals; Ouest-France says he could withdraw"
-   ]
-  },
-  {
-   "id": "fr-FR-La météo, jeudi 19 novembre",
-   "file": "podcast-daily-2026-11-19-morning-weather-fr-FR.json",
-   "bytes": 5048,
-   "sha256": "890b167ce316b912bca54d553cab737d12526279ebc72230aaddf0ca584d84eb",
-   "date": "2026-11-19",
-   "edition": "morning",
-   "programme": "weather",
-   "programme_order": 2,
-   "segment_order": null,
-   "region": "fr-FR",
-   "region_label": "France",
-   "title": "La météo, jeudi 19 novembre",
-   "title_en": "Today's weather, Thursday 19 November",
-   "headline_en": "Marseille today: light rain, 14 to 18 degrees, wind up to 34 km/h, per the Météo-France models",
-   "summary_en": [
-    "Marseille today: light rain, 14 to 18 degrees, wind up to 34 km/h, per the Météo-France models",
-    "Bordeaux today: heavy rain, 12 to 16 degrees, wind up to 27 km/h, per the Météo-France models"
    ]
   }
  ]
