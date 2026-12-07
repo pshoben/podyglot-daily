@@ -1,0 +1,760 @@
+{
+ "title": "Le journal du matin, lundi 7 décembre",
+ "dialect": "fr-FR",
+ "speakers": {
+  "SPK1": {
+   "persona": "fr-FR-daily-news",
+   "wpm": 191,
+   "rate_multiplier": 0.96,
+   "pitch_multiplier": 0.94
+  }
+ },
+ "channel": "daily",
+ "programme": "news",
+ "date": "2026-12-07",
+ "voice_policy": "distinct_per_speaker",
+ "turns": [
+  {
+   "speaker": "SPK1",
+   "text": "Lundi sept décembre. Le journal du matin.",
+   "en": "Monday 7th December. The morning news.",
+   "prosody": {
+    "pause_ms": 240,
+    "rate": 0.98,
+    "pitch": 1.02
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Pour le budget deux mille vingt-sept,",
+   "en": "On the 2027 budget,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.98,
+    "pitch": 1.08
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "le gouvernement du Premier ministre Sébastien Lecornu",
+   "en": "the government of Prime Minister «Sébastien Lecornu»",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.99,
+    "pitch": 1.055
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "pourrait recourir au quarante-neuf trois,",
+   "en": "could resort to Article 49.3,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.98,
+    "pitch": 1.03
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "écrivent Libération et Le Figaro.",
+   "en": "«Libération» and «Le Figaro» write.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.07,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "À l'international, en Israël,",
+   "en": "Internationally, in Israel,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.1
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Gadi Eisenkot, ancien chef d'état-major,",
+   "en": "«Gadi Eisenkot», a former army chief of staff,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.075
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "a fait savoir qu'il pouvait former un gouvernement",
+   "en": "has said that he is able to form a government",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.05
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "pour remplacer le Premier ministre Benyamin Nétanyahou,",
+   "en": "to replace Prime Minister Benjamin Netanyahu,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.99,
+    "pitch": 1.025
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "écrivent Le Figaro, Le Monde et Libération.",
+   "en": "«Le Figaro», «Le Monde» and «Libération» write.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.09,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "On commence par le budget:",
+   "en": "We begin with the budget:",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.99,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Libération écrit qu'après une semaine de consultations,",
+   "en": "«Libération» writes that after a week of consultations,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.99,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Sébastien Lecornu opère ses derniers arbitrages.",
+   "en": "«Sébastien Lecornu» is making his final decisions.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.06,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le journal ajoute que le Premier ministre",
+   "en": "The paper adds that the Prime Minister",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "veut convaincre le Parti socialiste et le Rassemblement national de ne pas censurer le gouvernement.",
+   "en": "wants to persuade the «Parti socialiste» and the «Rassemblement national» not to back a no-confidence motion against the government.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Selon le quotidien,",
+   "en": "According to the daily,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "le sort des retraités et les mesures en faveur des lycéens",
+   "en": "the fate of pensioners and measures for secondary school pupils",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.98,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "sont au cœur des négociations.",
+   "en": "are at the heart of the negotiations.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.03,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le Figaro écrit que l'examen du budget patine,",
+   "en": "«Le Figaro» writes that the budget debate is bogged down,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.99,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "et que l'exécutif ne se ferme aucune porte",
+   "en": "and that the government is ruling nothing out",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.96,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "pour faire adopter ses deux textes budgétaires.",
+   "en": "to get its two budget bills passed.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.07,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Dans son titre,",
+   "en": "In its headline,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.99,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "le journal cite parmi les options du gouvernement",
+   "en": "the paper lists among the government's options",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.96,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "le quarante-neuf trois, les ordonnances et la loi spéciale.",
+   "en": "Article 49.3, government ordinances and a special law.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.07,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Autre sujet maintenant, en Israël:",
+   "en": "Turning to something else, in Israel:",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.0,
+    "pitch": 1.08
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le Figaro écrit que Gadi Eisenkot",
+   "en": "«Le Figaro» writes that «Gadi Eisenkot»",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.97,
+    "pitch": 1.055
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "s'apprête à présenter un gouvernement minoritaire,",
+   "en": "is preparing to present a minority government,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.99,
+    "pitch": 1.03
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "tributaire de l'appui des partis arabes.",
+   "en": "dependent on the support of the Arab parties.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le journal ajoute qu'entre divisions internes et concessions contestées aux ultraorthodoxes,",
+   "en": "The paper adds that, between internal divisions and disputed concessions to the ultra-Orthodox,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "sa coalition risque d'être fragile.",
+   "en": "his coalition is likely to be fragile.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Au point que de nouvelles élections restent un scénario plausible,",
+   "en": "So much so that fresh elections remain a plausible scenario,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.0,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "selon le quotidien.",
+   "en": "according to the daily.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "En France, la présidentielle:",
+   "en": "In France, the presidential race:",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.03,
+    "pitch": 1.08
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "franceinfo écrit que Raphaël Glucksmann,",
+   "en": "«franceinfo» writes that «Raphaël Glucksmann»,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.055
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "candidat de Place publique et du Parti socialiste,",
+   "en": "the «Place publique» and «Parti socialiste» candidate,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.0,
+    "pitch": 1.03
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "a tenu dimanche à La Villette son premier grand meeting à Paris.",
+   "en": "held his first big rally in Paris on Sunday, at «La Villette».",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.09,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "franceinfo ajoute qu'il a réuni douze mille personnes,",
+   "en": "«franceinfo» adds that he drew 12,000 people,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.99,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "selon sa campagne.",
+   "en": "according to his campaign.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.03,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "La chaîne rapporte que, dans la salle,",
+   "en": "The broadcaster reports that, in the hall,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.08
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "des militants étaient convaincus par son positionnement,",
+   "en": "activists were won over by his political line,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.055
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "mais voulaient le voir « convaincant sur scène »",
+   "en": "but wanted to see him \"convincing on stage\"",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.98,
+    "pitch": 1.03
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "pour croire à une embellie dans les sondages.",
+   "en": "before believing in a pick-up in the polls.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.1,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Sur le logement social,",
+   "en": "On social housing,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.03,
+    "pitch": 1.1
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "franceinfo écrit que plus des deux tiers des communes",
+   "en": "«franceinfo» writes that more than two thirds of the towns",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.075
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "soumises à la loi sur les quotas",
+   "en": "covered by the quota law",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.0,
+    "pitch": 1.05
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "n'ont pas atteint leurs objectifs",
+   "en": "missed their targets",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.0,
+    "pitch": 1.025
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "entre deux mille vingt-trois et deux mille vingt-cinq.",
+   "en": "between 2023 and 2025.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.1,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "La chaîne précise que cette loi,",
+   "en": "The broadcaster explains that this law,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.04,
+    "pitch": 1.08
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "dite SRU et adoptée en deux mille,",
+   "en": "known as the «SRU» law and passed in 2000,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.98,
+    "pitch": 1.055
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "impose aux communes urbaines au moins vingt ou vingt-cinq pour cent de logements sociaux,",
+   "en": "requires urban towns to have at least 20 or 25 percent social housing,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.0,
+    "pitch": 1.03
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "selon les cas.",
+   "en": "depending on the case.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.06,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Dans son titre,",
+   "en": "In its headline,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.99,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le Monde chiffre à sept cent cinquante-sept le nombre de communes qui ne respectent pas ce texte.",
+   "en": "«Le Monde» puts the number of towns that do not comply with this law at 757.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.03,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le journal ajoute que la Fondation pour le logement,",
+   "en": "The paper adds that the «Fondation pour le logement»,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.99,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "l'ancienne Fondation Abbé Pierre,",
+   "en": "formerly the «Fondation Abbé Pierre»,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.99,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "publie son état des lieux de la loi.",
+   "en": "is publishing its assessment of the law.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.04,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Dans le reste de l'actualité,",
+   "en": "In the rest of the news,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "RFI écrit que le procès du milliardaire Vincent Bolloré et de deux cadres de son groupe",
+   "en": "«RFI» writes that the trial of billionaire «Vincent Bolloré» and two executives of his group",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.98,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "s'ouvre ce lundi devant le tribunal correctionnel de Paris.",
+   "en": "opens this Monday before the criminal court in Paris.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.1,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "La radio ajoute que l'homme d'affaires",
+   "en": "The radio station adds that the businessman",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.03,
+    "pitch": 1.1
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "est notamment soupçonné d'avoir corrompu,",
+   "en": "is suspected, among other things, of having bribed,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.075
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "entre deux mille neuf et deux mille onze,",
+   "en": "between 2009 and 2011,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.05
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "le président togolais Faure Gnassingbé",
+   "en": "Togo's president, «Faure Gnassingbé»,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.98,
+    "pitch": 1.025
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "pour obtenir des contrats sur le port de Lomé.",
+   "en": "to win contracts at the port of «Lomé».",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.09,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Pour finir,",
+   "en": "To finish,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.08
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "RFI écrit que les habitants de Vitry-sur-Seine,",
+   "en": "«RFI» writes that residents of «Vitry-sur-Seine»,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.95,
+    "pitch": 1.055
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "près de Paris, consultés dimanche,",
+   "en": "near Paris, consulted on Sunday,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.95,
+    "pitch": 1.03
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "ont très largement rejeté un projet d'incinérateur de déchets.",
+   "en": "overwhelmingly rejected a plan for a waste incinerator.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "La radio ajoute que cette installation",
+   "en": "The radio station adds that the plant",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.98,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "est destinée à produire de la vapeur",
+   "en": "is meant to produce steam",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.98,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "pour chauffer Paris et seize communes environnantes.",
+   "en": "to heat Paris and 16 surrounding towns.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.07,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Libération écrit que beaucoup de riverains craignent pour leur santé.",
+   "en": "«Libération» writes that many people living nearby fear for their health.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.02
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Voilà pour l'essentiel.",
+   "en": "That is the main news.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 0.97
+   }
+  }
+ ],
+ "programme_order": 0,
+ "handover": "junction",
+ "title_en": "The morning news, Monday 7 December",
+ "edition": "morning",
+ "region": "fr-FR",
+ "region_label": "France",
+ "headline_en": "Budget 2027: Prime Minister Sébastien Lecornu's government may resort to Article 49.3, Libération and Le Figaro report",
+ "summary_en": [
+  "Budget 2027: Prime Minister Sébastien Lecornu's government may resort to Article 49.3, Libération and Le Figaro report",
+  "Israel: former army chief Gadi Eisenkot says he can form a government to replace Prime Minister Benjamin Netanyahu",
+  "Presidential race: Raphaël Glucksmann holds his first big Paris rally; his campaign says 12,000 came"
+ ]
+}

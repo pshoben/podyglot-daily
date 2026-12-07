@@ -1,0 +1,229 @@
+{
+ "title": "Le sport, lundi 7 décembre",
+ "dialect": "fr-FR",
+ "speakers": {
+  "SPK1": {
+   "persona": "fr-FR-daily-sport",
+   "wpm": 191,
+   "rate_multiplier": 1.05,
+   "pitch_multiplier": 1.17
+  }
+ },
+ "channel": "daily",
+ "programme": "sport",
+ "date": "2026-12-07",
+ "voice_policy": "distinct_per_speaker",
+ "turns": [
+  {
+   "speaker": "SPK1",
+   "text": "À suivre aujourd'hui, au handball:",
+   "en": "Coming up today, in handball:",
+   "prosody": {
+    "pause_ms": 240,
+    "rate": 0.98,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "l'équipe de France féminine affronte les îles Féroé à l'Euro, écrivent L'Équipe et Ouest-France.",
+   "en": "the French women's team face the Faroe Islands at the European Championship, «L'Équipe» and «Ouest-France» write.",
+   "prosody": {
+    "pause_ms": 240,
+    "rate": 1.07,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "L'Équipe précise que le match",
+   "en": "«L'Équipe» says the match",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.99,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "se joue ce lundi à vingt heures trente.",
+   "en": "is on this Monday at half past eight in the evening.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Ouest-France écrit qu'il s'agit du deuxième match des Bleues au tour préliminaire,",
+   "en": "«Ouest-France» writes that this is the French side's second match of the preliminary round,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.98,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "et qu'une victoire les qualifierait pour le tour principal.",
+   "en": "and that a win would take them through to the main round.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le journal ajoute que la compétition",
+   "en": "The paper adds that the competition",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.99,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "se poursuit jusqu'au vingt décembre.",
+   "en": "runs until 20th December.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.03,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "En football, Ouest-France et L'Équipe écrivent que l'équipe de France des moins de dix-sept ans",
+   "en": "In football, «Ouest-France» and «L'Équipe» write that France's under-17s",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.03,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "défie le Japon ce lundi,",
+   "en": "take on Japan this Monday",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.99,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "en quart de finale de la Coupe du monde.",
+   "en": "in a World Cup quarter-final.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.07,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Ouest-France précise que la rencontre a lieu au Qatar.",
+   "en": "«Ouest-France» says the match is in Qatar.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.02
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Chez leurs aînés,",
+   "en": "As for the senior side,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.08
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "L'Équipe et franceinfo écrivent que les Bleus de Zinédine Zidane",
+   "en": "«L'Équipe» and «franceinfo» write that France under «Zinédine Zidane»",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.99,
+    "pitch": 1.055
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "affronteront l'Espagne en mars,",
+   "en": "will face Spain in March,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.03
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "en quart de finale de la Ligue des nations.",
+   "en": "in a Nations League quarter-final.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.08,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Selon L'Équipe,",
+   "en": "According to «L'Équipe»,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "ce quart de finale déterminera leur chemin",
+   "en": "this quarter-final will decide their route",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.96,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "vers l'Euro deux mille vingt-huit.",
+   "en": "to Euro 2028.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.06,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Voilà pour le sport.",
+   "en": "That is it for sport.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 0.97
+   }
+  }
+ ],
+ "programme_order": 1,
+ "handover": "junction",
+ "title_en": "Today's sport, Monday 7 December",
+ "edition": "morning",
+ "region": "fr-FR",
+ "region_label": "France",
+ "headline_en": "Handball: the French women face the Faroe Islands at the European Championship this evening",
+ "summary_en": [
+  "Handball: the French women face the Faroe Islands at the European Championship this evening",
+  "Football: France's under-17s meet Japan in a World Cup quarter-final in Qatar"
+ ]
+}
