@@ -1,0 +1,72 @@
+{
+ "schema": 1,
+ "channel": "daily",
+ "dialect": "fr-FR",
+ "date": "2026-12-08",
+ "episodes": [
+  {
+   "id": "fr-FR-Le journal du matin, mardi 8 décembre",
+   "file": "podcast-daily-2026-12-08-morning-news-fr-FR.json",
+   "bytes": 13763,
+   "sha256": "78adc0a5bd6b3db2f3e980ab2079d41e2e5fd330bd333e2b387054d8afb8e87c",
+   "date": "2026-12-08",
+   "edition": "morning",
+   "programme": "news",
+   "programme_order": 0,
+   "segment_order": null,
+   "region": "fr-FR",
+   "region_label": "France",
+   "title": "Le journal du matin, mardi 8 décembre",
+   "title_en": "The morning news, Tuesday 8 December",
+   "headline_en": "Budget 2027: Prime Minister Sébastien Lecornu could announce a first use of Article 49.3 as soon as this Tuesday, Le Monde and Le Figaro report",
+   "summary_en": [
+    "Budget 2027: Prime Minister Sébastien Lecornu could announce a first use of Article 49.3 as soon as this Tuesday, Le Monde and Le Figaro report",
+    "United States: the Trump administration warns that a government shutdown would also hit Ukraine, franceinfo and Le Monde report",
+    "France: after the government's announcements for secondary school pupils, protest continues in several cities"
+   ]
+  },
+  {
+   "id": "fr-FR-Le sport, mardi 8 décembre",
+   "file": "podcast-daily-2026-12-08-morning-sport-fr-FR.json",
+   "bytes": 5228,
+   "sha256": "fefed4c1c0f3e81eb583153660d496229086ad0115cc54ceb6c008c6c784b0ae",
+   "date": "2026-12-08",
+   "edition": "morning",
+   "programme": "sport",
+   "programme_order": 1,
+   "segment_order": null,
+   "region": "fr-FR",
+   "region_label": "France",
+   "title": "Le sport, mardi 8 décembre",
+   "title_en": "Today's sport, Tuesday 8 December",
+   "headline_en": "Champions League: Paris Saint-Germain meet Aston Villa tonight",
+   "summary_en": [
+    "Champions League: Paris Saint-Germain meet Aston Villa tonight",
+    "Champions League: Barcelona meet Manchester City tonight"
+   ]
+  },
+  {
+   "id": "fr-FR-La météo, mardi 8 décembre",
+   "file": "podcast-daily-2026-12-08-morning-weather-fr-FR.json",
+   "bytes": 6880,
+   "sha256": "f8fefec3e03848934149d53a2464ac6067df5351408b8713b4d01056457be0ea",
+   "date": "2026-12-08",
+   "edition": "morning",
+   "programme": "weather",
+   "programme_order": 2,
+   "segment_order": null,
+   "region": "fr-FR",
+   "region_label": "France",
+   "title": "La météo, mardi 8 décembre",
+   "title_en": "Today's weather, Tuesday 8 December",
+   "headline_en": "Strasbourg and Lyon go below zero today; Paris is the only one of the six cities with drizzle, per the Météo-France models",
+   "summary_en": [
+    "Strasbourg and Lyon go below zero today; Paris is the only one of the six cities with drizzle, per the Météo-France models",
+    "Strasbourg today: overcast, minus 4 to 2 degrees, winds of up to 7 km/h, per the Météo-France models"
+   ]
+  }
+ ],
+ "content": "d4ebbba3912fb82465bc010cc33293dbce80854b537f65311914c16404e0156b",
+ "rev": 1,
+ "updated": "2026-12-08T06:17:48.312Z"
+}
