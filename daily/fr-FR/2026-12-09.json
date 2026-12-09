@@ -1,0 +1,52 @@
+{
+ "schema": 1,
+ "channel": "daily",
+ "dialect": "fr-FR",
+ "date": "2026-12-09",
+ "episodes": [
+  {
+   "id": "fr-FR-Le journal du matin, mercredi 9 décembre",
+   "file": "podcast-daily-2026-12-09-morning-news-fr-FR.json",
+   "bytes": 14973,
+   "sha256": "d03d22ea5facaa3540f2a2fbfd63ebb993041443bc926aa10bbad277588b7889",
+   "date": "2026-12-09",
+   "edition": "morning",
+   "programme": "news",
+   "programme_order": 0,
+   "segment_order": null,
+   "region": "fr-FR",
+   "region_label": "France",
+   "title": "Le journal du matin, mercredi 9 décembre",
+   "title_en": "The morning news, Wednesday 9 December",
+   "headline_en": "Budget: Prime Minister Sébastien Lecornu used Article 49.3 on Tuesday for the Social Security budget, Le Monde and franceinfo report",
+   "summary_en": [
+    "Budget: Prime Minister Sébastien Lecornu used Article 49.3 on Tuesday for the Social Security budget, Le Monde and franceinfo report",
+    "Saudi Arabia: a landmark tower in Riyadh was hit by a Houthi attack early Wednesday, Le Monde and franceinfo report",
+    "Budget: Marine Le Pen says the RN will table two amendments, including one to fully restore the retirees' tax allowance"
+   ]
+  },
+  {
+   "id": "fr-FR-La météo, mercredi 9 décembre",
+   "file": "podcast-daily-2026-12-09-morning-weather-fr-FR.json",
+   "bytes": 5918,
+   "sha256": "8f4c0f871ff147eef7e6574c48a2ff799cdaa82dd02bc4165b0f40fd08a1ea54",
+   "date": "2026-12-09",
+   "edition": "morning",
+   "programme": "weather",
+   "programme_order": 2,
+   "segment_order": null,
+   "region": "fr-FR",
+   "region_label": "France",
+   "title": "La météo, mercredi 9 décembre",
+   "title_en": "Today's weather, Wednesday 9 December",
+   "headline_en": "Snow in Strasbourg, drizzle in four of the six cities and an overcast Marseille today, per the Météo-France models",
+   "summary_en": [
+    "Snow in Strasbourg, drizzle in four of the six cities and an overcast Marseille today, per the Météo-France models",
+    "Strasbourg today: snow, minus 1 to 4 degrees, winds of up to 19 km/h, per the Météo-France models"
+   ]
+  }
+ ],
+ "content": "bada1b90087a5a315ef87e50c37df593194448d8c48b8d7d3818f632ed05d2c0",
+ "rev": 1,
+ "updated": "2026-12-09T06:22:08.801Z"
+}
