@@ -1,0 +1,239 @@
+{
+ "title": "La météo, mercredi 9 décembre",
+ "dialect": "fr-FR",
+ "speakers": {
+  "SPK1": {
+   "persona": "fr-FR-daily-weather",
+   "wpm": 191,
+   "rate_multiplier": 0.75,
+   "pitch_multiplier": 0.63
+  }
+ },
+ "channel": "daily",
+ "programme": "weather",
+ "date": "2026-12-09",
+ "voice_policy": "distinct_per_speaker",
+ "turns": [
+  {
+   "speaker": "SPK1",
+   "text": "Strasbourg est la seule des six villes à voir tomber de la neige aujourd'hui;",
+   "en": "«Strasbourg» is the only one of our six cities to get snow today;",
+   "prosody": {
+    "pause_ms": 240,
+    "rate": 1.03,
+    "pitch": 1.08
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "la bruine concerne Bordeaux, Lyon, Paris et Lille,",
+   "en": "drizzle falls on «Bordeaux», «Lyon», Paris and «Lille»,",
+   "prosody": {
+    "pause_ms": 240,
+    "rate": 0.99,
+    "pitch": 1.055
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "et Marseille reste sous un ciel couvert,",
+   "en": "and «Marseille» stays under an overcast sky,",
+   "prosody": {
+    "pause_ms": 240,
+    "rate": 0.98,
+    "pitch": 1.03
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "selon les modèles de Météo-France.",
+   "en": "according to the «Météo-France» models.",
+   "prosody": {
+    "pause_ms": 240,
+    "rate": 1.07,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "À Strasbourg, c'est la neige:",
+   "en": "In «Strasbourg» it is snow:",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.98,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "moins un degré à la minimale, quatre à la maximale,",
+   "en": "a low of minus one degree, a high of four,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.95,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "et dix-neuf kilomètres par heure de vent maximal.",
+   "en": "and winds of up to nineteen kilometres an hour.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.04,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Lyon gèle aussi, moins un degré pour la minimale, quatre pour la maximale;",
+   "en": "«Lyon» freezes too, with a low of minus one and a high of four;",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "la bruine s'y ajoute, et le vent s'y limite à huit kilomètres par heure.",
+   "en": "drizzle is added to that, and the wind is held to eight kilometres an hour.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.09,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Paris a de la bruine, quatre degrés à la minimale, onze à la maximale,",
+   "en": "Paris has drizzle, a low of four degrees, a high of eleven,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "et un vent de dix-sept kilomètres par heure au plus fort.",
+   "en": "and winds of up to seventeen kilometres an hour.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "À Lille, bruine aussi,",
+   "en": "In «Lille» there is drizzle as well,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.04,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "avec les mêmes températures qu'à Paris, de quatre à onze degrés,",
+   "en": "with the same temperatures as in Paris, four to eleven degrees,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.0,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "mais le vent le plus vif des six villes: vingt kilomètres par heure.",
+   "en": "but the strongest wind of the six cities: twenty kilometres an hour.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.06,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "À Bordeaux, il bruine également;",
+   "en": "In «Bordeaux» it is also drizzling;",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.98,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "la minimale est de deux degrés, la maximale de huit,",
+   "en": "the low is two degrees, the high eight,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.96,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "et le vent atteint neuf kilomètres par heure en pointe.",
+   "en": "and the wind reaches nine kilometres an hour at its peak.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.03,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Marseille, elle, garde un ciel couvert, sans bruine,",
+   "en": "Meanwhile, «Marseille» keeps an overcast sky, without drizzle;",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.0,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "de trois à onze degrés,",
+   "en": "temperatures run from three to eleven degrees,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.98,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "avec du vent jusqu'à dix-neuf kilomètres par heure.",
+   "en": "with winds of up to nineteen kilometres an hour.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.04,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Voilà pour la météo.",
+   "en": "That is it for the weather.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 0.97
+   }
+  }
+ ],
+ "programme_order": 2,
+ "handover": "junction",
+ "title_en": "Today's weather, Wednesday 9 December",
+ "edition": "morning",
+ "region": "fr-FR",
+ "region_label": "France",
+ "headline_en": "Snow in Strasbourg, drizzle in four of the six cities and an overcast Marseille today, per the Météo-France models",
+ "summary_en": [
+  "Snow in Strasbourg, drizzle in four of the six cities and an overcast Marseille today, per the Météo-France models",
+  "Strasbourg today: snow, minus 1 to 4 degrees, winds of up to 19 km/h, per the Météo-France models"
+ ]
+}

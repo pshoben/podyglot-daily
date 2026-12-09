@@ -1,0 +1,610 @@
+{
+ "title": "Le journal du matin, mercredi 9 décembre",
+ "dialect": "fr-FR",
+ "speakers": {
+  "SPK1": {
+   "persona": "fr-FR-daily-news",
+   "wpm": 191,
+   "rate_multiplier": 0.96,
+   "pitch_multiplier": 0.94
+  }
+ },
+ "channel": "daily",
+ "programme": "news",
+ "date": "2026-12-09",
+ "voice_policy": "distinct_per_speaker",
+ "turns": [
+  {
+   "speaker": "SPK1",
+   "text": "Mercredi neuf décembre. Le journal du matin.",
+   "en": "Wednesday 9th December. The morning news.",
+   "prosody": {
+    "pause_ms": 240,
+    "rate": 1.02,
+    "pitch": 1.02
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Pour le budget de la Sécurité sociale,",
+   "en": "On the Social Security budget,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 1.08
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "le Premier ministre Sébastien Lecornu",
+   "en": "Prime Minister «Sébastien Lecornu»",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.0,
+    "pitch": 1.055
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "a engagé mardi la responsabilité de son gouvernement avec le quarante-neuf trois,",
+   "en": "put his government's responsibility on the line on Tuesday by using Article 49.3,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.03
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "écrivent Le Monde et franceinfo.",
+   "en": "«Le Monde» and «franceinfo» write.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.1,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "À l'international, une tour emblématique de Riyad, en Arabie saoudite,",
+   "en": "Internationally, a landmark tower in Riyadh, Saudi Arabia,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "a été touchée tôt mercredi par une attaque des houthistes du Yémen,",
+   "en": "was hit early on Wednesday in an attack by Yemen's Houthis,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.0,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "écrivent Le Monde et franceinfo.",
+   "en": "«Le Monde» and «franceinfo» write.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.1,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "On commence par le budget:",
+   "en": "We begin with the budget:",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.08
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le Monde écrit que Sébastien Lecornu",
+   "en": "«Le Monde» writes that «Sébastien Lecornu»",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.98,
+    "pitch": 1.055
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "a de nouveau activé le quarante-neuf trois, mardi,",
+   "en": "again used Article 49.3 on Tuesday,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.03
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "pour le budget de la Sécurité sociale deux mille vingt-sept.",
+   "en": "this time for the 2027 Social Security budget.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.1,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le journal ajoute que le Rassemblement national de Marine Le Pen,",
+   "en": "The paper adds that the «Rassemblement national» of «Marine Le Pen»,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.99,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "dont dépend le sort du gouvernement,",
+   "en": "on which the government's fate depends,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.95,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "a immédiatement mis la pression.",
+   "en": "immediately put on the pressure.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.07,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le Figaro écrit que, dans sa copie finale,",
+   "en": "«Le Figaro» writes that, in its final draft,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.03,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "le gouvernement propose d'abaisser à mille euros",
+   "en": "the government is proposing to lower to 1,000 euros",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.0,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "le plafond de l'abattement de dix pour cent sur l'impôt sur le revenu dont bénéficient les retraités.",
+   "en": "the ceiling on the 10 percent income tax allowance that retirees enjoy.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.07,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "franceinfo écrit que la gauche a déposé deux motions de censure dans la foulée.",
+   "en": "«franceinfo» writes that the left filed two no-confidence motions straight afterwards.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.98,
+    "pitch": 1.02
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "La chaîne ajoute que Marine Le Pen",
+   "en": "The broadcaster adds that «Marine Le Pen»",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.98,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "conditionne sa décision de censurer ou non le gouvernement",
+   "en": "makes her decision on whether to bring down the government",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.95,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "à de nouvelles concessions.",
+   "en": "conditional on new concessions.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "La chaîne rapporte aussi que le Rassemblement national déposera deux amendements,",
+   "en": "The broadcaster also reports that the «Rassemblement national» will table two amendments,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "dont un pour rétablir totalement l'abattement fiscal des retraités, annonce Marine Le Pen.",
+   "en": "one of them to fully restore the retirees' tax allowance, «Marine Le Pen» announced.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.06,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Libération écrit que ce recours permet de faire passer le budget de la Sécurité sociale",
+   "en": "«Libération» writes that using Article 49.3 this way lets the Social Security budget pass",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.98,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "sans vote.",
+   "en": "without a vote.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.04,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le journal ajoute que le Parti socialiste d'un côté,",
+   "en": "The paper adds that the «Parti socialiste» on one side,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.98,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "et le reste de la gauche de l'autre,",
+   "en": "and the rest of the left on the other,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.96,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "ont chacun déposé une motion de censure.",
+   "en": "have each filed a no-confidence motion.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.06,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Autre sujet maintenant, en Arabie saoudite:",
+   "en": "Turning to something else, in Saudi Arabia:",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 1.08
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le Monde écrit que le Kingdom Center,",
+   "en": "«Le Monde» writes that the «Kingdom Center»,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.99,
+    "pitch": 1.055
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "un gratte-ciel de quatre-vingt-dix-neuf étages au cœur de Riyad,",
+   "en": "a 99-storey skyscraper in the heart of Riyadh,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.0,
+    "pitch": 1.03
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "a été touché tôt mercredi.",
+   "en": "was hit early on Wednesday.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.08,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le journal ajoute que l'attaque a fait treize blessés,",
+   "en": "The paper adds that the attack left 13 people injured,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 1.08
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "selon la protection civile saoudienne,",
+   "en": "according to Saudi civil protection,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.98,
+    "pitch": 1.055
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "et que les houthistes font état de six morts au Yémen",
+   "en": "and that the Houthis report six dead in Yemen",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.03
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "dans des frappes attribuées à l'Arabie saoudite.",
+   "en": "in strikes attributed to Saudi Arabia.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.1,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "franceinfo précise que cette attaque intervient",
+   "en": "«franceinfo» says the attack comes",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.0,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "trois jours après une frappe houthie sur une tour,",
+   "en": "three days after a Houthi strike on a tower",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.95,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "elle aussi symbole de la capitale.",
+   "en": "that is also a symbol of the capital.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "En France, la présidentielle:",
+   "en": "In France, the presidential race:",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.03,
+    "pitch": 1.08
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le Figaro et Libération écrivent qu'Édouard Philippe,",
+   "en": "«Le Figaro» and «Libération» write that «Édouard Philippe»,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.0,
+    "pitch": 1.055
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "ancien Premier ministre et candidat Horizons,",
+   "en": "a former Prime Minister and the «Horizons» candidate,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.99,
+    "pitch": 1.03
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "publie ce mercredi un livre, «Le pari de la vérité».",
+   "en": "publishes a book this Wednesday, «Le pari de la vérité».",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.09,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le Figaro précise qu'il y dessine",
+   "en": "«Le Figaro» adds that in it he sets out",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.99,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "son début de mandat et sa conception de la présidence.",
+   "en": "how his term would begin and his idea of the presidency.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.06,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Dans le reste de l'actualité, la presse:",
+   "en": "In the rest of the news, the press:",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "franceinfo et Le Monde écrivent que Reporters sans frontières recense",
+   "en": "«franceinfo» and «Le Monde» write that Reporters Without Borders counts",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "trente-cinq journalistes tués dans le monde en deux mille vingt-six.",
+   "en": "35 journalists killed worldwide in 2026.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.1,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "franceinfo précise que c'est le chiffre le plus bas depuis vingt ans,",
+   "en": "«franceinfo» says this is the lowest figure in twenty years,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "mais que l'organisation parle d'une baisse en trompe-l'œil.",
+   "en": "but that the organisation calls it a misleading decline.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.04,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "La chaîne ajoute que quatre cent soixante-quatorze journalistes sont toujours détenus,",
+   "en": "The broadcaster adds that 474 journalists are still detained,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.99,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "cent quarante et un disparus et seize retenus en otage.",
+   "en": "141 are missing and 16 are held hostage.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.06,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le Monde écrit que la mortalité des journalistes a baissé de quarante-neuf pour cent,",
+   "en": "«Le Monde» writes that the death rate among journalists fell by 49 percent,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.08
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "mais que cette amélioration met en évidence le lourd tribut payé",
+   "en": "but that this improvement highlights the heavy toll paid",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.055
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "pendant la guerre à Gaza entre deux mille vingt-trois et deux mille vingt-cinq,",
+   "en": "during the war in «Gaza» between 2023 and 2025,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.03
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "selon le directeur général de l'organisation.",
+   "en": "according to the organisation's director general.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.08,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Voilà pour l'essentiel.",
+   "en": "That is the main news.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 0.97
+   }
+  }
+ ],
+ "programme_order": 0,
+ "handover": "junction",
+ "title_en": "The morning news, Wednesday 9 December",
+ "edition": "morning",
+ "region": "fr-FR",
+ "region_label": "France",
+ "headline_en": "Budget: Prime Minister Sébastien Lecornu used Article 49.3 on Tuesday for the Social Security budget, Le Monde and franceinfo report",
+ "summary_en": [
+  "Budget: Prime Minister Sébastien Lecornu used Article 49.3 on Tuesday for the Social Security budget, Le Monde and franceinfo report",
+  "Saudi Arabia: a landmark tower in Riyadh was hit by a Houthi attack early Wednesday, Le Monde and franceinfo report",
+  "Budget: Marine Le Pen says the RN will table two amendments, including one to fully restore the retirees' tax allowance"
+ ]
+}
