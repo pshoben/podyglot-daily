@@ -1,0 +1,72 @@
+{
+ "schema": 1,
+ "channel": "daily",
+ "dialect": "fr-FR",
+ "date": "2026-12-10",
+ "episodes": [
+  {
+   "id": "fr-FR-Le journal du matin, jeudi 10 décembre",
+   "file": "podcast-daily-2026-12-10-morning-news-fr-FR.json",
+   "bytes": 14718,
+   "sha256": "3769982c9a83bc054ac8991f471e08f560660b0b08a93f118ad55c85ab1dbcd2",
+   "date": "2026-12-10",
+   "edition": "morning",
+   "programme": "news",
+   "programme_order": 0,
+   "segment_order": null,
+   "region": "fr-FR",
+   "region_label": "France",
+   "title": "Le journal du matin, jeudi 10 décembre",
+   "title_en": "The morning news, Thursday 10 December",
+   "headline_en": "Budget: the Rassemblement national says it will not vote for the left's no-confidence motions on the Social Security budget",
+   "summary_en": [
+    "Budget: the Rassemblement national says it will not vote for the left's no-confidence motions on the Social Security budget",
+    "Israel: Gadi Eisenkot, former army chief, faces a Knesset confidence vote on his government this Thursday",
+    "State budget: Prime Minister Sébastien Lecornu is finalising a text he wants to pass by putting his government's survival on the line"
+   ]
+  },
+  {
+   "id": "fr-FR-Le sport, jeudi 10 décembre",
+   "file": "podcast-daily-2026-12-10-morning-sport-fr-FR.json",
+   "bytes": 4684,
+   "sha256": "e9abbd1bc2a759eaf1f81f1b2cc35b0880dec3156da0a305eed91688d8ce710f",
+   "date": "2026-12-10",
+   "edition": "morning",
+   "programme": "sport",
+   "programme_order": 1,
+   "segment_order": null,
+   "region": "fr-FR",
+   "region_label": "France",
+   "title": "Le sport, jeudi 10 décembre",
+   "title_en": "Today's sport, Thursday 10 December",
+   "headline_en": "Europa League: Rennes host Dinamo Zagreb at 6.45pm",
+   "summary_en": [
+    "Europa League: Rennes host Dinamo Zagreb at 6.45pm",
+    "Europa League: Marseille host Celta Vigo behind closed doors"
+   ]
+  },
+  {
+   "id": "fr-FR-La météo, jeudi 10 décembre",
+   "file": "podcast-daily-2026-12-10-morning-weather-fr-FR.json",
+   "bytes": 5880,
+   "sha256": "01ae6e75beeaf298ee9ef3f972df4e7ee2d76a5b64de14877ab81b5935c5a782",
+   "date": "2026-12-10",
+   "edition": "morning",
+   "programme": "weather",
+   "programme_order": 2,
+   "segment_order": null,
+   "region": "fr-FR",
+   "region_label": "France",
+   "title": "La météo, jeudi 10 décembre",
+   "title_en": "Today's weather, Thursday 10 December",
+   "headline_en": "Light rain or drizzle in five of the six cities and an overcast Marseille today, per the Météo-France models",
+   "summary_en": [
+    "Light rain or drizzle in five of the six cities and an overcast Marseille today, per the Météo-France models",
+    "Marseille today: overcast, 9 to 15 degrees, winds of up to 40 km/h, per the Météo-France models"
+   ]
+  }
+ ],
+ "content": "a53083dace54014a2dc0c63875ef858529ff256f8c67d54feefcc5a982a25ea8",
+ "rev": 1,
+ "updated": "2026-12-10T06:20:49.800Z"
+}

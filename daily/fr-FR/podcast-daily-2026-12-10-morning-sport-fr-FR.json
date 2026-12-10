@@ -1,0 +1,179 @@
+{
+ "title": "Le sport, jeudi 10 décembre",
+ "dialect": "fr-FR",
+ "speakers": {
+  "SPK1": {
+   "persona": "fr-FR-daily-sport",
+   "wpm": 191,
+   "rate_multiplier": 1.05,
+   "pitch_multiplier": 1.17
+  }
+ },
+ "channel": "daily",
+ "programme": "sport",
+ "date": "2026-12-10",
+ "voice_policy": "distinct_per_speaker",
+ "turns": [
+  {
+   "speaker": "SPK1",
+   "text": "Au programme ce jeudi, du football avec la Ligue Europa:",
+   "en": "On the programme this Thursday, football with the Europa League:",
+   "prosody": {
+    "pause_ms": 240,
+    "rate": 0.99,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Rennes reçoit le Dinamo Zagreb à dix-huit heures quarante-cinq,",
+   "en": "«Rennes» play «Dinamo Zagreb» at home at a quarter to seven in the evening,",
+   "prosody": {
+    "pause_ms": 240,
+    "rate": 0.99,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "écrivent Ouest-France et L'Équipe.",
+   "en": "«Ouest-France» and «L'Équipe» write.",
+   "prosody": {
+    "pause_ms": 240,
+    "rate": 1.06,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Au même horaire, Marseille reçoit les Espagnols du Celta Vigo, écrivent Ouest-France et L'Équipe.",
+   "en": "At the same time, «Marseille» host the Spanish side «Celta Vigo», «Ouest-France» and «L'Équipe» write.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.99,
+    "pitch": 1.02
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "L'Équipe précise que la rencontre se joue à huis clos,",
+   "en": "«L'Équipe» adds that the match is being played behind closed doors,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.99,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "après les graves incidents survenus lors du match contre le Levski Sofia.",
+   "en": "after the serious trouble that broke out during the game against «Levski Sofia».",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.06,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Puis Lyon accueille les Belges de l'Union Saint-Gilloise, écrivent L'Équipe et Ouest-France.",
+   "en": "Then «Lyon» host the Belgians of «Union Saint-Gilloise», «L'Équipe» and «Ouest-France» write.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.98,
+    "pitch": 1.02
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "L'Équipe précise que le match est prévu à vingt et une heures,",
+   "en": "«L'Équipe» adds that the match is set for nine in the evening,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "et que l'OL doit s'y passer de huit joueurs.",
+   "en": "and that «Lyon» will have to do without eight players.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "À suivre aujourd'hui aussi, le biathlon:",
+   "en": "Also one to follow today, «biathlon»:",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "la Coupe du monde revient au Grand-Bornand, en Haute-Savoie,",
+   "en": "the World Cup returns to «Le Grand-Bornand», in «Haute-Savoie»,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.98,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "écrivent L'Équipe et Ouest-France.",
+   "en": "«L'Équipe» and «Ouest-France» write.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.06,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Ouest-France précise que la première journée est consacrée au sprint femmes.",
+   "en": "«Ouest-France» adds that the first day is given over to the women's sprint.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.02
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "L'Équipe rappelle que c'est la septième fois que la Coupe du monde y fait étape.",
+   "en": "«L'Équipe» points out that this is the seventh time the World Cup has stopped there.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.02
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Voilà pour le sport.",
+   "en": "That is it for sport.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 0.97
+   }
+  }
+ ],
+ "programme_order": 1,
+ "handover": "junction",
+ "title_en": "Today's sport, Thursday 10 December",
+ "edition": "morning",
+ "region": "fr-FR",
+ "region_label": "France",
+ "headline_en": "Europa League: Rennes host Dinamo Zagreb at 6.45pm",
+ "summary_en": [
+  "Europa League: Rennes host Dinamo Zagreb at 6.45pm",
+  "Europa League: Marseille host Celta Vigo behind closed doors"
+ ]
+}
