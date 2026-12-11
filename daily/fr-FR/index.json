@@ -5,6 +5,67 @@
  "base": "https://pshoben.github.io/podyglot-daily/",
  "episodes": [
   {
+   "id": "fr-FR-Le journal du matin, vendredi 11 décembre",
+   "file": "podcast-daily-2026-12-11-morning-news-fr-FR.json",
+   "bytes": 14075,
+   "sha256": "99d2795cb889019ba26034ef1e3e9c75206d31d5330d3885dcee6e59e9e5e2d8",
+   "date": "2026-12-11",
+   "edition": "morning",
+   "programme": "news",
+   "programme_order": 0,
+   "segment_order": null,
+   "region": "fr-FR",
+   "region_label": "France",
+   "title": "Le journal du matin, vendredi 11 décembre",
+   "title_en": "The morning news, Friday 11 December",
+   "headline_en": "Budget: two no-confidence motions from the left against Sébastien Lecornu's government are due to be debated at the National Assembly this Friday, franceinfo and Ouest-France write",
+   "summary_en": [
+    "Budget: two no-confidence motions from the left against Sébastien Lecornu's government are due to be debated at the National Assembly this Friday, franceinfo and Ouest-France write",
+    "Israel: former army chief Gadi Eisenkot became Prime Minister on Thursday after winning the Knesset's confidence, Le Monde and Le Figaro write",
+    "Budget: the Rassemblement national will not vote for the left's no-confidence motions but threatens to bring the government down over the state budget, Ouest-France writes"
+   ]
+  },
+  {
+   "id": "fr-FR-Le sport, vendredi 11 décembre",
+   "file": "podcast-daily-2026-12-11-morning-sport-fr-FR.json",
+   "bytes": 5558,
+   "sha256": "3360fe33b3af1b7e5ccea1966e2155a552d032d1960f60b806880a245ca37c1e",
+   "date": "2026-12-11",
+   "edition": "morning",
+   "programme": "sport",
+   "programme_order": 1,
+   "segment_order": null,
+   "region": "fr-FR",
+   "region_label": "France",
+   "title": "Le sport, vendredi 11 décembre",
+   "title_en": "Today's sport, Friday 11 December",
+   "headline_en": "Handball: France's women play the Netherlands this evening at 8.30 in the main round of the Euro, Ouest-France and L'Équipe write",
+   "summary_en": [
+    "Handball: France's women play the Netherlands this evening at 8.30 in the main round of the Euro, Ouest-France and L'Équipe write",
+    "Football: the draw for the 2027 Women's World Cup takes place this Friday in Rio de Janeiro, L'Équipe and Ouest-France write"
+   ]
+  },
+  {
+   "id": "fr-FR-La météo, vendredi 11 décembre",
+   "file": "podcast-daily-2026-12-11-morning-weather-fr-FR.json",
+   "bytes": 6218,
+   "sha256": "0447ec9ae49e9c99f9084fe8dac242a22645ebde3f8ee43f36df7f9b3ccb4203",
+   "date": "2026-12-11",
+   "edition": "morning",
+   "programme": "weather",
+   "programme_order": 2,
+   "segment_order": null,
+   "region": "fr-FR",
+   "region_label": "France",
+   "title": "La météo, vendredi 11 décembre",
+   "title_en": "Today's weather, Friday 11 December",
+   "headline_en": "Rain in Lyon, light rain in Paris, Lille and Bordeaux, drizzle in Strasbourg and an overcast Marseille today, per the Météo-France models",
+   "summary_en": [
+    "Rain in Lyon, light rain in Paris, Lille and Bordeaux, drizzle in Strasbourg and an overcast Marseille today, per the Météo-France models",
+    "Marseille: 11 to 14 degrees, overcast, wind up to 44 km/h, per the Météo-France models"
+   ]
+  },
+  {
    "id": "fr-FR-Le journal du matin, jeudi 10 décembre",
    "file": "podcast-daily-2026-12-10-morning-news-fr-FR.json",
    "bytes": 14718,
@@ -714,67 +775,6 @@
    "summary_en": [
     "Marseille today: heavy rain, 10 to 16 degrees, wind up to 26 km/h, per the Météo-France models",
     "Bordeaux today: light rain, 8 to 12 degrees, wind up to 17 km/h, per the Météo-France models"
-   ]
-  },
-  {
-   "id": "fr-FR-Le journal du matin, mardi 24 novembre",
-   "file": "podcast-daily-2026-11-24-morning-news-fr-FR.json",
-   "bytes": 9089,
-   "sha256": "4cfb74f2985f3c4361aef563068f6c208529da6aa7835b3479fe85fb6a742b9d",
-   "date": "2026-11-24",
-   "edition": "morning",
-   "programme": "news",
-   "programme_order": 0,
-   "segment_order": null,
-   "region": "fr-FR",
-   "region_label": "France",
-   "title": "Le journal du matin, mardi 24 novembre",
-   "title_en": "The morning news, Tuesday 24 November",
-   "headline_en": "French savers have withdrawn nearly 10 billion euros from their Livrets A since January, franceinfo and Le Monde report; franceinfo says it is the savings account's worst year since 2008",
-   "summary_en": [
-    "French savers have withdrawn nearly 10 billion euros from their Livrets A since January, franceinfo and Le Monde report; franceinfo says it is the savings account's worst year since 2008",
-    "Nvidia, the American chipmaker, has reinstated its chief executive Jensen Huang, eleven days after he was removed, under pressure from Donald Trump according to Le Monde and Libération",
-    "The Elysée announces that France will build strategic stocks of rare earths and priority metals, franceinfo reports"
-   ]
-  },
-  {
-   "id": "fr-FR-Le sport, mardi 24 novembre",
-   "file": "podcast-daily-2026-11-24-morning-sport-fr-FR.json",
-   "bytes": 4651,
-   "sha256": "6d03b89b79541277a73b1cacadf11ed8e544ae3a38428a74c506fd83f416e9b3",
-   "date": "2026-11-24",
-   "edition": "morning",
-   "programme": "sport",
-   "programme_order": 1,
-   "segment_order": null,
-   "region": "fr-FR",
-   "region_label": "France",
-   "title": "Le sport, mardi 24 novembre",
-   "title_en": "Today's sport, Tuesday 24 November",
-   "headline_en": "RC Lens play at Leipzig on Tuesday evening in the Champions League, franceinfo and L'Équipe say; kick-off is at nine o'clock tonight, Ouest-France and L'Équipe write",
-   "summary_en": [
-    "RC Lens play at Leipzig on Tuesday evening in the Champions League, franceinfo and L'Équipe say; kick-off is at nine o'clock tonight, Ouest-France and L'Équipe write",
-    "Stellantis ends its factory motorsport programmes, Ouest-France and L'Équipe write: Peugeot in endurance, then Citroën and Opel in Formula E in the summer of 2027"
-   ]
-  },
-  {
-   "id": "fr-FR-La météo, mardi 24 novembre",
-   "file": "podcast-daily-2026-11-24-morning-weather-fr-FR.json",
-   "bytes": 5413,
-   "sha256": "3b7c3bd4f4fdb2b965161b2f6d6c072fbdab573a52ee3a565ea27609993f4599",
-   "date": "2026-11-24",
-   "edition": "morning",
-   "programme": "weather",
-   "programme_order": 2,
-   "segment_order": null,
-   "region": "fr-FR",
-   "region_label": "France",
-   "title": "La météo, mardi 24 novembre",
-   "title_en": "Today's weather, Tuesday 24 November",
-   "headline_en": "Marseille today: overcast, 8 to 16 degrees, wind up to 21 km/h, per the Météo-France models",
-   "summary_en": [
-    "Marseille today: overcast, 8 to 16 degrees, wind up to 21 km/h, per the Météo-France models",
-    "Bordeaux today: light rain, 8 to 11 degrees, wind up to 14 km/h, per the Météo-France models"
    ]
   }
  ]

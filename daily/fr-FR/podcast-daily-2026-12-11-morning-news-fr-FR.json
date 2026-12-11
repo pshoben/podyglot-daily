@@ -1,0 +1,560 @@
+{
+ "title": "Le journal du matin, vendredi 11 décembre",
+ "dialect": "fr-FR",
+ "speakers": {
+  "SPK1": {
+   "persona": "fr-FR-daily-news",
+   "wpm": 191,
+   "rate_multiplier": 0.96,
+   "pitch_multiplier": 0.94
+  }
+ },
+ "channel": "daily",
+ "programme": "news",
+ "date": "2026-12-11",
+ "voice_policy": "distinct_per_speaker",
+ "turns": [
+  {
+   "speaker": "SPK1",
+   "text": "Vendredi onze décembre. Le journal du matin.",
+   "en": "Friday 11th December. The morning news.",
+   "prosody": {
+    "pause_ms": 240,
+    "rate": 1.02,
+    "pitch": 1.02
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Sur le budget,",
+   "en": "On the budget,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.1
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "les deux motions de censure de la gauche",
+   "en": "the left's two no-confidence motions",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.075
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "contre le gouvernement du Premier ministre Sébastien Lecornu",
+   "en": "against the government of Prime Minister «Sébastien Lecornu»",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.0,
+    "pitch": 1.05
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "doivent être examinées ce vendredi à l'Assemblée nationale,",
+   "en": "are due to be debated this Friday at the National Assembly,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.98,
+    "pitch": 1.025
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "écrivent franceinfo et Ouest-France.",
+   "en": "«franceinfo» and «Ouest-France» write.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.06,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "À l'international, en Israël,",
+   "en": "Internationally, in Israel,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.1
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Gadi Eisenkot, ancien chef d'état-major,",
+   "en": "«Gadi Eisenkot», a former army chief of staff,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.075
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "est devenu Premier ministre jeudi,",
+   "en": "became Prime Minister on Thursday,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.05
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "après le vote de confiance de la Knesset,",
+   "en": "after the confidence vote in the «Knesset»,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.0,
+    "pitch": 1.025
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "le Parlement israélien,",
+   "en": "the Israeli parliament,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.99,
+    "pitch": 1.0
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "écrivent Le Monde et Le Figaro.",
+   "en": "«Le Monde» and «Le Figaro» write.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.08,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "On commence par le budget:",
+   "en": "We begin with the budget:",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "franceinfo précise que l'examen des motions est prévu à neuf heures,",
+   "en": "«franceinfo» adds that the debate on the motions is set for nine in the morning,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.98,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "et que le Premier ministre doit d'abord réunir son gouvernement en séminaire.",
+   "en": "and that the Prime Minister is first due to gather his government for a seminar.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.06,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Ouest-France rapporte que les députés du Rassemblement national ne voteront pas ces motions,",
+   "en": "«Ouest-France» reports that MPs from the «Rassemblement national» will not vote for these motions,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.0,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "déposées par le Parti socialiste et La France insoumise.",
+   "en": "filed by the «Parti socialiste» and «La France insoumise».",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le journal ajoute que le Rassemblement national menace, en revanche,",
+   "en": "The paper adds that the «Rassemblement national» does, however, threaten",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.03,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "de faire chuter le gouvernement sur le budget général,",
+   "en": "to bring down the government over the state budget",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "si l'abattement de dix pour cent pour les retraités n'est pas maintenu.",
+   "en": "if the 10 percent tax allowance for pensioners is not kept.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.07,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Libération écrit que Sébastien Lecornu a annoncé jeudi",
+   "en": "«Libération» writes that «Sébastien Lecornu» announced on Thursday",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 1.08
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "quatre milliards d'euros d'effort supplémentaire",
+   "en": "an extra effort of 4 billion euros",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.055
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "sur le budget deux mille vingt-sept,",
+   "en": "on the 2027 budget,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.03
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "pour atteindre cinquante-huit milliards et ramener le déficit à cinq pour cent.",
+   "en": "to reach 58 billion and bring the deficit back to 5 percent.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.07,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Autre sujet maintenant, en Israël:",
+   "en": "Turning to another subject, in Israel:",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.0,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le Figaro écrit que Gadi Eisenkot a obtenu la confiance du Parlement",
+   "en": "«Le Figaro» writes that «Gadi Eisenkot» won Parliament's confidence",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.96,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "par cinquante-huit voix contre cinquante.",
+   "en": "by 58 votes to 50.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.03,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Selon Le Monde, le successeur de Benyamin Nétanyahou entend restaurer l'État de droit et privilégier la diplomatie,",
+   "en": "According to «Le Monde», the successor to Benjamin Netanyahu intends to restore the rule of law and give priority to diplomacy,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "et il promet de mettre fin à la politique d'annexion de la Cisjordanie.",
+   "en": "and he promises to end the policy of annexing the West Bank.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.06,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "En France:",
+   "en": "In France:",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.1
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le Monde et Libération écrivent que la Cour de cassation",
+   "en": "«Le Monde» and «Libération» write that the «Cour de cassation»",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.075
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "doit examiner, le quatre mars deux mille vingt-sept,",
+   "en": "is due to examine on 4th March 2027",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.05
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "le pourvoi de Marine Le Pen, candidate à la présidentielle,",
+   "en": "the appeal of «Marine Le Pen», a presidential candidate,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.025
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "dans l'affaire des assistants parlementaires du Front national.",
+   "en": "in the case of the «Front national» parliamentary assistants.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.07,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Ce calendrier pourrait toutefois changer, écrit Le Monde,",
+   "en": "This timetable could still change, «Le Monde» writes,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.08
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "si ses questions prioritaires de constitutionnalité,",
+   "en": "if her priority constitutionality questions,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.055
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "et celles de ses coprévenus,",
+   "en": "and those of her co-defendants,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.03
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "sont transmises le seize décembre au Conseil constitutionnel.",
+   "en": "are referred to the Constitutional Council on 16th December.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.09,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Dans le reste de l'actualité, la campagne:",
+   "en": "In other news, the campaign:",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "RFI rapporte que David Lisnard, le maire de Cannes et candidat à la présidentielle,",
+   "en": "«RFI» reports that «David Lisnard», the mayor of «Cannes» and a presidential candidate,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.0,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "était jeudi soir l'invité de «L'Heure de vérité», sur France deux.",
+   "en": "was the guest on Thursday evening of «L'Heure de vérité», on «France 2».",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.1,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Selon la même radio, il y a défendu un programme très libéral,",
+   "en": "According to the same station, he defended a very free-market programme there,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "et promis de ne «jamais gouverner avec Marine Le Pen».",
+   "en": "and promised “never to govern with «Marine Le Pen»”.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le Monde écrit qu'il est le troisième homme dans les sondages,",
+   "en": "«Le Monde» writes that he is running third in the polls,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.98,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "à quelques jours de son grand meeting à Lyon.",
+   "en": "a few days before his big rally in «Lyon».",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Pour finir, les jeux vidéo: selon franceinfo,",
+   "en": "And finally, video games: according to «franceinfo»,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.0,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "«GTA six» a été sacré jeu de l'année aux Game Awards,",
+   "en": "«GTA six» was crowned game of the year at the Game Awards,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.99,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "la cérémonie la plus prestigieuse du secteur.",
+   "en": "the most prestigious ceremony in the industry.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.03,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "La chaîne ajoute qu'en deux mille vingt-cinq,",
+   "en": "The channel adds that in 2025",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "la récompense était allée au jeu français «Clair Obscur: Expedition trente-trois».",
+   "en": "the award went to the French game «Clair Obscur: Expedition 33».",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.04,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Selon Le Figaro, la soirée s'est tenue à Los Angeles,",
+   "en": "According to «Le Figaro», the ceremony was held in Los Angeles,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.98,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "dans la nuit de jeudi à vendredi.",
+   "en": "overnight from Thursday into Friday.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.04,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Voilà pour l'essentiel.",
+   "en": "That is the main news.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 0.97
+   }
+  }
+ ],
+ "programme_order": 0,
+ "handover": "junction",
+ "title_en": "The morning news, Friday 11 December",
+ "edition": "morning",
+ "region": "fr-FR",
+ "region_label": "France",
+ "headline_en": "Budget: two no-confidence motions from the left against Sébastien Lecornu's government are due to be debated at the National Assembly this Friday, franceinfo and Ouest-France write",
+ "summary_en": [
+  "Budget: two no-confidence motions from the left against Sébastien Lecornu's government are due to be debated at the National Assembly this Friday, franceinfo and Ouest-France write",
+  "Israel: former army chief Gadi Eisenkot became Prime Minister on Thursday after winning the Knesset's confidence, Le Monde and Le Figaro write",
+  "Budget: the Rassemblement national will not vote for the left's no-confidence motions but threatens to bring the government down over the state budget, Ouest-France writes"
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "schema": 1,
+ "channel": "daily",
+ "dialect": "fr-FR",
+ "date": "2026-12-11",
+ "episodes": [
+  {
+   "id": "fr-FR-Le journal du matin, vendredi 11 décembre",
+   "file": "podcast-daily-2026-12-11-morning-news-fr-FR.json",
+   "bytes": 14075,
+   "sha256": "99d2795cb889019ba26034ef1e3e9c75206d31d5330d3885dcee6e59e9e5e2d8",
+   "date": "2026-12-11",
+   "edition": "morning",
+   "programme": "news",
+   "programme_order": 0,
+   "segment_order": null,
+   "region": "fr-FR",
+   "region_label": "France",
+   "title": "Le journal du matin, vendredi 11 décembre",
+   "title_en": "The morning news, Friday 11 December",
+   "headline_en": "Budget: two no-confidence motions from the left against Sébastien Lecornu's government are due to be debated at the National Assembly this Friday, franceinfo and Ouest-France write",
+   "summary_en": [
+    "Budget: two no-confidence motions from the left against Sébastien Lecornu's government are due to be debated at the National Assembly this Friday, franceinfo and Ouest-France write",
+    "Israel: former army chief Gadi Eisenkot became Prime Minister on Thursday after winning the Knesset's confidence, Le Monde and Le Figaro write",
+    "Budget: the Rassemblement national will not vote for the left's no-confidence motions but threatens to bring the government down over the state budget, Ouest-France writes"
+   ]
+  },
+  {
+   "id": "fr-FR-Le sport, vendredi 11 décembre",
+   "file": "podcast-daily-2026-12-11-morning-sport-fr-FR.json",
+   "bytes": 5558,
+   "sha256": "3360fe33b3af1b7e5ccea1966e2155a552d032d1960f60b806880a245ca37c1e",
+   "date": "2026-12-11",
+   "edition": "morning",
+   "programme": "sport",
+   "programme_order": 1,
+   "segment_order": null,
+   "region": "fr-FR",
+   "region_label": "France",
+   "title": "Le sport, vendredi 11 décembre",
+   "title_en": "Today's sport, Friday 11 December",
+   "headline_en": "Handball: France's women play the Netherlands this evening at 8.30 in the main round of the Euro, Ouest-France and L'Équipe write",
+   "summary_en": [
+    "Handball: France's women play the Netherlands this evening at 8.30 in the main round of the Euro, Ouest-France and L'Équipe write",
+    "Football: the draw for the 2027 Women's World Cup takes place this Friday in Rio de Janeiro, L'Équipe and Ouest-France write"
+   ]
+  },
+  {
+   "id": "fr-FR-La météo, vendredi 11 décembre",
+   "file": "podcast-daily-2026-12-11-morning-weather-fr-FR.json",
+   "bytes": 6218,
+   "sha256": "0447ec9ae49e9c99f9084fe8dac242a22645ebde3f8ee43f36df7f9b3ccb4203",
+   "date": "2026-12-11",
+   "edition": "morning",
+   "programme": "weather",
+   "programme_order": 2,
+   "segment_order": null,
+   "region": "fr-FR",
+   "region_label": "France",
+   "title": "La météo, vendredi 11 décembre",
+   "title_en": "Today's weather, Friday 11 December",
+   "headline_en": "Rain in Lyon, light rain in Paris, Lille and Bordeaux, drizzle in Strasbourg and an overcast Marseille today, per the Météo-France models",
+   "summary_en": [
+    "Rain in Lyon, light rain in Paris, Lille and Bordeaux, drizzle in Strasbourg and an overcast Marseille today, per the Météo-France models",
+    "Marseille: 11 to 14 degrees, overcast, wind up to 44 km/h, per the Météo-France models"
+   ]
+  }
+ ],
+ "content": "f7cb95fbaf8b53d319399196ef6488f352f3155fc6e928e5c9eaf336e2ca84d0",
+ "rev": 1,
+ "updated": "2026-12-11T06:20:55.484Z"
+}
