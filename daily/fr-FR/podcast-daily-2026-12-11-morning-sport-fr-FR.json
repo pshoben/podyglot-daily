@@ -1,0 +1,219 @@
+{
+ "title": "Le sport, vendredi 11 décembre",
+ "dialect": "fr-FR",
+ "speakers": {
+  "SPK1": {
+   "persona": "fr-FR-daily-sport",
+   "wpm": 191,
+   "rate_multiplier": 1.05,
+   "pitch_multiplier": 1.17
+  }
+ },
+ "channel": "daily",
+ "programme": "sport",
+ "date": "2026-12-11",
+ "voice_policy": "distinct_per_speaker",
+ "turns": [
+  {
+   "speaker": "SPK1",
+   "text": "À suivre aujourd'hui, au handball:",
+   "en": "One to follow today, in handball:",
+   "prosody": {
+    "pause_ms": 240,
+    "rate": 0.98,
+    "pitch": 1.08
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "à l'Euro, l'équipe de France féminine affronte les Pays-Bas",
+   "en": "at the European Championship, the French women's team face the Netherlands",
+   "prosody": {
+    "pause_ms": 240,
+    "rate": 0.95,
+    "pitch": 1.055
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "à vingt heures trente,",
+   "en": "at half past eight in the evening,",
+   "prosody": {
+    "pause_ms": 240,
+    "rate": 0.96,
+    "pitch": 1.03
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "écrivent Ouest-France et L'Équipe.",
+   "en": "«Ouest-France» and «L'Équipe» write.",
+   "prosody": {
+    "pause_ms": 240,
+    "rate": 1.06,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "L'Équipe précise qu'il s'agit du premier des quatre matches des Bleues au tour principal,",
+   "en": "«L'Équipe» adds that it is the first of four matches for the «Bleues» in the main round,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.99,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "à Katowice.",
+   "en": "in «Katowice».",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.03,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Ouest-France ajoute qu'elles affronteront ensuite l'Allemagne, dimanche à dix-huit heures.",
+   "en": "«Ouest-France» adds that they will then face Germany, on Sunday at six in the evening.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.02
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "En football, le tirage au sort de la Coupe du monde féminine, prévue en deux mille vingt-sept,",
+   "en": "In football, the draw for the Women's World Cup, to be held in 2027,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.03,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "a lieu ce vendredi à Rio de Janeiro,",
+   "en": "takes place this Friday in Rio,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.98,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "écrivent L'Équipe et Ouest-France.",
+   "en": "«L'Équipe» and «Ouest-France» write.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.09,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Selon L'Équipe, les Bleues vont y découvrir leurs adversaires du premier tour,",
+   "en": "According to «L'Équipe», the «Bleues» will find out their first-round opponents there,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "et la compétition se jouera au Brésil,",
+   "en": "and the tournament will be played in Brazil,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.97,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "du vingt-quatre juin au vingt-cinq juillet.",
+   "en": "from 24th June to 25th July.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.03,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "À Rennes, Walid Regragui doit prendre sur le banc la suite de l'intérimaire Sébastien Tambouret",
+   "en": "In «Rennes», «Walid Regragui» is due to take over from interim coach «Sébastien Tambouret» on the bench",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.99,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "après la réception de Monaco, dimanche,",
+   "en": "after the home match against «Monaco» on Sunday,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.95,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "écrivent L'Équipe et Ouest-France.",
+   "en": "«L'Équipe» and «Ouest-France» write.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.06,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "L'Équipe ajoute que le président du club, Arnaud Pouille,",
+   "en": "«L'Équipe» adds that the club's president, «Arnaud Pouille»,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "va aussi céder son fauteuil à Olivier Cloarec.",
+   "en": "is also going to hand over his chair to «Olivier Cloarec».",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.04,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Voilà pour le sport.",
+   "en": "That is it for sport.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 0.97
+   }
+  }
+ ],
+ "programme_order": 1,
+ "handover": "junction",
+ "title_en": "Today's sport, Friday 11 December",
+ "edition": "morning",
+ "region": "fr-FR",
+ "region_label": "France",
+ "headline_en": "Handball: France's women play the Netherlands this evening at 8.30 in the main round of the Euro, Ouest-France and L'Équipe write",
+ "summary_en": [
+  "Handball: France's women play the Netherlands this evening at 8.30 in the main round of the Euro, Ouest-France and L'Équipe write",
+  "Football: the draw for the 2027 Women's World Cup takes place this Friday in Rio de Janeiro, L'Équipe and Ouest-France write"
+ ]
+}
