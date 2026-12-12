@@ -1,0 +1,440 @@
+{
+ "title": "Le journal du matin, samedi 12 décembre",
+ "dialect": "fr-FR",
+ "speakers": {
+  "SPK1": {
+   "persona": "fr-FR-daily-news",
+   "wpm": 191,
+   "rate_multiplier": 0.96,
+   "pitch_multiplier": 0.94
+  }
+ },
+ "channel": "daily",
+ "programme": "news",
+ "date": "2026-12-12",
+ "voice_policy": "distinct_per_speaker",
+ "turns": [
+  {
+   "speaker": "SPK1",
+   "text": "Samedi douze décembre. Le journal du matin.",
+   "en": "Saturday 12th December. The morning news.",
+   "prosody": {
+    "pause_ms": 240,
+    "rate": 1.02,
+    "pitch": 1.02
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le gouvernement du Premier ministre Sébastien Lecornu",
+   "en": "The government of Prime Minister «Sébastien Lecornu»",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.03,
+    "pitch": 1.08
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "a survécu vendredi aux deux motions de censure de la gauche",
+   "en": "on Friday survived the left's two no-confidence motions",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.055
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "sur le budget de la Sécurité sociale,",
+   "en": "on the social security budget,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.03
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "écrivent Le Monde et RFI.",
+   "en": "«Le Monde» and «RFI» write.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.09,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "À l'international, deux courtes trêves entre la Russie et l'Ukraine",
+   "en": "Internationally, two short truces between Russia and Ukraine",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.98,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "ont été annoncées vendredi par le président américain Donald Trump,",
+   "en": "were announced on Friday by the American president, Donald Trump,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.98,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "rapportent Le Monde et Ouest-France.",
+   "en": "«Le Monde» and «Ouest-France» report.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.07,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "On commence par l'Assemblée nationale:",
+   "en": "We begin with the National Assembly:",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 1.08
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "franceinfo rapporte que, vendredi après-midi,",
+   "en": "«franceinfo» reports that on Friday afternoon,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.055
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Sébastien Lecornu a de nouveau engagé la responsabilité de son gouvernement avec le quarante-neuf trois,",
+   "en": "«Sébastien Lecornu» once again staked his government's survival under Article 49.3,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.0,
+    "pitch": 1.03
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "cette fois sur les recettes du budget de l'État.",
+   "en": "this time on the revenue side of the state budget.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.07,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "La chaîne précise que le Parti socialiste et La France insoumise",
+   "en": "The channel adds that the «Parti socialiste» and «La France insoumise»",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "ont déposé des motions de censure sur ce volet,",
+   "en": "have filed no-confidence motions on this section,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.0,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "mais qu'elles n'ont aucune chance d'aboutir sans les voix de l'extrême droite.",
+   "en": "but that they have no chance of passing without the votes of the far right.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.06,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Toujours selon franceinfo, le Rassemblement national ne compte pas censurer le gouvernement,",
+   "en": "Also according to «franceinfo», the «Rassemblement national» does not intend to vote the government down,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "et Sébastien Lecornu estime que «la perspective d'une crise financière est, à cette heure, écartée».",
+   "en": "and «Sébastien Lecornu» believes that “the prospect of a financial crisis has, for now, been ruled out”.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.06,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le Monde rappelle que le Premier ministre",
+   "en": "«Le Monde» recalls that the Prime Minister",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "avait déjà déclenché mardi l'article quarante-neuf trois de la Constitution,",
+   "en": "had already invoked Article 49.3 of the Constitution on Tuesday,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "sur le premier volet du budget de la Sécurité sociale.",
+   "en": "on the first part of the social security budget.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.09,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le journal ajoute qu'après avoir évité la censure sur ce texte,",
+   "en": "The paper adds that, having avoided censure on that bill,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "il poursuit son «pas de deux» avec le Rassemblement national.",
+   "en": "he is continuing his two-step with the «Rassemblement national».",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.04,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "On passe à autre chose, la guerre en Ukraine:",
+   "en": "Turning to something else, the war in Ukraine:",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le Monde précise que Donald Trump a annoncé les deux trêves entre Moscou et Kiev",
+   "en": "«Le Monde» reports that Donald Trump announced the two truces between Moscow and Kyiv",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "après un échange téléphonique avec son homologue russe, Vladimir Poutine.",
+   "en": "after a phone call with his Russian counterpart, Vladimir Putin.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.08,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Selon le journal, les contours de ces quelques jours de trêve restent incertains.",
+   "en": "According to the paper, the shape of these few days of truce remains uncertain.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.02
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Selon Ouest-France, des frappes russes à Zaporijjia",
+   "en": "According to «Ouest-France», Russian strikes on Zaporizhzhia",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.08
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "ont par ailleurs tué au moins vingt-cinq civils,",
+   "en": "have also killed at least twenty-five civilians,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.0,
+    "pitch": 1.055
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "et un attentat à la voiture piégée à Kiev",
+   "en": "and a car bomb attack in Kyiv",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.98,
+    "pitch": 1.03
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "a coûté la vie à quatre militaires, dont un général.",
+   "en": "has cost the lives of four servicemen, including a general.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.09,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Dans le reste de l'actualité, aux États-Unis:",
+   "en": "In other news, in the United States:",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.08
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "franceinfo et Le Monde écrivent qu'un tireur",
+   "en": "«franceinfo» and «Le Monde» write that a gunman",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.98,
+    "pitch": 1.055
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "a fait un mort et un blessé au centre islamique de Milwaukee,",
+   "en": "killed one person and wounded another at the Islamic centre in «Milwaukee»,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.0,
+    "pitch": 1.03
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "avant d'être abattu par un témoin.",
+   "en": "before being shot dead by a witness.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.09,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "franceinfo précise que, d'après le chef de la police locale,",
+   "en": "«franceinfo» adds that, according to the local police chief,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.0,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "le tireur avait dix-neuf ans et portait une croix gammée sur son gilet pare-balles.",
+   "en": "the gunman was 19 and wore a swastika on his bulletproof vest.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.04,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Pour finir, aux Antilles: Le Figaro écrit qu'Emmanuel Macron a annoncé vendredi, en Martinique,",
+   "en": "And finally, in the French West Indies: «Le Figaro» writes that «Emmanuel Macron» announced on Friday, in «Martinique»,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "un renforcement des moyens de lutte contre le narcotrafic.",
+   "en": "more resources to fight drug trafficking.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.06,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le journal ajoute qu'à cinq mois de son départ de l'Élysée,",
+   "en": "The paper adds that five months before leaving the «Élysée»,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "le chef de l'État a aussi reconnu les insuffisances de son action.",
+   "en": "the head of state also acknowledged the shortcomings of his record.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.04,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Voilà pour l'essentiel.",
+   "en": "That is the main news.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 0.97
+   }
+  }
+ ],
+ "programme_order": 0,
+ "handover": "junction",
+ "title_en": "The morning news, Saturday 12 December",
+ "edition": "morning",
+ "region": "fr-FR",
+ "region_label": "France",
+ "headline_en": "Budget: Prime Minister Sébastien Lecornu's government survives the left's two no-confidence motions, Le Monde and RFI write",
+ "summary_en": [
+  "Budget: Prime Minister Sébastien Lecornu's government survives the left's two no-confidence motions, Le Monde and RFI write",
+  "Ukraine: Donald Trump announces two short truces between Russia and Ukraine, Le Monde and Ouest-France report",
+  "Budget: a second use of Article 49.3, on state revenue; the left's motions cannot pass without far-right votes, franceinfo reports"
+ ]
+}

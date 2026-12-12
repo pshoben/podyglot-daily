@@ -1,0 +1,229 @@
+{
+ "title": "Le sport, samedi 12 décembre",
+ "dialect": "fr-FR",
+ "speakers": {
+  "SPK1": {
+   "persona": "fr-FR-daily-sport",
+   "wpm": 191,
+   "rate_multiplier": 1.05,
+   "pitch_multiplier": 1.17
+  }
+ },
+ "channel": "daily",
+ "programme": "sport",
+ "date": "2026-12-12",
+ "voice_policy": "distinct_per_speaker",
+ "turns": [
+  {
+   "speaker": "SPK1",
+   "text": "Au programme, d'abord une page qui se tourne en football: Hugo Lloris,",
+   "en": "On the agenda, first a chapter closing in football: «Hugo Lloris»,",
+   "prosody": {
+    "pause_ms": 240,
+    "rate": 1.05,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "capitaine des champions du monde de deux mille dix-huit,",
+   "en": "captain of the 2018 world champions,",
+   "prosody": {
+    "pause_ms": 240,
+    "rate": 0.98,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "a annoncé vendredi la fin de sa carrière professionnelle, écrivent L'Équipe et franceinfo.",
+   "en": "announced the end of his professional career on Friday, «L'Équipe» and «franceinfo» write.",
+   "prosody": {
+    "pause_ms": 240,
+    "rate": 1.09,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "L'Équipe rappelle que ce gardien est le joueur le plus capé chez les Bleus,",
+   "en": "«L'Équipe» recalls that the goalkeeper is France's most capped player,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "avec cent quarante-cinq sélections.",
+   "en": "with 145 appearances.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.06,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Sur les terrains ce samedi,",
+   "en": "Out on the pitches this Saturday,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "le derby de Paris: en Ligue un,",
+   "en": "the Paris derby: in «Ligue 1»,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "le PSG et le Paris FC s'affrontent à dix-sept heures quinze, écrivent L'Équipe et franceinfo.",
+   "en": "«PSG» and «Paris FC» meet at a quarter past five in the afternoon, «L'Équipe» and «franceinfo» write.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.1,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Dans la soirée, Nice reçoit Lens à vingt heures quarante-cinq, selon L'Équipe.",
+   "en": "In the evening, Nice host «Lens» at a quarter to nine, according to «L'Équipe».",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.0,
+    "pitch": 1.02
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "En rugby, en Coupe des champions,",
+   "en": "In rugby, in the Champions Cup,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.03,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "le Stade Toulousain défie les Lions cet après-midi à Johannesburg;",
+   "en": "«Stade Toulousain» take on the Lions this afternoon in «Johannesburg»;",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "L'Équipe précise qu'il a réintégré ses internationaux de retour de sélection.",
+   "en": "«L'Équipe» notes that they have brought back their players returning from international duty.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.08,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Et La Rochelle affronte les Saracens à dix-huit heures trente, d'après le même journal.",
+   "en": "And «La Rochelle» face the Saracens at half past six in the evening, according to the same paper.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.99,
+    "pitch": 1.02
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Enfin, en biathlon, selon L'Équipe,",
+   "en": "Finally, in «biathlon», according to «L'Équipe»,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.98,
+    "pitch": 1.08
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Julia Simon et Éric Perrot,",
+   "en": "«Julia Simon» and «Éric Perrot»,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.98,
+    "pitch": 1.055
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "qui n'ont encore jamais gagné au Grand-Bornand,",
+   "en": "who have never yet won at «Le Grand-Bornand»,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.97,
+    "pitch": 1.03
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "comptent sur ce week-end pour y parvenir.",
+   "en": "are counting on this weekend to do so.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.06,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Ouest-France précise que la poursuite a lieu ce samedi,",
+   "en": "«Ouest-France» adds that the pursuit takes place this Saturday,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.0,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "chez les femmes comme chez les hommes.",
+   "en": "for women and men alike.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.06,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Voilà pour le sport.",
+   "en": "That is it for the sport.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 0.97
+   }
+  }
+ ],
+ "programme_order": 1,
+ "handover": "junction",
+ "title_en": "Today's sport, Saturday 12 December",
+ "edition": "morning",
+ "region": "fr-FR",
+ "region_label": "France",
+ "headline_en": "Football: Hugo Lloris, captain of the 2018 world champions, announces the end of his career, L'Équipe and franceinfo write",
+ "summary_en": [
+  "Football: Hugo Lloris, captain of the 2018 world champions, announces the end of his career, L'Équipe and franceinfo write",
+  "Ligue 1: Paris Saint-Germain host Paris FC in the Paris derby at 5.15 in the afternoon today, L'Équipe and franceinfo write"
+ ]
+}
