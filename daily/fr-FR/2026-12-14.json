@@ -1,0 +1,52 @@
+{
+ "schema": 1,
+ "channel": "daily",
+ "dialect": "fr-FR",
+ "date": "2026-12-14",
+ "episodes": [
+  {
+   "id": "fr-FR-Le journal du matin, lundi 14 décembre",
+   "file": "podcast-daily-2026-12-14-morning-news-fr-FR.json",
+   "bytes": 11109,
+   "sha256": "2f943c6f8e11d5a1a53746256c2935eac4c43b18070f16528923776a5a3e0192",
+   "date": "2026-12-14",
+   "edition": "morning",
+   "programme": "news",
+   "programme_order": 0,
+   "segment_order": null,
+   "region": "fr-FR",
+   "region_label": "France",
+   "title": "Le journal du matin, lundi 14 décembre",
+   "title_en": "The morning news, Monday 14 December",
+   "headline_en": "Budget: Prime Minister Sébastien Lecornu faces the left's no-confidence motions today, franceinfo and Libération write",
+   "summary_en": [
+    "Budget: Prime Minister Sébastien Lecornu faces the left's no-confidence motions today, franceinfo and Libération write",
+    "G20: the summit opens today in Florida, hosted by US President Donald Trump, franceinfo and Le Monde write",
+    "China: a magnitude 5.8 earthquake in the north-west leaves 61 dead, Le Monde and Le Figaro report"
+   ]
+  },
+  {
+   "id": "fr-FR-La météo, lundi 14 décembre",
+   "file": "podcast-daily-2026-12-14-morning-weather-fr-FR.json",
+   "bytes": 6045,
+   "sha256": "b47ed4f522f3ba687464a96008ca064bb81f52a9314e157fa9ebc51dee3455e9",
+   "date": "2026-12-14",
+   "edition": "morning",
+   "programme": "weather",
+   "programme_order": 2,
+   "segment_order": null,
+   "region": "fr-FR",
+   "region_label": "France",
+   "title": "La météo, lundi 14 décembre",
+   "title_en": "Today's weather, Monday 14 December",
+   "headline_en": "Drizzle in Bordeaux, Lyon and Strasbourg and overcast skies in Marseille, Paris and Lille today, per the Météo-France models",
+   "summary_en": [
+    "Drizzle in Bordeaux, Lyon and Strasbourg and overcast skies in Marseille, Paris and Lille today, per the Météo-France models",
+    "Marseille: overcast today, 10 to 15 degrees, wind up to 32 km/h"
+   ]
+  }
+ ],
+ "content": "1bd771a50b22b5211ecf59bd39a5fb511a17c5b1d924e37dd1d7165226ca595b",
+ "rev": 1,
+ "updated": "2026-12-14T06:20:01.894Z"
+}

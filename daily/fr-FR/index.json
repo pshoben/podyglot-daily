@@ -5,6 +5,47 @@
  "base": "https://pshoben.github.io/podyglot-daily/",
  "episodes": [
   {
+   "id": "fr-FR-Le journal du matin, lundi 14 décembre",
+   "file": "podcast-daily-2026-12-14-morning-news-fr-FR.json",
+   "bytes": 11109,
+   "sha256": "2f943c6f8e11d5a1a53746256c2935eac4c43b18070f16528923776a5a3e0192",
+   "date": "2026-12-14",
+   "edition": "morning",
+   "programme": "news",
+   "programme_order": 0,
+   "segment_order": null,
+   "region": "fr-FR",
+   "region_label": "France",
+   "title": "Le journal du matin, lundi 14 décembre",
+   "title_en": "The morning news, Monday 14 December",
+   "headline_en": "Budget: Prime Minister Sébastien Lecornu faces the left's no-confidence motions today, franceinfo and Libération write",
+   "summary_en": [
+    "Budget: Prime Minister Sébastien Lecornu faces the left's no-confidence motions today, franceinfo and Libération write",
+    "G20: the summit opens today in Florida, hosted by US President Donald Trump, franceinfo and Le Monde write",
+    "China: a magnitude 5.8 earthquake in the north-west leaves 61 dead, Le Monde and Le Figaro report"
+   ]
+  },
+  {
+   "id": "fr-FR-La météo, lundi 14 décembre",
+   "file": "podcast-daily-2026-12-14-morning-weather-fr-FR.json",
+   "bytes": 6045,
+   "sha256": "b47ed4f522f3ba687464a96008ca064bb81f52a9314e157fa9ebc51dee3455e9",
+   "date": "2026-12-14",
+   "edition": "morning",
+   "programme": "weather",
+   "programme_order": 2,
+   "segment_order": null,
+   "region": "fr-FR",
+   "region_label": "France",
+   "title": "La météo, lundi 14 décembre",
+   "title_en": "Today's weather, Monday 14 December",
+   "headline_en": "Drizzle in Bordeaux, Lyon and Strasbourg and overcast skies in Marseille, Paris and Lille today, per the Météo-France models",
+   "summary_en": [
+    "Drizzle in Bordeaux, Lyon and Strasbourg and overcast skies in Marseille, Paris and Lille today, per the Météo-France models",
+    "Marseille: overcast today, 10 to 15 degrees, wind up to 32 km/h"
+   ]
+  },
+  {
    "id": "fr-FR-Le journal du matin, samedi 12 décembre",
    "file": "podcast-daily-2026-12-12-morning-news-fr-FR.json",
    "bytes": 11565,
@@ -714,67 +755,6 @@
    "summary_en": [
     "Marseille today: overcast, 8 to 16 degrees, wind up to 10 km/h, per the Météo-France models",
     "Bordeaux today: rain, 6 to 13 degrees, wind up to 10 km/h, per the Météo-France models"
-   ]
-  },
-  {
-   "id": "fr-FR-Le journal du matin, jeudi 26 novembre",
-   "file": "podcast-daily-2026-11-26-morning-news-fr-FR.json",
-   "bytes": 12268,
-   "sha256": "596d5bcd7edb16496807b98b11ee6decd4c53747c00f8df556a5889da6f8db60",
-   "date": "2026-11-26",
-   "edition": "morning",
-   "programme": "news",
-   "programme_order": 0,
-   "segment_order": null,
-   "region": "fr-FR",
-   "region_label": "France",
-   "title": "Le journal du matin, jeudi 26 novembre",
-   "title_en": "The morning news, Thursday 26 November",
-   "headline_en": "The press freedom group Reporters Without Borders asks the media regulator Arcom to suspend the channel CNews for a month, franceinfo and Le Monde report",
-   "summary_en": [
-    "The press freedom group Reporters Without Borders asks the media regulator Arcom to suspend the channel CNews for a month, franceinfo and Le Monde report",
-    "The countries targeted by the new American customs duties voice their indignation, franceinfo and Le Figaro report",
-    "The trial of a Frenchwoman accused of terrorist criminal conspiracy for having joined the Islamic State group in Syria opens in Paris"
-   ]
-  },
-  {
-   "id": "fr-FR-Le sport, jeudi 26 novembre",
-   "file": "podcast-daily-2026-11-26-morning-sport-fr-FR.json",
-   "bytes": 6334,
-   "sha256": "19aca07c612b89aaac355636653e02c2e976d649d61a104b49ad589360635709",
-   "date": "2026-11-26",
-   "edition": "morning",
-   "programme": "sport",
-   "programme_order": 1,
-   "segment_order": null,
-   "region": "fr-FR",
-   "region_label": "France",
-   "title": "Le sport, jeudi 26 novembre",
-   "title_en": "Today's sport, Thursday 26 November",
-   "headline_en": "Marseille face Levski Sofia in the Europa League on Thursday, kick-off 6.45 pm, L'Equipe reports",
-   "summary_en": [
-    "Marseille face Levski Sofia in the Europa League on Thursday, kick-off 6.45 pm, L'Equipe reports",
-    "Lyon face Lillestrom in the Europa League on Thursday evening at 9 pm, with Loic Openda back after almost two months' absence, L'Equipe reports"
-   ]
-  },
-  {
-   "id": "fr-FR-La météo, jeudi 26 novembre",
-   "file": "podcast-daily-2026-11-26-morning-weather-fr-FR.json",
-   "bytes": 5684,
-   "sha256": "2518fe0d98c5eb6f602d3ba3f2923141bea5c0556e14ae0002d4e98ca685cc73",
-   "date": "2026-11-26",
-   "edition": "morning",
-   "programme": "weather",
-   "programme_order": 2,
-   "segment_order": null,
-   "region": "fr-FR",
-   "region_label": "France",
-   "title": "La météo, jeudi 26 novembre",
-   "title_en": "Today's weather, Thursday 26 November",
-   "headline_en": "Marseille today: overcast, 9 to 13 degrees, wind up to 37 km/h, per the Météo-France models",
-   "summary_en": [
-    "Marseille today: overcast, 9 to 13 degrees, wind up to 37 km/h, per the Météo-France models",
-    "Bordeaux today: drizzle, 8 to 11 degrees, wind up to 12 km/h, per the Météo-France models"
    ]
   }
  ]
