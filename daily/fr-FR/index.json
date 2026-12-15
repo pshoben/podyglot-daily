@@ -5,6 +5,47 @@
  "base": "https://pshoben.github.io/podyglot-daily/",
  "episodes": [
   {
+   "id": "fr-FR-Le journal du matin, mardi 15 décembre",
+   "file": "podcast-daily-2026-12-15-morning-news-fr-FR.json",
+   "bytes": 13221,
+   "sha256": "b4a86e8bf1bdf8f736ef324486aed4647904ba799441fccc225b38c82bc9b684",
+   "date": "2026-12-15",
+   "edition": "morning",
+   "programme": "news",
+   "programme_order": 0,
+   "segment_order": null,
+   "region": "fr-FR",
+   "region_label": "France",
+   "title": "Le journal du matin, mardi 15 décembre",
+   "title_en": "The morning news, Tuesday 15 December",
+   "headline_en": "Presidential election: the parties meet the Interior Minister today about the dates of the vote",
+   "summary_en": [
+    "Presidential election: the parties meet the Interior Minister today about the dates of the vote",
+    "G20 in Miami: European leaders reject Vladimir Putin's account of the war in Ukraine",
+    "Ukraine: Russian and Ukrainian armies to observe truces over the holidays"
+   ]
+  },
+  {
+   "id": "fr-FR-La météo, mardi 15 décembre",
+   "file": "podcast-daily-2026-12-15-morning-weather-fr-FR.json",
+   "bytes": 5175,
+   "sha256": "c52e6a288891fa0a1e13ed9d965976985ba23e1e788a47ac8afb37f62f4a03e9",
+   "date": "2026-12-15",
+   "edition": "morning",
+   "programme": "weather",
+   "programme_order": 2,
+   "segment_order": null,
+   "region": "fr-FR",
+   "region_label": "France",
+   "title": "La météo, mardi 15 décembre",
+   "title_en": "Today's weather, Tuesday 15 December",
+   "headline_en": "Drizzle in Lille and overcast skies in the other five cities today, per the Météo-France models",
+   "summary_en": [
+    "Drizzle in Lille and overcast skies in the other five cities today, per the Météo-France models",
+    "Lille: drizzle today, 10 to 12 degrees, wind up to 17 km/h"
+   ]
+  },
+  {
    "id": "fr-FR-Le journal du matin, lundi 14 décembre",
    "file": "podcast-daily-2026-12-14-morning-news-fr-FR.json",
    "bytes": 11109,
@@ -694,67 +735,6 @@
    "summary_en": [
     "Marseille today: overcast, 10 to 14 degrees, wind up to 9 km/h, per the Météo-France models",
     "Bordeaux today: overcast, 7 to 9 degrees, wind up to 8 km/h, per the Météo-France models"
-   ]
-  },
-  {
-   "id": "fr-FR-Le journal du matin, dimanche 29 novembre",
-   "file": "podcast-daily-2026-11-29-morning-news-fr-FR.json",
-   "bytes": 12537,
-   "sha256": "efb11c7d21024d4c8d35509f0f60853ec977aa46be8e6b4dfb54d1e6f6dcbf05",
-   "date": "2026-11-29",
-   "edition": "morning",
-   "programme": "news",
-   "programme_order": 0,
-   "segment_order": null,
-   "region": "fr-FR",
-   "region_label": "France",
-   "title": "Le journal du matin, dimanche 29 novembre",
-   "title_en": "The morning news, Sunday 29 November",
-   "headline_en": "Clashes break out on Saturday evening around the national youth convention of the Rassemblement national attended by Marine Le Pen, with twelve people arrested, franceinfo and Ouest-France report",
-   "summary_en": [
-    "Clashes break out on Saturday evening around the national youth convention of the Rassemblement national attended by Marine Le Pen, with twelve people arrested, franceinfo and Ouest-France report",
-    "Spaniards vote today in early legislative elections, Le Monde and Le Figaro report",
-    "A demonstration against the Canon français banquet in Biarritz turns into clashes with the police on Saturday, franceinfo reports"
-   ]
-  },
-  {
-   "id": "fr-FR-Le sport, dimanche 29 novembre",
-   "file": "podcast-daily-2026-11-29-morning-sport-fr-FR.json",
-   "bytes": 4669,
-   "sha256": "29de0c15f60519b8489813a998722974639685eeaa2af2fc7f3fecfcf080bc3d",
-   "date": "2026-11-29",
-   "edition": "morning",
-   "programme": "sport",
-   "programme_order": 1,
-   "segment_order": null,
-   "region": "fr-FR",
-   "region_label": "France",
-   "title": "Le sport, dimanche 29 novembre",
-   "title_en": "Today's sport, Sunday 29 November",
-   "headline_en": "France face South Africa in the Nations Championship final at Twickenham on Sunday, kick-off 5.40 pm, L'Equipe and Ouest-France report",
-   "summary_en": [
-    "France face South Africa in the Nations Championship final at Twickenham on Sunday, kick-off 5.40 pm, L'Equipe and Ouest-France report",
-    "Auxerre host Marseille in Ligue 1 on Sunday at 3 pm, L'Equipe and Ouest-France report"
-   ]
-  },
-  {
-   "id": "fr-FR-La météo, dimanche 29 novembre",
-   "file": "podcast-daily-2026-11-29-morning-weather-fr-FR.json",
-   "bytes": 5609,
-   "sha256": "2b7023d7c32afee6f35f7abec2065c4edf499531e3b108eee5a0ea6a94d3769d",
-   "date": "2026-11-29",
-   "edition": "morning",
-   "programme": "weather",
-   "programme_order": 2,
-   "segment_order": null,
-   "region": "fr-FR",
-   "region_label": "France",
-   "title": "La météo, dimanche 29 novembre",
-   "title_en": "Today's weather, Sunday 29 November",
-   "headline_en": "Marseille today: overcast, 8 to 16 degrees, wind up to 10 km/h, per the Météo-France models",
-   "summary_en": [
-    "Marseille today: overcast, 8 to 16 degrees, wind up to 10 km/h, per the Météo-France models",
-    "Bordeaux today: rain, 6 to 13 degrees, wind up to 10 km/h, per the Météo-France models"
    ]
   }
  ]
