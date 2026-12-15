@@ -1,0 +1,209 @@
+{
+ "title": "La météo, mardi 15 décembre",
+ "dialect": "fr-FR",
+ "speakers": {
+  "SPK1": {
+   "persona": "fr-FR-daily-weather",
+   "wpm": 191,
+   "rate_multiplier": 0.75,
+   "pitch_multiplier": 0.63
+  }
+ },
+ "channel": "daily",
+ "programme": "weather",
+ "date": "2026-12-15",
+ "voice_policy": "distinct_per_speaker",
+ "turns": [
+  {
+   "speaker": "SPK1",
+   "text": "Gris sur les six villes aujourd'hui, avec de la bruine à Lille seulement,",
+   "en": "Grey skies over all six cities today, with drizzle in «Lille» only,",
+   "prosody": {
+    "pause_ms": 240,
+    "rate": 0.98,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "annoncent les modèles de Météo-France.",
+   "en": "the «Météo-France» models forecast.",
+   "prosody": {
+    "pause_ms": 240,
+    "rate": 1.03,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Les Lillois auront un thermomètre entre dix et douze,",
+   "en": "People in «Lille» will see the thermometer between ten and twelve,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "avec un vent qui monte à dix-sept kilomètres par heure.",
+   "en": "with a wind that rises to seventeen kilometres an hour.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.07,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "À Paris, le mercure ne bougera que d'un degré, entre onze et douze,",
+   "en": "In «Paris», the temperature will move by just one degree, between eleven and twelve,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.03,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "sous un ciel bouché, avec un vent qui atteindra quatorze kilomètres par heure.",
+   "en": "under a thick grey sky, with a wind reaching fourteen kilometres an hour.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.07,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Strasbourg, dans la grisaille, passera de cinq degrés à dix,",
+   "en": "«Strasbourg», in the gloom, will go from five degrees to ten,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.98,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "sans que son vent dépasse quinze kilomètres par heure.",
+   "en": "without its wind exceeding fifteen kilometres an hour.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.03,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Lyon aura un ciel chargé,",
+   "en": "«Lyon» will have a heavy sky,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.98,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "quatre degrés de minimale et neuf de maximale,",
+   "en": "a low of four degrees and a high of nine,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.96,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "pour un vent qui se contente de huit kilomètres par heure.",
+   "en": "with a wind that manages only eight kilometres an hour.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.06,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Côté Atlantique, Bordeaux sera couverte,",
+   "en": "On the Atlantic side, «Bordeaux» will be overcast,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.08
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "entre sept et douze degrés;",
+   "en": "between seven and twelve degrees;",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.97,
+    "pitch": 1.055
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "c'est à peine si le vent se fera sentir,",
+   "en": "the wind will hardly be felt,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.98,
+    "pitch": 1.03
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "avec neuf kilomètres par heure.",
+   "en": "at nine kilometres an hour.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Du côté de Marseille, la maximale grimpera à seize degrés pour un minimum de huit,",
+   "en": "Over in «Marseille», the high will climb to sixteen degrees against a low of eight,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.04,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "sous les nuages; la brise, elle, s'arrêtera à dix kilomètres par heure.",
+   "en": "under cloud; the breeze will stop at ten kilometres an hour.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.1,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Voilà pour la météo.",
+   "en": "That is it for the weather.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 0.97
+   }
+  }
+ ],
+ "programme_order": 2,
+ "handover": "junction",
+ "title_en": "Today's weather, Tuesday 15 December",
+ "edition": "morning",
+ "region": "fr-FR",
+ "region_label": "France",
+ "headline_en": "Drizzle in Lille and overcast skies in the other five cities today, per the Météo-France models",
+ "summary_en": [
+  "Drizzle in Lille and overcast skies in the other five cities today, per the Météo-France models",
+  "Lille: drizzle today, 10 to 12 degrees, wind up to 17 km/h"
+ ]
+}
