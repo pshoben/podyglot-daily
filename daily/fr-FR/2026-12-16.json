@@ -1,0 +1,72 @@
+{
+ "schema": 1,
+ "channel": "daily",
+ "dialect": "fr-FR",
+ "date": "2026-12-16",
+ "episodes": [
+  {
+   "id": "fr-FR-Le journal du matin, mercredi 16 décembre",
+   "file": "podcast-daily-2026-12-16-morning-news-fr-FR.json",
+   "bytes": 13090,
+   "sha256": "34d587c5ad881b8a3174213dde4196eaaf13bf65bf4b1a87d31cf18ae2e4acfe",
+   "date": "2026-12-16",
+   "edition": "morning",
+   "programme": "news",
+   "programme_order": 0,
+   "segment_order": null,
+   "region": "fr-FR",
+   "region_label": "France",
+   "title": "Le journal du matin, mercredi 16 décembre",
+   "title_en": "The morning news, Wednesday 16 December",
+   "headline_en": "Rassemblement national still plans to attend the national tribute to Auschwitz survivor Ginette Kolinka, despite her family's opposition",
+   "summary_en": [
+    "Rassemblement national still plans to attend the national tribute to Auschwitz survivor Ginette Kolinka, despite her family's opposition",
+    "G20 in Miami ends without a word on Ukraine in the final statement",
+    "Marine Le Pen: the Court of Cassation examines her constitutional challenges today"
+   ]
+  },
+  {
+   "id": "fr-FR-Le sport, mercredi 16 décembre",
+   "file": "podcast-daily-2026-12-16-morning-sport-fr-FR.json",
+   "bytes": 6346,
+   "sha256": "ff7c26ba2e169b1a70e371f631464afb8ec3f378799599962e26a889c8c92d13",
+   "date": "2026-12-16",
+   "edition": "morning",
+   "programme": "sport",
+   "programme_order": 1,
+   "segment_order": null,
+   "region": "fr-FR",
+   "region_label": "France",
+   "title": "Le sport, mercredi 16 décembre",
+   "title_en": "Today's sport, Wednesday 16 December",
+   "headline_en": "Football: PSG face Mamelodi Sundowns in the Intercontinental Cup final in Qatar today",
+   "summary_en": [
+    "Football: PSG face Mamelodi Sundowns in the Intercontinental Cup final in Qatar today",
+    "Football: OL Lyonnes, PSG and Paris FC play the last women's Champions League group games tonight"
+   ]
+  },
+  {
+   "id": "fr-FR-La météo, mercredi 16 décembre",
+   "file": "podcast-daily-2026-12-16-morning-weather-fr-FR.json",
+   "bytes": 5234,
+   "sha256": "19ff3d19f2c577d44269e1f195068f90c897193481e31101690cb8c74328ca1f",
+   "date": "2026-12-16",
+   "edition": "morning",
+   "programme": "weather",
+   "programme_order": 2,
+   "segment_order": null,
+   "region": "fr-FR",
+   "region_label": "France",
+   "title": "La météo, mercredi 16 décembre",
+   "title_en": "Today's weather, Wednesday 16 December",
+   "headline_en": "Grey skies over all six cities today, with drizzle in Lille only, per the Météo-France models",
+   "summary_en": [
+    "Grey skies over all six cities today, with drizzle in Lille only, per the Météo-France models",
+    "Lyon today: overcast, 2 to 14 degrees"
+   ]
+  }
+ ],
+ "content": "453f62888fb24124a4ff4ea4a6c1e0e166ccbf8f6927e75b86609e0c17c44b46",
+ "rev": 1,
+ "updated": "2026-12-16T06:20:22.735Z"
+}

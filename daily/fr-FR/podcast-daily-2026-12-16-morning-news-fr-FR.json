@@ -1,0 +1,550 @@
+{
+ "title": "Le journal du matin, mercredi 16 décembre",
+ "dialect": "fr-FR",
+ "speakers": {
+  "SPK1": {
+   "persona": "fr-FR-daily-news",
+   "wpm": 191,
+   "rate_multiplier": 0.96,
+   "pitch_multiplier": 0.94
+  }
+ },
+ "channel": "daily",
+ "programme": "news",
+ "date": "2026-12-16",
+ "voice_policy": "distinct_per_speaker",
+ "turns": [
+  {
+   "speaker": "SPK1",
+   "text": "Mercredi seize décembre. Le journal du matin.",
+   "en": "Wednesday 16th December. The morning news.",
+   "prosody": {
+    "pause_ms": 240,
+    "rate": 1.01,
+    "pitch": 1.02
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le Rassemblement national persiste à vouloir être représenté",
+   "en": "The «Rassemblement national» is still insisting on being represented",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.04,
+    "pitch": 1.1
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "à l'hommage national à Ginette Kolinka,",
+   "en": "at the national tribute to «Ginette Kolinka»,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.98,
+    "pitch": 1.075
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "rescapée d'Auschwitz-Birkenau,",
+   "en": "a survivor of Auschwitz-Birkenau,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.99,
+    "pitch": 1.05
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "malgré l'opposition de sa famille,",
+   "en": "despite her family's opposition,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.025
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "écrivent Le Monde et Le Figaro.",
+   "en": "«Le Monde» and «Le Figaro» write.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.08,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "À l'international, le sommet du G20 à Miami s'est achevé",
+   "en": "Internationally, the G20 summit in Miami ended",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.0,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "sans un mot sur l'Ukraine dans la déclaration finale,",
+   "en": "without a word about Ukraine in the final statement,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.97,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "écrivent franceinfo et Le Figaro.",
+   "en": "«franceinfo» and «Le Figaro» write.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.03,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "On commence par l'hommage:",
+   "en": "We begin with the tribute:",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.99,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Libération rapporte que Marine Le Pen",
+   "en": "«Libération» reports that «Marine Le Pen»",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.95,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "a réaffirmé mardi que son parti y serait bien présent.",
+   "en": "reaffirmed on Tuesday that her party would indeed be there.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.03,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le journal ajoute que, pour le président Emmanuel Macron,",
+   "en": "The paper adds that for President «Emmanuel Macron»,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.98,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "les souhaits de la famille devraient conduire chacun à «en tirer les conclusions».",
+   "en": "the family's wishes should lead everyone to “draw the conclusions” from them.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le Monde précise que la cérémonie doit avoir lieu ce jeudi aux Invalides,",
+   "en": "«Le Monde» reports that the ceremony is due to be held on Thursday at «Les Invalides»,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.0,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "et que l'insistance du parti suscite l'indignation et le malaise.",
+   "en": "and that the party's insistence is causing outrage and unease.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.06,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "On passe à autre chose, le G20:",
+   "en": "Moving on to the G20:",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le Figaro écrit qu'Emmanuel Macron",
+   "en": "«Le Figaro» writes that «Emmanuel Macron»",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "a déclaré mardi regretter que la déclaration conjointe ne mentionne pas la guerre en Ukraine.",
+   "en": "said on Tuesday that he regretted that the joint statement does not mention the war in Ukraine.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.09,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Selon franceinfo, la Russie a salué mardi le refus opposé par les États-Unis aux Européens,",
+   "en": "According to «franceinfo», Russia on Tuesday welcomed the United States' rebuff to the Europeans,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.0,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "qui tentaient d'inclure dans le texte des passages sur l'Ukraine.",
+   "en": "who were trying to include passages about Ukraine in the text.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le Monde rapporte que Donald Trump, l'hôte du sommet,",
+   "en": "«Le Monde» reports that Donald Trump, the host of the summit,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.08
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "a accusé mardi",
+   "en": "on Tuesday accused",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.96,
+    "pitch": 1.055
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "le président ukrainien, Volodymyr Zelensky,",
+   "en": "the Ukrainian President, «Volodymyr Zelensky»,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.96,
+    "pitch": 1.03
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "de faire obstacle à la paix.",
+   "en": "of standing in the way of peace.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.07,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le journal ajoute que le président américain",
+   "en": "The paper adds that the American President",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.98,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "a fait étalage de sa proximité avec Vladimir Poutine,",
+   "en": "made a show of his closeness to Vladimir Putin,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.99,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "au grand dam des Européens.",
+   "en": "much to the dismay of the Europeans.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.04,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "En France, la présidentielle:",
+   "en": "In France, the presidential race:",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.03,
+    "pitch": 1.1
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "la Cour de cassation doit examiner ce mercredi",
+   "en": "the Court of Cassation is due today to examine",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.99,
+    "pitch": 1.075
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "les questions prioritaires de constitutionnalité",
+   "en": "the constitutional challenges",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.98,
+    "pitch": 1.05
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "posées par la défense de Marine Le Pen,",
+   "en": "raised by the defence of «Marine Le Pen»,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.025
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "écrivent Le Figaro et Libération.",
+   "en": "«Le Figaro» and «Libération» write.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.1,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Libération rappelle que la candidate du RN a été condamnée en appel en juillet,",
+   "en": "«Libération» notes that the «RN» candidate was convicted on appeal in July,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "dans l'affaire des assistants d'eurodéputés du Front national.",
+   "en": "in the case of the National Front's European Parliament assistants.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.07,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Son horizon pourrait, écrit le quotidien, s'éclaircir ou s'obscurcir dans les prochaines semaines.",
+   "en": "Her prospects could brighten or darken in the coming weeks, the paper writes.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.02
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Dans le reste de l'actualité, aux États-Unis:",
+   "en": "In other news, in the United States:",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.1
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "selon Le Monde et Libération,",
+   "en": "according to «Le Monde» and «Libération»,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.98,
+    "pitch": 1.075
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "un agent de la police aux frontières a été inculpé",
+   "en": "a border police officer has been charged",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.99,
+    "pitch": 1.05
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "pour le meurtre, en janvier,",
+   "en": "with the murder, in January,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.025
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "d'un infirmier à Minneapolis.",
+   "en": "of a nurse in «Minneapolis».",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.09,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le Monde précise que cet infirmier de trente-sept ans",
+   "en": "«Le Monde» reports that the 37-year-old nurse",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "manifestait contre la répression de l'immigration",
+   "en": "had been protesting against the immigration crackdown",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.96,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "menée par l'administration Trump.",
+   "en": "led by the Trump administration.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le journal ajoute que sa mort avait indigné le pays.",
+   "en": "The paper adds that his death had caused outrage across the country.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.02
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Pour finir, au cinéma:",
+   "en": "And finally, at the cinema:",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.08
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "«Dune: troisième partie» et «Avengers: Doomsday»",
+   "en": "Dune: Part Three and Avengers: Doomsday",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.97,
+    "pitch": 1.055
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "sortent en salles ce mercredi,",
+   "en": "open in cinemas today,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.98,
+    "pitch": 1.03
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "écrivent Le Monde et Libération.",
+   "en": "«Le Monde» and «Libération» write.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.06,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "franceinfo précise que ce nouvel «Avengers», d'abord prévu pour avril,",
+   "en": "«franceinfo» reports that the new Avengers, first due in April,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.99,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "réunit une foule de super-héros.",
+   "en": "brings together a crowd of superheroes.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.06,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Voilà pour l'essentiel.",
+   "en": "That is the main news.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 0.97
+   }
+  }
+ ],
+ "programme_order": 0,
+ "handover": "junction",
+ "title_en": "The morning news, Wednesday 16 December",
+ "edition": "morning",
+ "region": "fr-FR",
+ "region_label": "France",
+ "headline_en": "Rassemblement national still plans to attend the national tribute to Auschwitz survivor Ginette Kolinka, despite her family's opposition",
+ "summary_en": [
+  "Rassemblement national still plans to attend the national tribute to Auschwitz survivor Ginette Kolinka, despite her family's opposition",
+  "G20 in Miami ends without a word on Ukraine in the final statement",
+  "Marine Le Pen: the Court of Cassation examines her constitutional challenges today"
+ ]
+}
