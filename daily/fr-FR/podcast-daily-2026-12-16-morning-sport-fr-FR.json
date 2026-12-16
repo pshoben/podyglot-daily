@@ -1,0 +1,259 @@
+{
+ "title": "Le sport, mercredi 16 décembre",
+ "dialect": "fr-FR",
+ "speakers": {
+  "SPK1": {
+   "persona": "fr-FR-daily-sport",
+   "wpm": 191,
+   "rate_multiplier": 1.05,
+   "pitch_multiplier": 1.17
+  }
+ },
+ "channel": "daily",
+ "programme": "sport",
+ "date": "2026-12-16",
+ "voice_policy": "distinct_per_speaker",
+ "turns": [
+  {
+   "speaker": "SPK1",
+   "text": "À suivre aujourd'hui, en football:",
+   "en": "Coming up today, in football:",
+   "prosody": {
+    "pause_ms": 240,
+    "rate": 1.02,
+    "pitch": 1.1
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "le Paris Saint-Germain, champion d'Europe,",
+   "en": "«Paris Saint-Germain», the European champions,",
+   "prosody": {
+    "pause_ms": 240,
+    "rate": 1.02,
+    "pitch": 1.075
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "affronte les Sud-Africains de Mamelodi Sundowns en finale de la Coupe intercontinentale,",
+   "en": "face South Africa's «Mamelodi Sundowns» in the final of the Intercontinental Cup,",
+   "prosody": {
+    "pause_ms": 240,
+    "rate": 1.0,
+    "pitch": 1.05
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "au Qatar,",
+   "en": "in Qatar,",
+   "prosody": {
+    "pause_ms": 240,
+    "rate": 0.98,
+    "pitch": 1.025
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "écrivent Ouest-France et Libération.",
+   "en": "«Ouest-France» and «Libération» write.",
+   "prosody": {
+    "pause_ms": 240,
+    "rate": 1.1,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le coup d'envoi est prévu à dix-sept heures, selon Ouest-France et L'Équipe.",
+   "en": "Kick-off is due at five in the afternoon, according to «Ouest-France» and «L'Équipe».",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.02
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Ouest-France précise que Paris remet son titre en jeu, et que Senny Mayulu, vingt ans,",
+   "en": "«Ouest-France» reports that Paris are putting their title on the line, and that «Senny Mayulu», aged 20,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "pourrait disputer son centième match avec le club.",
+   "en": "could play his 100th match for the club.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.04,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "L'Équipe signale que l'entraîneur des Sud-Africains, le Portugais Miguel Cardoso,",
+   "en": "«L'Équipe» points out that the South Africans' Portuguese coach, «Miguel Cardoso»,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.99,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "est passé par le FC Nantes en deux mille dix-huit.",
+   "en": "had a spell at «FC Nantes» in 2018.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.04,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Sur les terrains aussi, chez les femmes:",
+   "en": "Also on the pitch, in the women's game:",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.1
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "en Ligue des champions,",
+   "en": "in the Champions League,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.99,
+    "pitch": 1.075
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "la dernière journée de la phase de ligue se joue ce soir,",
+   "en": "the last round of the league phase is played this evening,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.99,
+    "pitch": 1.05
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "avec l'OL Lyonnes, le PSG et le Paris FC,",
+   "en": "with «OL Lyonnes», «PSG» and «Paris FC»,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.0,
+    "pitch": 1.025
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "écrivent franceinfo et L'Équipe.",
+   "en": "«franceinfo» and «L'Équipe» write.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.06,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "L'Équipe ajoute que le PSG et le Paris FC jouent à vingt et une heures.",
+   "en": "«L'Équipe» adds that «PSG» and «Paris FC» play at nine in the evening.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.02
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Au programme enfin, le judo:",
+   "en": "Last on the agenda, judo:",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "la Fédération française remanie l'encadrement des équipes de France,",
+   "en": "the French federation is reshuffling the coaching set-up of the national teams,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.97,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "écrivent L'Équipe et Ouest-France.",
+   "en": "«L'Équipe» and «Ouest-France» write.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.06,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "L'Équipe précise que son président, Stéphane Nomis,",
+   "en": "«L'Équipe» reports that its president, «Stéphane Nomis»,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.98,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "a annoncé lundi qu'il écartait tous les staffs nationaux,",
+   "en": "announced on Monday that he was removing all the national coaching staffs,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.99,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "à quelques jours du Masters, qui débute vendredi.",
+   "en": "a few days before the Masters, which begins on Friday.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Voilà pour le sport.",
+   "en": "That is it for the sport.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 0.97
+   }
+  }
+ ],
+ "programme_order": 1,
+ "handover": "junction",
+ "title_en": "Today's sport, Wednesday 16 December",
+ "edition": "morning",
+ "region": "fr-FR",
+ "region_label": "France",
+ "headline_en": "Football: PSG face Mamelodi Sundowns in the Intercontinental Cup final in Qatar today",
+ "summary_en": [
+  "Football: PSG face Mamelodi Sundowns in the Intercontinental Cup final in Qatar today",
+  "Football: OL Lyonnes, PSG and Paris FC play the last women's Champions League group games tonight"
+ ]
+}
