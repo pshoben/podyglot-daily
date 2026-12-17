@@ -1,0 +1,560 @@
+{
+ "title": "Le journal du matin, jeudi 17 décembre",
+ "dialect": "fr-FR",
+ "speakers": {
+  "SPK1": {
+   "persona": "fr-FR-daily-news",
+   "wpm": 191,
+   "rate_multiplier": 0.96,
+   "pitch_multiplier": 0.94
+  }
+ },
+ "channel": "daily",
+ "programme": "news",
+ "date": "2026-12-17",
+ "voice_policy": "distinct_per_speaker",
+ "turns": [
+  {
+   "speaker": "SPK1",
+   "text": "Jeudi dix-sept décembre.",
+   "en": "Thursday 17th December.",
+   "prosody": {
+    "pause_ms": 240,
+    "rate": 0.99,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le journal du matin.",
+   "en": "The morning news.",
+   "prosody": {
+    "pause_ms": 240,
+    "rate": 1.04,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "La France rend ce jeudi un hommage national à Ginette Kolinka,",
+   "en": "France is paying a national tribute this Thursday to «Ginette Kolinka»,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 1.08
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "rescapée d'Auschwitz, et sa famille y assistera",
+   "en": "a survivor of Auschwitz, and her family will attend",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.055
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "malgré la présence annoncée du Rassemblement national,",
+   "en": "despite the announced presence of the «Rassemblement national»,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.03
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "écrivent RFI et Le Monde.",
+   "en": "«RFI» and «Le Monde» write.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.09,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "À l'international, le président américain, Donald Trump,",
+   "en": "Internationally, the American President, Donald Trump,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.03,
+    "pitch": 1.08
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "a mis son veto à une loi qui obligeait le ministère de la Justice à publier des documents",
+   "en": "has vetoed a law that required the Justice Department to publish documents",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.055
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "dans l'affaire Epstein,",
+   "en": "in the «Epstein» affair,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.03
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "écrivent Le Monde et franceinfo.",
+   "en": "«Le Monde» and «franceinfo» write.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.1,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "On commence par l'hommage:",
+   "en": "We begin with the tribute:",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.99,
+    "pitch": 1.08
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "selon RFI, Ginette Kolinka,",
+   "en": "according to «RFI», «Ginette Kolinka»,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.97,
+    "pitch": 1.055
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "décédée le neuf décembre à cent un ans,",
+   "en": "who died on 9th December aged 101,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.95,
+    "pitch": 1.03
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "a plusieurs fois critiqué le Rassemblement national.",
+   "en": "criticised the «Rassemblement national» several times.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.07,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "La cérémonie, présidée par Emmanuel Macron,",
+   "en": "The ceremony, chaired by «Emmanuel Macron»,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.98,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "aura lieu aux Invalides à partir de onze heures trente,",
+   "en": "will take place at «Les Invalides» from half past eleven in the morning,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.96,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "écrit franceinfo.",
+   "en": "«franceinfo» writes.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.04,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le Figaro écrit que le président de la République",
+   "en": "«Le Figaro» writes that the President of the Republic",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.04,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "n'a traditionnellement pas à faire le tri des élus invités,",
+   "en": "traditionally does not have to vet the elected officials who are invited,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "mais que les familles jouent un rôle important dans l'organisation de ces hommages.",
+   "en": "but that families play an important role in organising these tributes.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.1,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "On passe à autre chose, aux États-Unis:",
+   "en": "Moving on, in the United States:",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.08
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le Monde précise que le texte devait permettre",
+   "en": "«Le Monde» points out that the law was meant to allow",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.055
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "aux victimes de l'affaire, aux magistrats et aux membres du Congrès de poursuivre le ministère de la Justice",
+   "en": "the victims of the affair, magistrates and members of Congress to sue the Justice Department",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.03
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "s'il entravait la publication de tout document.",
+   "en": "if it obstructed the publication of any document.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.07,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "franceinfo ajoute que le président américain",
+   "en": "«franceinfo» adds that the American President",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 1.08
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "en a informé les élus de la Chambre des représentants par une lettre,",
+   "en": "told the members of the House of Representatives by letter,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.98,
+    "pitch": 1.055
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "quelques minutes avant la date limite de promulgation du texte,",
+   "en": "a few minutes before the deadline for enacting the text,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.99,
+    "pitch": 1.03
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "fixée à minuit.",
+   "en": "set at midnight.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.08,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Dans le reste de l'actualité, la présidentielle:",
+   "en": "In other news, the presidential race:",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.1
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "la Cour de cassation a refusé mercredi soir de transmettre au Conseil constitutionnel",
+   "en": "the Court of Cassation on Wednesday evening refused to refer to the Constitutional Council",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.0,
+    "pitch": 1.075
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "la question prioritaire de constitutionnalité de Marine Le Pen,",
+   "en": "a constitutional challenge raised by «Marine Le Pen»,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.99,
+    "pitch": 1.05
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "candidate d'extrême droite, et son pourvoi sera examiné le quatre mars,",
+   "en": "a far-right candidate, and her appeal will be heard on 4th March,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.025
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "écrivent RFI et Libération.",
+   "en": "«RFI» and «Libération» write.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.06,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Libération rappelle que la candidate a été condamnée en appel en juillet",
+   "en": "«Libération» recalls that the candidate was convicted on appeal in July",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.04,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "dans l'affaire des assistants parlementaires européens du Front national, et que la décision définitive sera rendue début avril,",
+   "en": "in the case of the National Front's European Parliament assistants, and that the final decision will be handed down in early April,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "juste avant le premier tour de l'élection.",
+   "en": "just before the first round of the election.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.06,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le Figaro écrit que Jean-Luc Mélenchon, le candidat insoumis,",
+   "en": "«Le Figaro» writes that «Jean-Luc Mélenchon», the «La France insoumise» candidate,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "s'est dit très surpris par ce calendrier judiciaire,",
+   "en": "said he was very surprised by this judicial timetable,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.98,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "qui risque selon lui de peser sur le scrutin.",
+   "en": "which in his view risks weighing on the vote.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.08,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "En France, Parcoursup:",
+   "en": "In France, «Parcoursup»:",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.03,
+    "pitch": 1.08
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "la plateforme d'orientation des lycéens ouvre ce jeudi sa carte des formations",
+   "en": "the platform that guides high-school students toward higher education opens its map of courses this Thursday",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.99,
+    "pitch": 1.055
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "pour la session deux mille vingt-sept,",
+   "en": "for the 2027 intake,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.98,
+    "pitch": 1.03
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "écrivent Ouest-France et Le Figaro.",
+   "en": "«Ouest-France» and «Le Figaro» write.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.09,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Ouest-France précise que les inscriptions pourront ensuite avoir lieu à partir du dix-huit janvier.",
+   "en": "«Ouest-France» points out that registrations can then begin from 18th January.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.98,
+    "pitch": 1.02
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "franceinfo ajoute que des psychologues de l'Éducation nationale",
+   "en": "«franceinfo» adds that psychologists from the National Education system",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.99,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "aident les lycéens indécis dans les centres d'information et d'orientation.",
+   "en": "are helping undecided high-school students at the information and guidance centres.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.07,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Pour finir, le président algérien, Abdelmadjid Tebboune,",
+   "en": "And finally, the Algerian President, «Abdelmadjid Tebboune»,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.0,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "a relancé la France sur l'indemnisation des victimes des essais nucléaires,",
+   "en": "has again pressed France on compensation for the victims of nuclear tests,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.98,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "écrivent Le Monde et France 24.",
+   "en": "«Le Monde» and «France 24» write.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.06,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "France 24 précise que le gouvernement français a saisi le Conseil constitutionnel",
+   "en": "«France 24» points out that the French government has taken the case to the Constitutional Council",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "après l'adoption d'une loi facilitant l'indemnisation des victimes des essais menés en Algérie et en Polynésie",
+   "en": "after the adoption of a law making it easier to compensate the victims of tests carried out in Algeria and French Polynesia",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "entre mille neuf cent soixante et mille neuf cent quatre-vingt-seize.",
+   "en": "between 1960 and 1996.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.07,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Voilà pour l'essentiel.",
+   "en": "That is the main news.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 0.97
+   }
+  }
+ ],
+ "programme_order": 0,
+ "handover": "junction",
+ "title_en": "The morning news, Thursday 17 December",
+ "edition": "morning",
+ "region": "fr-FR",
+ "region_label": "France",
+ "headline_en": "France holds a national tribute today at Les Invalides to Auschwitz survivor Ginette Kolinka; her family will attend despite the announced presence of the Rassemblement national",
+ "summary_en": [
+  "France holds a national tribute today at Les Invalides to Auschwitz survivor Ginette Kolinka; her family will attend despite the announced presence of the Rassemblement national",
+  "Donald Trump vetoes a law that would have forced the Justice Department to publish documents in the Epstein affair",
+  "Court of Cassation rejects Marine Le Pen's constitutional question on Wednesday evening; her appeal will be heard on 4 March"
+ ]
+}
