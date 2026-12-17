@@ -1,0 +1,169 @@
+{
+ "title": "Le sport, jeudi 17 décembre",
+ "dialect": "fr-FR",
+ "speakers": {
+  "SPK1": {
+   "persona": "fr-FR-daily-sport",
+   "wpm": 191,
+   "rate_multiplier": 1.05,
+   "pitch_multiplier": 1.17
+  }
+ },
+ "channel": "daily",
+ "programme": "sport",
+ "date": "2026-12-17",
+ "voice_policy": "distinct_per_speaker",
+ "turns": [
+  {
+   "speaker": "SPK1",
+   "text": "Au programme aujourd'hui, en football:",
+   "en": "Coming up today, in football:",
+   "prosody": {
+    "pause_ms": 240,
+    "rate": 1.02,
+    "pitch": 1.08
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "l'AS Monaco reçoit les Gibraltariens de Lincoln Red Imps",
+   "en": "«AS Monaco» host Gibraltar's Lincoln Red Imps",
+   "prosody": {
+    "pause_ms": 240,
+    "rate": 0.99,
+    "pitch": 1.055
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "pour la sixième et dernière journée de la phase de ligue de la Ligue Conférence,",
+   "en": "in the sixth and final round of the league phase in the Conference League,",
+   "prosody": {
+    "pause_ms": 240,
+    "rate": 0.98,
+    "pitch": 1.03
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "écrivent Ouest-France et L'Équipe.",
+   "en": "«Ouest-France» and «L'Équipe» write.",
+   "prosody": {
+    "pause_ms": 240,
+    "rate": 1.09,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "L'Équipe précise que le coup d'envoi est prévu",
+   "en": "«L'Équipe» points out that kick-off is due",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.99,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "ce soir à vingt et une heures, au stade Louis-II.",
+   "en": "this evening at nine, at the «Louis-II» stadium.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.07,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le journal ajoute que le club gibraltarien dispose d'un budget annuel d'un million deux cent mille euros, et que certains de ses joueurs exercent un second métier.",
+   "en": "The paper adds that the Gibraltar club has an annual budget of 1.2 million euros, and that some of its players have a second job.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 1.02
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Sur les terrains aussi, en ski alpin:",
+   "en": "Also out on the slopes, in alpine skiing:",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.04,
+    "pitch": 1.08
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "la Coupe du monde fait étape à Val Gardena, en Italie,",
+   "en": "the World Cup stops at «Val Gardena», in Italy,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.055
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "du dix-sept au dix-neuf décembre,",
+   "en": "from 17th to 19th December,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.0,
+    "pitch": 1.03
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "écrivent L'Équipe et Ouest-France.",
+   "en": "«L'Équipe» and «Ouest-France» write.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.09,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "L'Équipe précise que les spécialistes de la vitesse",
+   "en": "«L'Équipe» points out that the speed specialists",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.98,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "enchaînent à Val Gardena deux descentes et un super-G en trois jours, à partir d'aujourd'hui.",
+   "en": "take on two downhills and a super-G over three days at «Val Gardena», starting today.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Voilà pour le sport.",
+   "en": "That is it for the sport.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 0.97
+   }
+  }
+ ],
+ "programme_order": 1,
+ "handover": "junction",
+ "title_en": "Today's sport, Thursday 17 December",
+ "edition": "morning",
+ "region": "fr-FR",
+ "region_label": "France",
+ "headline_en": "Football: AS Monaco host Gibraltar's Lincoln Red Imps in the Conference League tonight",
+ "summary_en": [
+  "Football: AS Monaco host Gibraltar's Lincoln Red Imps in the Conference League tonight",
+  "Alpine skiing: the World Cup is at Val Gardena in Italy from 17 to 19 December, with two downhills and a super-G"
+ ]
+}

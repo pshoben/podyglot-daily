@@ -1,0 +1,72 @@
+{
+ "schema": 1,
+ "channel": "daily",
+ "dialect": "fr-FR",
+ "date": "2026-12-17",
+ "episodes": [
+  {
+   "id": "fr-FR-Le journal du matin, jeudi 17 décembre",
+   "file": "podcast-daily-2026-12-17-morning-news-fr-FR.json",
+   "bytes": 14321,
+   "sha256": "503edf3a253e248a535c5c296e476a56cf13b38b58bd829206dd6c1e2e2b886d",
+   "date": "2026-12-17",
+   "edition": "morning",
+   "programme": "news",
+   "programme_order": 0,
+   "segment_order": null,
+   "region": "fr-FR",
+   "region_label": "France",
+   "title": "Le journal du matin, jeudi 17 décembre",
+   "title_en": "The morning news, Thursday 17 December",
+   "headline_en": "France holds a national tribute today at Les Invalides to Auschwitz survivor Ginette Kolinka; her family will attend despite the announced presence of the Rassemblement national",
+   "summary_en": [
+    "France holds a national tribute today at Les Invalides to Auschwitz survivor Ginette Kolinka; her family will attend despite the announced presence of the Rassemblement national",
+    "Donald Trump vetoes a law that would have forced the Justice Department to publish documents in the Epstein affair",
+    "Court of Cassation rejects Marine Le Pen's constitutional question on Wednesday evening; her appeal will be heard on 4 March"
+   ]
+  },
+  {
+   "id": "fr-FR-Le sport, jeudi 17 décembre",
+   "file": "podcast-daily-2026-12-17-morning-sport-fr-FR.json",
+   "bytes": 4302,
+   "sha256": "367149a7ce60810195e6cc55471980aa3071c8ac2f7c2e3c3e883f77ebe672e0",
+   "date": "2026-12-17",
+   "edition": "morning",
+   "programme": "sport",
+   "programme_order": 1,
+   "segment_order": null,
+   "region": "fr-FR",
+   "region_label": "France",
+   "title": "Le sport, jeudi 17 décembre",
+   "title_en": "Today's sport, Thursday 17 December",
+   "headline_en": "Football: AS Monaco host Gibraltar's Lincoln Red Imps in the Conference League tonight",
+   "summary_en": [
+    "Football: AS Monaco host Gibraltar's Lincoln Red Imps in the Conference League tonight",
+    "Alpine skiing: the World Cup is at Val Gardena in Italy from 17 to 19 December, with two downhills and a super-G"
+   ]
+  },
+  {
+   "id": "fr-FR-La météo, jeudi 17 décembre",
+   "file": "podcast-daily-2026-12-17-morning-weather-fr-FR.json",
+   "bytes": 6069,
+   "sha256": "38b6519fc336d001c4109e046eba142f4301a2cabc961c1fa62405e4dd944769",
+   "date": "2026-12-17",
+   "edition": "morning",
+   "programme": "weather",
+   "programme_order": 2,
+   "segment_order": null,
+   "region": "fr-FR",
+   "region_label": "France",
+   "title": "La météo, jeudi 17 décembre",
+   "title_en": "Today's weather, Thursday 17 December",
+   "headline_en": "Rain in Marseille, drizzle in Bordeaux, Paris and Lille, overcast in Lyon and Strasbourg today, per the Météo-France models",
+   "summary_en": [
+    "Rain in Marseille, drizzle in Bordeaux, Paris and Lille, overcast in Lyon and Strasbourg today, per the Météo-France models",
+    "Marseille today: rain, 14 to 16 degrees"
+   ]
+  }
+ ],
+ "content": "100ab85fdac7345c7efb938ef3c1d970c2fcaab21c758496022ba30f286ed857",
+ "rev": 1,
+ "updated": "2026-12-17T06:26:07.225Z"
+}
