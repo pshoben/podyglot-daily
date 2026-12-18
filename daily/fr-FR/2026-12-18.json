@@ -1,0 +1,72 @@
+{
+ "schema": 1,
+ "channel": "daily",
+ "dialect": "fr-FR",
+ "date": "2026-12-18",
+ "episodes": [
+  {
+   "id": "fr-FR-Le journal du matin, vendredi 18 décembre",
+   "file": "podcast-daily-2026-12-18-morning-news-fr-FR.json",
+   "bytes": 11616,
+   "sha256": "48e7d21923629e0b44e19bee2895c9136448148e431c4c9306afd42819fef0c0",
+   "date": "2026-12-18",
+   "edition": "morning",
+   "programme": "news",
+   "programme_order": 0,
+   "segment_order": null,
+   "region": "fr-FR",
+   "region_label": "France",
+   "title": "Le journal du matin, vendredi 18 décembre",
+   "title_en": "The morning news, Friday 18 December",
+   "headline_en": "Saturday's mobilisation day: Interior Minister Laurent Nuñez announces 70,000 police and gendarmes, no city-centre demonstration tolerated, and a Paris route ban",
+   "summary_en": [
+    "Saturday's mobilisation day: Interior Minister Laurent Nuñez announces 70,000 police and gendarmes, no city-centre demonstration tolerated, and a Paris route ban",
+    "The US Congress overrides Donald Trump's veto of the Epstein transparency law",
+    "Israeli Prime Minister Gadi Eisenkot and Ukrainian President Volodymyr Zelensky speak by phone"
+   ]
+  },
+  {
+   "id": "fr-FR-Le sport, vendredi 18 décembre",
+   "file": "podcast-daily-2026-12-18-morning-sport-fr-FR.json",
+   "bytes": 7309,
+   "sha256": "1fe3989b72c0a1b09eba48fc692c021a57d14096dbf22ed655743e89a76d7bc7",
+   "date": "2026-12-18",
+   "edition": "morning",
+   "programme": "sport",
+   "programme_order": 1,
+   "segment_order": null,
+   "region": "fr-FR",
+   "region_label": "France",
+   "title": "Le sport, vendredi 18 décembre",
+   "title_en": "Today's sport, Friday 18 December",
+   "headline_en": "Handball: France's women face Norway in the European Championship semi-final this evening at 8:30",
+   "summary_en": [
+    "Handball: France's women face Norway in the European Championship semi-final this evening at 8:30",
+    "Football: Lorient visit Stade Bordelais in the French Cup round of 64 this evening at 8:45"
+   ]
+  },
+  {
+   "id": "fr-FR-La météo, vendredi 18 décembre",
+   "file": "podcast-daily-2026-12-18-morning-weather-fr-FR.json",
+   "bytes": 6494,
+   "sha256": "be04732d18185aa2d024c3a9315539c6523a6bce8bd498eaef8e2934ed9c515f",
+   "date": "2026-12-18",
+   "edition": "morning",
+   "programme": "weather",
+   "programme_order": 2,
+   "segment_order": null,
+   "region": "fr-FR",
+   "region_label": "France",
+   "title": "La météo, vendredi 18 décembre",
+   "title_en": "Today's weather, Friday 18 December",
+   "headline_en": "Rain in Marseille, light rain in Bordeaux, drizzle in Lyon, Paris and Lille, overcast in Strasbourg today, per the Météo-France models",
+   "summary_en": [
+    "Rain in Marseille, light rain in Bordeaux, drizzle in Lyon, Paris and Lille, overcast in Strasbourg today, per the Météo-France models",
+    "Strasbourg today: overcast, 4 to 9 degrees"
+   ]
+  }
+ ],
+ "content": "c6fd2ffab0a7d38b158380ecf696c0d994d31c471958fe027dd0a6222f7a35a9",
+ "rev": 1,
+ "updated": "2026-12-18T06:24:53.189Z"
+}

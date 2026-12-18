@@ -5,6 +5,67 @@
  "base": "https://pshoben.github.io/podyglot-daily/",
  "episodes": [
   {
+   "id": "fr-FR-Le journal du matin, vendredi 18 décembre",
+   "file": "podcast-daily-2026-12-18-morning-news-fr-FR.json",
+   "bytes": 11616,
+   "sha256": "48e7d21923629e0b44e19bee2895c9136448148e431c4c9306afd42819fef0c0",
+   "date": "2026-12-18",
+   "edition": "morning",
+   "programme": "news",
+   "programme_order": 0,
+   "segment_order": null,
+   "region": "fr-FR",
+   "region_label": "France",
+   "title": "Le journal du matin, vendredi 18 décembre",
+   "title_en": "The morning news, Friday 18 December",
+   "headline_en": "Saturday's mobilisation day: Interior Minister Laurent Nuñez announces 70,000 police and gendarmes, no city-centre demonstration tolerated, and a Paris route ban",
+   "summary_en": [
+    "Saturday's mobilisation day: Interior Minister Laurent Nuñez announces 70,000 police and gendarmes, no city-centre demonstration tolerated, and a Paris route ban",
+    "The US Congress overrides Donald Trump's veto of the Epstein transparency law",
+    "Israeli Prime Minister Gadi Eisenkot and Ukrainian President Volodymyr Zelensky speak by phone"
+   ]
+  },
+  {
+   "id": "fr-FR-Le sport, vendredi 18 décembre",
+   "file": "podcast-daily-2026-12-18-morning-sport-fr-FR.json",
+   "bytes": 7309,
+   "sha256": "1fe3989b72c0a1b09eba48fc692c021a57d14096dbf22ed655743e89a76d7bc7",
+   "date": "2026-12-18",
+   "edition": "morning",
+   "programme": "sport",
+   "programme_order": 1,
+   "segment_order": null,
+   "region": "fr-FR",
+   "region_label": "France",
+   "title": "Le sport, vendredi 18 décembre",
+   "title_en": "Today's sport, Friday 18 December",
+   "headline_en": "Handball: France's women face Norway in the European Championship semi-final this evening at 8:30",
+   "summary_en": [
+    "Handball: France's women face Norway in the European Championship semi-final this evening at 8:30",
+    "Football: Lorient visit Stade Bordelais in the French Cup round of 64 this evening at 8:45"
+   ]
+  },
+  {
+   "id": "fr-FR-La météo, vendredi 18 décembre",
+   "file": "podcast-daily-2026-12-18-morning-weather-fr-FR.json",
+   "bytes": 6494,
+   "sha256": "be04732d18185aa2d024c3a9315539c6523a6bce8bd498eaef8e2934ed9c515f",
+   "date": "2026-12-18",
+   "edition": "morning",
+   "programme": "weather",
+   "programme_order": 2,
+   "segment_order": null,
+   "region": "fr-FR",
+   "region_label": "France",
+   "title": "La météo, vendredi 18 décembre",
+   "title_en": "Today's weather, Friday 18 December",
+   "headline_en": "Rain in Marseille, light rain in Bordeaux, drizzle in Lyon, Paris and Lille, overcast in Strasbourg today, per the Météo-France models",
+   "summary_en": [
+    "Rain in Marseille, light rain in Bordeaux, drizzle in Lyon, Paris and Lille, overcast in Strasbourg today, per the Météo-France models",
+    "Strasbourg today: overcast, 4 to 9 degrees"
+   ]
+  },
+  {
    "id": "fr-FR-Le journal du matin, jeudi 17 décembre",
    "file": "podcast-daily-2026-12-17-morning-news-fr-FR.json",
    "bytes": 14321,
@@ -714,47 +775,6 @@
    "summary_en": [
     "Marseille today: overcast, 9 to 15 degrees, wind up to 10 km/h, per the Météo-France models",
     "Bordeaux today: overcast, 3 to 11 degrees, wind up to 8 km/h, per the Météo-France models"
-   ]
-  },
-  {
-   "id": "fr-FR-Le journal du matin, mercredi 2 décembre",
-   "file": "podcast-daily-2026-12-02-morning-news-fr-FR.json",
-   "bytes": 10133,
-   "sha256": "7cef5f839a625da46ee8ac162ecfc4c4b6ce6ee3e6201955ae5bd614e485e6ac",
-   "date": "2026-12-02",
-   "edition": "morning",
-   "programme": "news",
-   "programme_order": 0,
-   "segment_order": null,
-   "region": "fr-FR",
-   "region_label": "France",
-   "title": "Le journal du matin, mercredi 2 décembre",
-   "title_en": "The morning news, Wednesday 2 December",
-   "headline_en": "Prime Minister Sébastien Lecornu wants the 2027 budget adopted before Christmas and does not rule out using the 49.3, Le Monde and franceinfo report",
-   "summary_en": [
-    "Prime Minister Sébastien Lecornu wants the 2027 budget adopted before Christmas and does not rule out using the 49.3, Le Monde and franceinfo report",
-    "The American investor Warren Buffett has died at the age of 96, Le Monde, Le Figaro and franceinfo report",
-    "President Emmanuel Macron does not rule out running again in 2032, Le Monde and Le Figaro report"
-   ]
-  },
-  {
-   "id": "fr-FR-La météo, mercredi 2 décembre",
-   "file": "podcast-daily-2026-12-02-morning-weather-fr-FR.json",
-   "bytes": 5997,
-   "sha256": "b60dbfc90e4b877e4c0701a1283822a467fd3e626ccc6c9ca7150725d67578e0",
-   "date": "2026-12-02",
-   "edition": "morning",
-   "programme": "weather",
-   "programme_order": 2,
-   "segment_order": null,
-   "region": "fr-FR",
-   "region_label": "France",
-   "title": "La météo, mercredi 2 décembre",
-   "title_en": "Today's weather, Wednesday 2 December",
-   "headline_en": "Marseille today: overcast, 8 to 15 degrees, wind up to 13 km/h, per the Météo-France models",
-   "summary_en": [
-    "Marseille today: overcast, 8 to 15 degrees, wind up to 13 km/h, per the Météo-France models",
-    "Bordeaux today: overcast, 5 to 12 degrees, wind up to 9 km/h, per the Météo-France models"
    ]
   }
  ]
