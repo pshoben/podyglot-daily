@@ -1,0 +1,460 @@
+{
+ "title": "Le journal du matin, vendredi 18 décembre",
+ "dialect": "fr-FR",
+ "speakers": {
+  "SPK1": {
+   "persona": "fr-FR-daily-news",
+   "wpm": 191,
+   "rate_multiplier": 0.96,
+   "pitch_multiplier": 0.94
+  }
+ },
+ "channel": "daily",
+ "programme": "news",
+ "date": "2026-12-18",
+ "voice_policy": "distinct_per_speaker",
+ "turns": [
+  {
+   "speaker": "SPK1",
+   "text": "Vendredi dix-huit décembre. Le journal du matin.",
+   "en": "Friday 18th December. The morning news.",
+   "prosody": {
+    "pause_ms": 240,
+    "rate": 1.0,
+    "pitch": 1.02
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Samedi dix-neuf décembre, journée de mobilisation en France:",
+   "en": "Saturday 19th December is a day of mobilization in France:",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.08
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "le ministre de l'Intérieur, Laurent Nuñez,",
+   "en": "the Interior Minister, «Laurent Nuñez»,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.055
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "a annoncé jeudi soixante-dix mille policiers et gendarmes mobilisés dans tout le pays,",
+   "en": "announced on Thursday that seventy thousand police officers and gendarmes will be deployed across the country,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.0,
+    "pitch": 1.03
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "écrivent franceinfo et Le Monde.",
+   "en": "«franceinfo» and «Le Monde» write.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.1,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "À l'international, le Congrès américain a surmonté jeudi",
+   "en": "Internationally, the US Congress on Thursday overrode",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.04,
+    "pitch": 1.08
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "le veto du président Donald Trump",
+   "en": "the veto of the American President, Donald Trump,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.055
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "sur la loi de transparence dans l'affaire Epstein,",
+   "en": "on the transparency law in the «Epstein» affair,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.98,
+    "pitch": 1.03
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "écrivent Le Monde et Libération.",
+   "en": "«Le Monde» and «Libération» write.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.09,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "On commence par la mobilisation:",
+   "en": "We begin with the mobilization:",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.03,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "franceinfo rapporte que Laurent Nuñez a affirmé que les forces de l'ordre seraient intraitables,",
+   "en": "«franceinfo» reports that «Laurent Nuñez» said the security forces would be uncompromising,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "en évoquant de nombreux appels sur les réseaux sociaux à tonalité insurrectionnelle.",
+   "en": "citing many calls on social networks with an insurrectional tone.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.07,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "franceinfo précise qu'aucune manifestation ne sera tolérée en centre-ville ce samedi.",
+   "en": "«franceinfo» adds that no demonstration will be tolerated in city centres this Saturday.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.02
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le Figaro écrit qu'à Paris,",
+   "en": "«Le Figaro» writes that in Paris,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.1
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "le parcours entre République et Nation",
+   "en": "the route between «République» and «Nation»",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.98,
+    "pitch": 1.075
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "proposé par les manifestants",
+   "en": "proposed by the demonstrators",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.05
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "a été interdit par la préfecture de police,",
+   "en": "has been banned by the police prefecture,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.025
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "qui lui préfère un rassemblement statique",
+   "en": "which prefers a static gathering",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.0
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "sur le cours de Vincennes.",
+   "en": "on the «Cours de Vincennes».",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.09,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le Figaro ajoute qu'Emmanuel Macron doit présider",
+   "en": "«Le Figaro» adds that Emmanuel Macron is due to chair",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "ce vendredi un conseil de défense et de sécurité nationale,",
+   "en": "a national defence and security council this Friday,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.98,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "pour la journée de samedi, classée à haut risque par les autorités.",
+   "en": "for Saturday, a day classed as high risk by the authorities.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.09,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "On passe à autre chose, aux États-Unis:",
+   "en": "Moving on, in the United States:",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.1
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le Monde précise que le Sénat et la Chambre des représentants",
+   "en": "«Le Monde» points out that the Senate and the House of Representatives",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.99,
+    "pitch": 1.075
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "ont donné force de loi au texte",
+   "en": "gave the text the force of law",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.05
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "par deux votes bipartisans quasi unanimes,",
+   "en": "in two near-unanimous bipartisan votes,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.99,
+    "pitch": 1.025
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "pour surmonter les entraves du ministère de la Justice à la publication des archives de l'affaire.",
+   "en": "to overcome the Justice Department's obstruction of the publication of the affair's archives.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.08,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Libération rappelle que Donald Trump avait mis son veto mercredi seize décembre à ce texte,",
+   "en": "«Libération» recalls that Donald Trump had vetoed the text on Wednesday 16th December,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.98,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "adopté par les députés en décembre.",
+   "en": "after the House adopted it in December.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.07,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Dans le reste de l'actualité, la diplomatie:",
+   "en": "In other news, diplomacy:",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.08
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "le nouveau Premier ministre israélien, Gadi Eisenkot, et le président ukrainien, Volodymyr Zelensky,",
+   "en": "Israel's new Prime Minister, «Gadi Eisenkot», and Ukraine's President, «Volodymyr Zelensky»,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.99,
+    "pitch": 1.055
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "se sont entretenus au téléphone,",
+   "en": "spoke by phone,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.03
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "écrivent franceinfo et Ouest-France.",
+   "en": "«franceinfo» and «Ouest-France» write.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.06,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "franceinfo précise que, selon un communiqué de son cabinet,",
+   "en": "«franceinfo» points out that, according to a statement from his office,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.04,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "le dirigeant israélien souhaite poursuivre le développement des relations entre Israël et l'Ukraine,",
+   "en": "the Israeli leader wants to continue developing relations between Israel and Ukraine,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.0,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "et que les deux hommes sont convenus de se rencontrer prochainement.",
+   "en": "and that the two men agreed to meet soon.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.1,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Pour finir, Amazon:",
+   "en": "And finally, Amazon:",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.04,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "le groupe lance la livraison de produits frais en Île-de-France et met fin à son partenariat avec Monoprix,",
+   "en": "the company is launching fresh food delivery in the Paris region and ending its partnership with «Monoprix»,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "écrivent Le Monde et Le Figaro.",
+   "en": "«Le Monde» and «Le Figaro» write.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.08,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le Figaro précise que le service livrera en quatre heures,",
+   "en": "«Le Figaro» points out that the service will deliver within four hours,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "d'abord dans la région parisienne hors Seine-et-Marne,",
+   "en": "at first in the Paris region excluding «Seine-et-Marne»,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "et qu'il devrait ensuite gagner de nouvelles grandes villes.",
+   "en": "and that it should then reach more large cities.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.06,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Voilà pour l'essentiel.",
+   "en": "That is the main news.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 0.97
+   }
+  }
+ ],
+ "programme_order": 0,
+ "handover": "junction",
+ "title_en": "The morning news, Friday 18 December",
+ "edition": "morning",
+ "region": "fr-FR",
+ "region_label": "France",
+ "headline_en": "Saturday's mobilisation day: Interior Minister Laurent Nuñez announces 70,000 police and gendarmes, no city-centre demonstration tolerated, and a Paris route ban",
+ "summary_en": [
+  "Saturday's mobilisation day: Interior Minister Laurent Nuñez announces 70,000 police and gendarmes, no city-centre demonstration tolerated, and a Paris route ban",
+  "The US Congress overrides Donald Trump's veto of the Epstein transparency law",
+  "Israeli Prime Minister Gadi Eisenkot and Ukrainian President Volodymyr Zelensky speak by phone"
+ ]
+}
