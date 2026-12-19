@@ -1,0 +1,72 @@
+{
+ "schema": 1,
+ "channel": "daily",
+ "dialect": "fr-FR",
+ "date": "2026-12-19",
+ "episodes": [
+  {
+   "id": "fr-FR-Le journal du matin, samedi 19 décembre",
+   "file": "podcast-daily-2026-12-19-morning-news-fr-FR.json",
+   "bytes": 11268,
+   "sha256": "0f703a0201ad810a7581a3e6382724937663f2ec3cd612ac7b031333bcb7d4bc",
+   "date": "2026-12-19",
+   "edition": "morning",
+   "programme": "news",
+   "programme_order": 0,
+   "segment_order": null,
+   "region": "fr-FR",
+   "region_label": "France",
+   "title": "Le journal du matin, samedi 19 décembre",
+   "title_en": "The morning news, Saturday 19 December",
+   "headline_en": "The 2027 State and Social Security budgets are definitively adopted on Friday evening after the last censure motions are rejected",
+   "summary_en": [
+    "The 2027 State and Social Security budgets are definitively adopted on Friday evening after the last censure motions are rejected",
+    "Israeli Prime Minister Gadi Eisenkot says Israel will not leave Gaza in the near future",
+    "The court confirms the ban on the République to Nation route in Paris for Saturday's mobilisation against the cost of living"
+   ]
+  },
+  {
+   "id": "fr-FR-Le sport, samedi 19 décembre",
+   "file": "podcast-daily-2026-12-19-morning-sport-fr-FR.json",
+   "bytes": 5577,
+   "sha256": "4c213ade7cde6aa7a12e70fdb3aa199b5cc56b2c797ce0bcca08c3d7f0519df4",
+   "date": "2026-12-19",
+   "edition": "morning",
+   "programme": "sport",
+   "programme_order": 1,
+   "segment_order": null,
+   "region": "fr-FR",
+   "region_label": "France",
+   "title": "Le sport, samedi 19 décembre",
+   "title_en": "Today's sport, Saturday 19 December",
+   "headline_en": "Football: Paris Saint-Germain visit Milizac in the French Cup round of 64 on Saturday evening at 9:00, with Lucas Chevalier in goal",
+   "summary_en": [
+    "Football: Paris Saint-Germain visit Milizac in the French Cup round of 64 on Saturday evening at 9:00, with Lucas Chevalier in goal",
+    "Rugby: Racing 92 host Vannes in the Top 14 on Saturday at 4:35 in the afternoon"
+   ]
+  },
+  {
+   "id": "fr-FR-La météo, samedi 19 décembre",
+   "file": "podcast-daily-2026-12-19-morning-weather-fr-FR.json",
+   "bytes": 6296,
+   "sha256": "cf69d7395677dccd1c0519d7d8aa68c27cebc50ff9a6351bea61f44276fd8b03",
+   "date": "2026-12-19",
+   "edition": "morning",
+   "programme": "weather",
+   "programme_order": 2,
+   "segment_order": null,
+   "region": "fr-FR",
+   "region_label": "France",
+   "title": "La météo, samedi 19 décembre",
+   "title_en": "Today's weather, Saturday 19 December",
+   "headline_en": "Rain or drizzle in all six cities today, heavy in Lyon, per the Météo-France models",
+   "summary_en": [
+    "Rain or drizzle in all six cities today, heavy in Lyon, per the Météo-France models",
+    "Lyon today: heavy rain, 9 to 12 degrees"
+   ]
+  }
+ ],
+ "content": "53607b80763c377b4ba443b67063fd85f0ed6c80ea7d4b13451509212c3d3e0b",
+ "rev": 1,
+ "updated": "2026-12-19T06:31:21.243Z"
+}

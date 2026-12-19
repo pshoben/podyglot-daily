@@ -1,0 +1,279 @@
+{
+ "title": "La météo, samedi 19 décembre",
+ "dialect": "fr-FR",
+ "speakers": {
+  "SPK1": {
+   "persona": "fr-FR-daily-weather",
+   "wpm": 191,
+   "rate_multiplier": 0.75,
+   "pitch_multiplier": 0.63
+  }
+ },
+ "channel": "daily",
+ "programme": "weather",
+ "date": "2026-12-19",
+ "voice_policy": "distinct_per_speaker",
+ "turns": [
+  {
+   "speaker": "SPK1",
+   "text": "Pluie ou bruine sur nos six villes aujourd'hui,",
+   "en": "Rain or drizzle across our six cities today,",
+   "prosody": {
+    "pause_ms": 240,
+    "rate": 0.99,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "forte à Lyon,",
+   "en": "heavy in «Lyon»,",
+   "prosody": {
+    "pause_ms": 240,
+    "rate": 0.99,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "comme le prévoient les modèles de Météo-France.",
+   "en": "as the «Météo-France» models forecast.",
+   "prosody": {
+    "pause_ms": 240,
+    "rate": 1.06,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "À Lyon, la pluie est forte,",
+   "en": "In «Lyon», the rain is heavy,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.03,
+    "pitch": 1.08
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "et il fera de neuf à douze degrés;",
+   "en": "and it will be nine to twelve degrees;",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.055
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "c'est aussi là que le vent maximal est le plus élevé,",
+   "en": "it is also where the maximum wind is highest,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.99,
+    "pitch": 1.03
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "avec trente-cinq kilomètres par heure.",
+   "en": "at thirty-five kilometres an hour.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.08,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Marseille a de la pluie faible et un vent de vingt-neuf kilomètres par heure;",
+   "en": "«Marseille» has light rain and winds of up to twenty-nine kilometres an hour;",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.04,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "il y fera de neuf à seize degrés,",
+   "en": "it will be nine to sixteen degrees there,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.99,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "la maximale la plus haute de la liste.",
+   "en": "the highest maximum on the list.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.1,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "À Lille, la pluie est faible;",
+   "en": "In «Lille», the rain is light;",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "le vent se fixe à vingt-huit kilomètres par heure,",
+   "en": "the wind settles at twenty-eight kilometres an hour,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.99,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "et les températures iront de huit à douze degrés.",
+   "en": "and temperatures will run from eight to twelve degrees.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.06,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "À Paris, il pleut et le vent n'ira pas plus loin que vingt-six kilomètres par heure;",
+   "en": "In «Paris», it is raining and the wind will go no further than twenty-six kilometres an hour;",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.98,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "le thermomètre affichera de neuf à douze degrés.",
+   "en": "the thermometer will read nine to twelve degrees.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.07,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "À Bordeaux, il pleut,",
+   "en": "In «Bordeaux», it is raining,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 1.08
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "et le minimum de dix degrés est le plus haut des six;",
+   "en": "and the low of ten degrees is the highest of the six;",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.99,
+    "pitch": 1.055
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "le maximum est de quatorze,",
+   "en": "the high is fourteen,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.99,
+    "pitch": 1.03
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "avec un vent à vingt-cinq kilomètres par heure.",
+   "en": "with winds of up to twenty-five kilometres an hour.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.09,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "À Strasbourg, il bruine:",
+   "en": "In «Strasbourg», it is drizzling:",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.1
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "quatre degrés pour le minimum, le plus bas des six,",
+   "en": "a low of four degrees, the lowest of the six,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.075
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "et douze pour le maximum;",
+   "en": "and a high of twelve;",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.05
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "le vent le plus faible de la liste souffle ici,",
+   "en": "the weakest wind on the list blows here,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.025
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "vingt-quatre kilomètres par heure.",
+   "en": "at twenty-four kilometres an hour.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.06,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Voilà pour la météo.",
+   "en": "That is it for the weather.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 0.97
+   }
+  }
+ ],
+ "programme_order": 2,
+ "handover": "junction",
+ "title_en": "Today's weather, Saturday 19 December",
+ "edition": "morning",
+ "region": "fr-FR",
+ "region_label": "France",
+ "headline_en": "Rain or drizzle in all six cities today, heavy in Lyon, per the Météo-France models",
+ "summary_en": [
+  "Rain or drizzle in all six cities today, heavy in Lyon, per the Météo-France models",
+  "Lyon today: heavy rain, 9 to 12 degrees"
+ ]
+}

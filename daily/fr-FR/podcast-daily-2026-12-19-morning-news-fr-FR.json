@@ -1,0 +1,440 @@
+{
+ "title": "Le journal du matin, samedi 19 décembre",
+ "dialect": "fr-FR",
+ "speakers": {
+  "SPK1": {
+   "persona": "fr-FR-daily-news",
+   "wpm": 191,
+   "rate_multiplier": 0.96,
+   "pitch_multiplier": 0.94
+  }
+ },
+ "channel": "daily",
+ "programme": "news",
+ "date": "2026-12-19",
+ "voice_policy": "distinct_per_speaker",
+ "turns": [
+  {
+   "speaker": "SPK1",
+   "text": "Samedi dix-neuf décembre. Le journal du matin.",
+   "en": "Saturday 19th December. The morning news.",
+   "prosody": {
+    "pause_ms": 240,
+    "rate": 1.01,
+    "pitch": 1.02
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Les budgets de l'État et de la Sécurité sociale pour 2027",
+   "en": "The 2027 State and Social Security budgets",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.08
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "ont été définitivement adoptés vendredi soir par l'Assemblée nationale,",
+   "en": "were definitively adopted on Friday evening by the National Assembly,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.055
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "après le rejet des dernières motions de censure,",
+   "en": "after the last censure motions were rejected,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.03
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "écrivent Le Monde et Libération.",
+   "en": "«Le Monde» and «Libération» write.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.09,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "À l'international,",
+   "en": "Internationally,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.98,
+    "pitch": 1.08
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "le Premier ministre israélien, Gadi Eisenkot,",
+   "en": "the Israeli Prime Minister, «Gadi Eisenkot»,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.96,
+    "pitch": 1.055
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "a affirmé vendredi qu'Israël ne quitterait pas Gaza dans un avenir proche,",
+   "en": "said on Friday that Israel would not leave «Gaza» in the near future,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.97,
+    "pitch": 1.03
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "écrivent franceinfo et Ouest-France.",
+   "en": "«franceinfo» and «Ouest-France» write.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.03,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "On commence par le budget:",
+   "en": "We begin with the budget:",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.08
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le Monde écrit que le Premier ministre, Sébastien Lecornu,",
+   "en": "«Le Monde» writes that the Prime Minister, «Sébastien Lecornu»,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.0,
+    "pitch": 1.055
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "a survécu à la censure grâce à la bienveillance du Rassemblement national,",
+   "en": "survived censure thanks to the goodwill of the «Rassemblement national»,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.03
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "et que c'est la première fois depuis 2024 que les textes budgétaires sont adoptés avant les fêtes de fin d'année.",
+   "en": "and that it is the first time since 2024 that the budget texts have been adopted before the end-of-year holidays.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.06,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "franceinfo précise que ces budgets comportent",
+   "en": "«franceinfo» points out that the budgets contain",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.98,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "près de soixante milliards d'euros d'économies pour ramener le déficit à cinq pour cent en 2027.",
+   "en": "nearly sixty billion euros in savings to bring the deficit down to five percent in 2027.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.03,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le Figaro écrit que le marathon budgétaire",
+   "en": "«Le Figaro» writes that the budget marathon",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "se solde par de lourdes hausses d'impôts,",
+   "en": "ends in heavy tax rises,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.96,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "avec des prélèvements obligatoires en progression dès le premier janvier.",
+   "en": "with compulsory levies increasing from 1st January.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.06,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le Figaro ajoute que le Conseil constitutionnel",
+   "en": "«Le Figaro» adds that the Constitutional Council",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "devrait se prononcer avant la promulgation,",
+   "en": "is expected to rule before promulgation,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.99,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "prévue d'ici le trente et un décembre.",
+   "en": "planned by 31st December.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "On passe à autre chose, avec Israël:",
+   "en": "Moving on, to Israel:",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "franceinfo rapporte que Gadi Eisenkot a publiquement affiché sa fermeté à l'égard du Hamas,",
+   "en": "«franceinfo» reports that «Gadi Eisenkot» has publicly displayed firmness towards «Hamas»,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.98,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "alors qu'il entend approfondir les discussions autour du plan de paix parrainé par les États-Unis.",
+   "en": "while he intends to deepen talks on the US-sponsored peace plan.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.09,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Libération titre que l'armée israélienne",
+   "en": "«Libération» says in its headline that the Israeli army",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.99,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "est vouée à rester très longtemps à Gaza,",
+   "en": "is bound to remain in «Gaza» for a very long time,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.98,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "selon Gadi Eisenkot.",
+   "en": "according to «Gadi Eisenkot».",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "En France, la mobilisation de ce samedi contre la vie chère:",
+   "en": "In France, today's mobilization against the high cost of living:",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "franceinfo et Le Figaro écrivent que la justice",
+   "en": "«franceinfo» and «Le Figaro» write that the court",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.98,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "a confirmé l'interdiction du défilé parisien entre République et Nation.",
+   "en": "has upheld the ban on the Paris march between «République» and «Nation».",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.08,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "franceinfo précise que la préfecture de police avait interdit jeudi ce parcours,",
+   "en": "«franceinfo» points out that the police prefecture banned the route on Thursday,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.08
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "déclaré notamment par la coordination nationale des gilets jaunes et le syndicat CGT-Paris,",
+   "en": "declared among others by the yellow vests' national coordinating committee and the «CGT-Paris» union,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.98,
+    "pitch": 1.055
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "et qu'elle propose un rassemblement statique au cours de Vincennes,",
+   "en": "and that it is proposing a static gathering on the «Cours de Vincennes»,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.99,
+    "pitch": 1.03
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "plus éloigné du centre de Paris.",
+   "en": "further from the centre of Paris.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.07,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le Figaro ajoute que l'exécutif",
+   "en": "«Le Figaro» adds that the government",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "a mobilisé un dispositif de sécurité renforcé par le Raid, le GIGN et les BRI,",
+   "en": "has mobilized a security deployment reinforced by the «Raid», the «GIGN» and the «BRI»,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.0,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "face aux risques de violence et de casse.",
+   "en": "in the face of the risks of violence and damage.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.08,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "RFI écrit que les manifestations sont interdites dans les centres-villes et que, côté manifestants,",
+   "en": "«RFI» writes that demonstrations are banned in city centres and that, on the demonstrators' side,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "la revendication du pouvoir d'achat s'impose à nouveau,",
+   "en": "the demand for purchasing power is back,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "même si la mobilisation s'essouffle.",
+   "en": "even if the mobilization is running out of steam.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.09,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Voilà pour l'essentiel.",
+   "en": "That is the main news.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 0.97
+   }
+  }
+ ],
+ "programme_order": 0,
+ "handover": "junction",
+ "title_en": "The morning news, Saturday 19 December",
+ "edition": "morning",
+ "region": "fr-FR",
+ "region_label": "France",
+ "headline_en": "The 2027 State and Social Security budgets are definitively adopted on Friday evening after the last censure motions are rejected",
+ "summary_en": [
+  "The 2027 State and Social Security budgets are definitively adopted on Friday evening after the last censure motions are rejected",
+  "Israeli Prime Minister Gadi Eisenkot says Israel will not leave Gaza in the near future",
+  "The court confirms the ban on the République to Nation route in Paris for Saturday's mobilisation against the cost of living"
+ ]
+}
