@@ -1,0 +1,72 @@
+{
+ "schema": 1,
+ "channel": "daily",
+ "dialect": "fr-FR",
+ "date": "2026-12-20",
+ "episodes": [
+  {
+   "id": "fr-FR-Le journal du matin, dimanche 20 décembre",
+   "file": "podcast-daily-2026-12-20-morning-news-fr-FR.json",
+   "bytes": 11152,
+   "sha256": "9bfc526c05e885c64d324f9bfaf531f5eba39a9f9165a5ba774db5280d9cacb2",
+   "date": "2026-12-20",
+   "edition": "morning",
+   "programme": "news",
+   "programme_order": 0,
+   "segment_order": null,
+   "region": "fr-FR",
+   "region_label": "France",
+   "title": "Le journal du matin, dimanche 20 décembre",
+   "title_en": "The morning news, Sunday 20 December",
+   "headline_en": "Saturday's mobilisation against the cost of living: 73,000 demonstrators according to the authorities, 662 arrests, the Interior Minister says the situation is under control",
+   "summary_en": [
+    "Saturday's mobilisation against the cost of living: 73,000 demonstrators according to the authorities, 662 arrests, the Interior Minister says the situation is under control",
+    "Three merchant ships hit by drones in the Black Sea on Friday, attributed to Russia; Romania shoots down a drone on Saturday",
+    "Presidential race: François Hollande, not yet officially a candidate, steps up his campaign aimed at centre voters and has put off to January his decision whether to run"
+   ]
+  },
+  {
+   "id": "fr-FR-Le sport, dimanche 20 décembre",
+   "file": "podcast-daily-2026-12-20-morning-sport-fr-FR.json",
+   "bytes": 5582,
+   "sha256": "4e4f871cfc2579ed499a884dab5691c44f39f5a6e4090d2076390c43511439f9",
+   "date": "2026-12-20",
+   "edition": "morning",
+   "programme": "sport",
+   "programme_order": 1,
+   "segment_order": null,
+   "region": "fr-FR",
+   "region_label": "France",
+   "title": "Le sport, dimanche 20 décembre",
+   "title_en": "Today's sport, Sunday 20 December",
+   "headline_en": "Handball: France meet Germany in the women's European Championship final on Sunday at 6:00 in the evening, in Poland",
+   "summary_en": [
+    "Handball: France meet Germany in the women's European Championship final on Sunday at 6:00 in the evening, in Poland",
+    "Boxing: Tony Yoka against Jarrell Miller on Sunday in Accra, Ghana"
+   ]
+  },
+  {
+   "id": "fr-FR-La météo, dimanche 20 décembre",
+   "file": "podcast-daily-2026-12-20-morning-weather-fr-FR.json",
+   "bytes": 6064,
+   "sha256": "6ab3cfec80ca42948e8b7f91d7dd95a5c4842ab1871a30aad5c42b48e3c95b90",
+   "date": "2026-12-20",
+   "edition": "morning",
+   "programme": "weather",
+   "programme_order": 2,
+   "segment_order": null,
+   "region": "fr-FR",
+   "region_label": "France",
+   "title": "La météo, dimanche 20 décembre",
+   "title_en": "Today's weather, Sunday 20 December",
+   "headline_en": "Drizzle in Marseille, Lyon and Lille, rain in Bordeaux, light rain in Paris, overcast in Strasbourg, per the Météo-France models",
+   "summary_en": [
+    "Drizzle in Marseille, Lyon and Lille, rain in Bordeaux, light rain in Paris, overcast in Strasbourg, per the Météo-France models",
+    "Bordeaux today: rain, 9 to 14 degrees"
+   ]
+  }
+ ],
+ "content": "9134598f39473b2c88e5d86816b1cf50b4f47391d661ab35f384d4d07bdabc5a",
+ "rev": 1,
+ "updated": "2026-12-20T06:28:16.534Z"
+}

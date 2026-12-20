@@ -1,0 +1,249 @@
+{
+ "title": "La météo, dimanche 20 décembre",
+ "dialect": "fr-FR",
+ "speakers": {
+  "SPK1": {
+   "persona": "fr-FR-daily-weather",
+   "wpm": 191,
+   "rate_multiplier": 0.75,
+   "pitch_multiplier": 0.63
+  }
+ },
+ "channel": "daily",
+ "programme": "weather",
+ "date": "2026-12-20",
+ "voice_policy": "distinct_per_speaker",
+ "turns": [
+  {
+   "speaker": "SPK1",
+   "text": "Nos six villes se partagent aujourd'hui la bruine à Marseille, Lyon et Lille,",
+   "en": "Our six cities share, today, drizzle in «Marseille», «Lyon» and «Lille»,",
+   "prosody": {
+    "pause_ms": 240,
+    "rate": 1.04,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "la pluie à Bordeaux, une pluie faible à Paris et un ciel couvert à Strasbourg,",
+   "en": "rain in «Bordeaux», light rain in «Paris» and an overcast sky in «Strasbourg»,",
+   "prosody": {
+    "pause_ms": 240,
+    "rate": 0.99,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "d'après les prévisions de Météo-France.",
+   "en": "according to the «Météo-France» forecasts.",
+   "prosody": {
+    "pause_ms": 240,
+    "rate": 1.08,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Bordeaux a de la pluie, et son vent maximal, trente-sept kilomètres par heure,",
+   "en": "In «Bordeaux» it is raining, and the maximum wind, thirty-seven kilometres an hour,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "est le plus fort des six;",
+   "en": "is the strongest of the six;",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.99,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "le thermomètre y affiche de neuf à quatorze degrés.",
+   "en": "the thermometer there reads nine to fourteen degrees.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.07,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "À Marseille, il bruine; la minimale est de dix degrés, la maximale de treize,",
+   "en": "In «Marseille» it is drizzling; the low is ten degrees, the high thirteen,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.0,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "et le vent maximal de vingt-huit kilomètres par heure.",
+   "en": "and the maximum wind twenty-eight kilometres an hour.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.04,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Paris reçoit une pluie faible;",
+   "en": "«Paris» has light rain;",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "le mercure oscille entre neuf et dix degrés; pour le vent,",
+   "en": "the mercury hovers between nine and ten degrees; as for the wind,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.97,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "rien au-dessus de vingt-six kilomètres par heure.",
+   "en": "nothing above twenty-six kilometres an hour.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.04,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Lille connaît de la bruine;",
+   "en": "«Lille» has drizzle;",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.0,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "il y fait de huit à dix degrés,",
+   "en": "it is eight to ten degrees there,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.95,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "avec un vent maximal de vingt et un kilomètres par heure.",
+   "en": "with a maximum wind of twenty-one kilometres an hour.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.06,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Sur Lyon, de la bruine:",
+   "en": "In «Lyon», drizzle:",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.04,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "le thermomètre reste entre huit et dix degrés,",
+   "en": "the thermometer stays between eight and ten degrees,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "pour un vent qui ne souffle pas plus fort que quinze kilomètres par heure.",
+   "en": "with winds of no more than fifteen kilometres an hour.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.07,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Strasbourg a un ciel couvert et la minimale la plus basse des six, six degrés,",
+   "en": "«Strasbourg» has an overcast sky and the lowest minimum of the six, six degrees,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.04,
+    "pitch": 1.08
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "pour une maximale de onze degrés;",
+   "en": "with a high of eleven degrees;",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.055
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "son vent, treize kilomètres par heure,",
+   "en": "its wind, thirteen kilometres an hour,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.99,
+    "pitch": 1.03
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "est aussi le plus modéré des six.",
+   "en": "is also the mildest of the six.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.07,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Voilà pour la météo.",
+   "en": "That is it for the weather.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 0.97
+   }
+  }
+ ],
+ "programme_order": 2,
+ "handover": "junction",
+ "title_en": "Today's weather, Sunday 20 December",
+ "edition": "morning",
+ "region": "fr-FR",
+ "region_label": "France",
+ "headline_en": "Drizzle in Marseille, Lyon and Lille, rain in Bordeaux, light rain in Paris, overcast in Strasbourg, per the Météo-France models",
+ "summary_en": [
+  "Drizzle in Marseille, Lyon and Lille, rain in Bordeaux, light rain in Paris, overcast in Strasbourg, per the Météo-France models",
+  "Bordeaux today: rain, 9 to 14 degrees"
+ ]
+}

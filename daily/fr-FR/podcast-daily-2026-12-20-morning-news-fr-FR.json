@@ -1,0 +1,420 @@
+{
+ "title": "Le journal du matin, dimanche 20 décembre",
+ "dialect": "fr-FR",
+ "speakers": {
+  "SPK1": {
+   "persona": "fr-FR-daily-news",
+   "wpm": 191,
+   "rate_multiplier": 0.96,
+   "pitch_multiplier": 0.94
+  }
+ },
+ "channel": "daily",
+ "programme": "news",
+ "date": "2026-12-20",
+ "voice_policy": "distinct_per_speaker",
+ "turns": [
+  {
+   "speaker": "SPK1",
+   "text": "Dimanche vingt décembre. Le journal du matin.",
+   "en": "Sunday 20th December. The morning news.",
+   "prosody": {
+    "pause_ms": 240,
+    "rate": 1.01,
+    "pitch": 1.02
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Les autorités comptent soixante-treize mille manifestants en France",
+   "en": "The authorities count seventy-three thousand demonstrators across France",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 1.1
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "pour la journée de mobilisation de samedi contre la vie chère,",
+   "en": "for Saturday's day of mobilization against the high cost of living,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.075
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "écrit Libération,",
+   "en": "«Libération» writes,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.05
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "et annoncent six cent soixante-deux interpellations,",
+   "en": "and report six hundred and sixty-two arrests,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.025
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "écrit Le Figaro.",
+   "en": "«Le Figaro» writes.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.1,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "À l'international, trois navires marchands ont été frappés vendredi par des drones en mer Noire,",
+   "en": "Internationally, three merchant ships were hit by drones in the Black Sea on Friday,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "attribués à la Russie, écrivent Libération et Le Monde.",
+   "en": "attributed to Russia, «Libération» and «Le Monde» write.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.03,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "On commence par la mobilisation de samedi,",
+   "en": "We begin with Saturday's mobilization,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.08
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "à l'appel des gilets jaunes et d'organisations lycéennes et étudiantes:",
+   "en": "called by the yellow vests and by high-school and student organizations:",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.0,
+    "pitch": 1.055
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le Figaro écrit qu'elle a été moins importante que prévu,",
+   "en": "«Le Figaro» writes that it was smaller than expected,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.03
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "mais que des heurts ont tout de même éclaté dans plusieurs villes.",
+   "en": "but that clashes nevertheless broke out in several cities.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.07,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le Figaro ajoute que le ministre de l'Intérieur, Laurent Nuñez,",
+   "en": "«Le Figaro» adds that the Interior Minister, «Laurent Nuñez»,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.0,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "a affirmé que la situation était maîtrisée.",
+   "en": "said the situation was under control.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.03,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "franceinfo ajoute que la police a compté soixante-treize mille manifestants,",
+   "en": "«franceinfo» adds that the police counted seventy-three thousand demonstrators,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "contre cent mille pour un syndicat étudiant.",
+   "en": "against one hundred thousand for a student union.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.07,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Libération écrit que les manifestations étaient interdites dans les centres-villes,",
+   "en": "«Libération» writes that demonstrations were banned in city centres,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "mais que des cortèges sauvages ont tenté d'y pénétrer, à Paris, à Bordeaux ou à Marseille,",
+   "en": "but that wildcat marches tried to enter them, in Paris, «Bordeaux» or «Marseille»,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "provoquant des affrontements avec les forces de l'ordre.",
+   "en": "leading to clashes with the security forces.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.09,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le Monde écrit que la journée s'est déroulée dans l'ensemble sans incident majeur,",
+   "en": "«Le Monde» writes that the day went off without major incident on the whole,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "et qu'à Paris,",
+   "en": "and that in Paris,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "l'injonction à manifester de façon statique cours de Vincennes a découragé une partie des manifestants.",
+   "en": "the order to hold a static demonstration at the «Cours de Vincennes» discouraged some of the demonstrators.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.06,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Autre sujet maintenant, en mer Noire:",
+   "en": "Another topic now, in the Black Sea:",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.08
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Libération écrit que les trois navires ont été frappés près des côtes roumaines,",
+   "en": "«Libération» writes that the three ships were hit off the Romanian coast,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.055
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "et que la Roumanie a abattu samedi un drone dans son espace aérien,",
+   "en": "and that Romania shot down a drone in its airspace on Saturday,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.03
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "dénonçant une nouvelle escalade russe.",
+   "en": "denouncing a new Russian escalation.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.1,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "franceinfo précise que le président Emmanuel Macron et le président du Conseil européen, Antonio Costa,",
+   "en": "«franceinfo» points out that President «Emmanuel Macron» and the President of the European Council, «Antonio Costa»,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "ont condamné ces frappes,",
+   "en": "condemned the strikes,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.99,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "attribuées à la Russie par Bucarest.",
+   "en": "which Bucharest attributes to Russia.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.03,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le Monde écrit que l'Union européenne dit préparer un protocole d'urgence",
+   "en": "«Le Monde» writes that the European Union says it is preparing an emergency protocol",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "en cas d'actes hostiles envers ses États membres.",
+   "en": "in the event of hostile acts against its member states.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.04,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Pour finir, côté présidentielle de deux mille vingt-sept:",
+   "en": "To finish, on the 2027 presidential race:",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.08
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le Monde écrit que l'ancien président François Hollande,",
+   "en": "«Le Monde» writes that the former president «François Hollande»,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.0,
+    "pitch": 1.055
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "qui n'est pas officiellement candidat pour l'instant,",
+   "en": "who is not yet officially a candidate,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.03
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "intensifie sa campagne et défend l'idée qu'il faut viser les électeurs du centre.",
+   "en": "is stepping up his campaign and arguing that centre voters should be the target.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.08,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Libération ajoute que celui-ci a reporté à janvier sa décision de se présenter,",
+   "en": "«Libération» adds that he has put off his decision on whether to run until January,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.03,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "et que le retrait d'autres candidats, en particulier celui de Raphaël Glucksmann,",
+   "en": "and that the withdrawal of other candidates, in particular «Raphaël Glucksmann»,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.99,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "est loin d'aller de soi.",
+   "en": "is far from a given.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.1,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Voilà pour l'essentiel.",
+   "en": "That is the main news.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 0.97
+   }
+  }
+ ],
+ "programme_order": 0,
+ "handover": "junction",
+ "title_en": "The morning news, Sunday 20 December",
+ "edition": "morning",
+ "region": "fr-FR",
+ "region_label": "France",
+ "headline_en": "Saturday's mobilisation against the cost of living: 73,000 demonstrators according to the authorities, 662 arrests, the Interior Minister says the situation is under control",
+ "summary_en": [
+  "Saturday's mobilisation against the cost of living: 73,000 demonstrators according to the authorities, 662 arrests, the Interior Minister says the situation is under control",
+  "Three merchant ships hit by drones in the Black Sea on Friday, attributed to Russia; Romania shoots down a drone on Saturday",
+  "Presidential race: François Hollande, not yet officially a candidate, steps up his campaign aimed at centre voters and has put off to January his decision whether to run"
+ ]
+}

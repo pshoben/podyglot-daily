@@ -5,6 +5,67 @@
  "base": "https://pshoben.github.io/podyglot-daily/",
  "episodes": [
   {
+   "id": "fr-FR-Le journal du matin, dimanche 20 décembre",
+   "file": "podcast-daily-2026-12-20-morning-news-fr-FR.json",
+   "bytes": 11152,
+   "sha256": "9bfc526c05e885c64d324f9bfaf531f5eba39a9f9165a5ba774db5280d9cacb2",
+   "date": "2026-12-20",
+   "edition": "morning",
+   "programme": "news",
+   "programme_order": 0,
+   "segment_order": null,
+   "region": "fr-FR",
+   "region_label": "France",
+   "title": "Le journal du matin, dimanche 20 décembre",
+   "title_en": "The morning news, Sunday 20 December",
+   "headline_en": "Saturday's mobilisation against the cost of living: 73,000 demonstrators according to the authorities, 662 arrests, the Interior Minister says the situation is under control",
+   "summary_en": [
+    "Saturday's mobilisation against the cost of living: 73,000 demonstrators according to the authorities, 662 arrests, the Interior Minister says the situation is under control",
+    "Three merchant ships hit by drones in the Black Sea on Friday, attributed to Russia; Romania shoots down a drone on Saturday",
+    "Presidential race: François Hollande, not yet officially a candidate, steps up his campaign aimed at centre voters and has put off to January his decision whether to run"
+   ]
+  },
+  {
+   "id": "fr-FR-Le sport, dimanche 20 décembre",
+   "file": "podcast-daily-2026-12-20-morning-sport-fr-FR.json",
+   "bytes": 5582,
+   "sha256": "4e4f871cfc2579ed499a884dab5691c44f39f5a6e4090d2076390c43511439f9",
+   "date": "2026-12-20",
+   "edition": "morning",
+   "programme": "sport",
+   "programme_order": 1,
+   "segment_order": null,
+   "region": "fr-FR",
+   "region_label": "France",
+   "title": "Le sport, dimanche 20 décembre",
+   "title_en": "Today's sport, Sunday 20 December",
+   "headline_en": "Handball: France meet Germany in the women's European Championship final on Sunday at 6:00 in the evening, in Poland",
+   "summary_en": [
+    "Handball: France meet Germany in the women's European Championship final on Sunday at 6:00 in the evening, in Poland",
+    "Boxing: Tony Yoka against Jarrell Miller on Sunday in Accra, Ghana"
+   ]
+  },
+  {
+   "id": "fr-FR-La météo, dimanche 20 décembre",
+   "file": "podcast-daily-2026-12-20-morning-weather-fr-FR.json",
+   "bytes": 6064,
+   "sha256": "6ab3cfec80ca42948e8b7f91d7dd95a5c4842ab1871a30aad5c42b48e3c95b90",
+   "date": "2026-12-20",
+   "edition": "morning",
+   "programme": "weather",
+   "programme_order": 2,
+   "segment_order": null,
+   "region": "fr-FR",
+   "region_label": "France",
+   "title": "La météo, dimanche 20 décembre",
+   "title_en": "Today's weather, Sunday 20 December",
+   "headline_en": "Drizzle in Marseille, Lyon and Lille, rain in Bordeaux, light rain in Paris, overcast in Strasbourg, per the Météo-France models",
+   "summary_en": [
+    "Drizzle in Marseille, Lyon and Lille, rain in Bordeaux, light rain in Paris, overcast in Strasbourg, per the Météo-France models",
+    "Bordeaux today: rain, 9 to 14 degrees"
+   ]
+  },
+  {
    "id": "fr-FR-Le journal du matin, samedi 19 décembre",
    "file": "podcast-daily-2026-12-19-morning-news-fr-FR.json",
    "bytes": 11268,
@@ -714,67 +775,6 @@
    "summary_en": [
     "Marseille today: clear sky, 9 to 16 degrees, winds of up to 10 km/h, per the Météo-France models",
     "Bordeaux today: overcast, 5 to 8 degrees, winds of up to 14 km/h, per the Météo-France models"
-   ]
-  },
-  {
-   "id": "fr-FR-Le journal du matin, samedi 5 décembre",
-   "file": "podcast-daily-2026-12-05-morning-news-fr-FR.json",
-   "bytes": 8647,
-   "sha256": "9cebedaa178fab4f142ca09ce4400da43728b6c7ad2a3428d8f4ad2de9f4d264",
-   "date": "2026-12-05",
-   "edition": "morning",
-   "programme": "news",
-   "programme_order": 0,
-   "segment_order": null,
-   "region": "fr-FR",
-   "region_label": "France",
-   "title": "Le journal du matin, samedi 5 décembre",
-   "title_en": "The morning news, Saturday 5 December",
-   "headline_en": "On the left, Jean-Luc Mélenchon and Raphaël Glucksmann each hold a rally for the 2027 presidential race, Le Monde and Le Figaro report",
-   "summary_en": [
-    "On the left, Jean-Luc Mélenchon and Raphaël Glucksmann each hold a rally for the 2027 presidential race, Le Monde and Le Figaro report",
-    "A purported exchange between the French president and the British prime minister, probably fake, causes tension with Moscow, Le Monde and franceinfo report",
-    "Nvidia acknowledges significant weaknesses in its internal controls and its chief executive is to be heard again by US lawmakers on 10 December, Le Monde reports"
-   ]
-  },
-  {
-   "id": "fr-FR-Le sport, samedi 5 décembre",
-   "file": "podcast-daily-2026-12-05-morning-sport-fr-FR.json",
-   "bytes": 6015,
-   "sha256": "45b4236f82389e193214ade418279cbd55c8e54dfdba52926c7ae3c11c4169ef",
-   "date": "2026-12-05",
-   "edition": "morning",
-   "programme": "sport",
-   "programme_order": 1,
-   "segment_order": null,
-   "region": "fr-FR",
-   "region_label": "France",
-   "title": "Le sport, samedi 5 décembre",
-   "title_en": "Today's sport, Saturday 5 December",
-   "headline_en": "Paris FC host Le Mans in Ligue 1 on Saturday evening at 8.45 pm, L'Équipe and Ouest-France report",
-   "summary_en": [
-    "Paris FC host Le Mans in Ligue 1 on Saturday evening at 8.45 pm, L'Équipe and Ouest-France report",
-    "More Ligue 1 on Saturday: Lille v Auxerre at 5.15 pm and Lens v Le Havre in the evening, L'Équipe reports; Monaco v Angers and Strasbourg v Lorient, Ouest-France reports"
-   ]
-  },
-  {
-   "id": "fr-FR-La météo, samedi 5 décembre",
-   "file": "podcast-daily-2026-12-05-morning-weather-fr-FR.json",
-   "bytes": 5580,
-   "sha256": "7af874bdaaaec271e6e5356e4e10deb42a001a3c06cc12003ca8beb13ce087eb",
-   "date": "2026-12-05",
-   "edition": "morning",
-   "programme": "weather",
-   "programme_order": 2,
-   "segment_order": null,
-   "region": "fr-FR",
-   "region_label": "France",
-   "title": "La météo, samedi 5 décembre",
-   "title_en": "Today's weather, Saturday 5 December",
-   "headline_en": "Marseille today: scattered clouds, 10 to 14 degrees, winds of up to 10 km/h, per the Météo-France models",
-   "summary_en": [
-    "Marseille today: scattered clouds, 10 to 14 degrees, winds of up to 10 km/h, per the Météo-France models",
-    "Bordeaux today: overcast, 5 to 8 degrees, winds of up to 12 km/h, per the Météo-France models"
    ]
   }
  ]
