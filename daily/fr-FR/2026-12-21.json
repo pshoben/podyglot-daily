@@ -1,0 +1,52 @@
+{
+ "schema": 1,
+ "channel": "daily",
+ "dialect": "fr-FR",
+ "date": "2026-12-21",
+ "episodes": [
+  {
+   "id": "fr-FR-Le journal du matin, lundi 21 décembre",
+   "file": "podcast-daily-2026-12-21-morning-news-fr-FR.json",
+   "bytes": 10828,
+   "sha256": "db001d4049aa99c03922d4cbc822d9858e1f3946a2bc80ec88e90e5d4c6cc86f",
+   "date": "2026-12-21",
+   "edition": "morning",
+   "programme": "news",
+   "programme_order": 0,
+   "segment_order": null,
+   "region": "fr-FR",
+   "region_label": "France",
+   "title": "Le journal du matin, lundi 21 décembre",
+   "title_en": "The morning news, Monday 21 December",
+   "headline_en": "Emmanuel Macron is due in Lebanon today among the French soldiers of the UN force, according to Le Figaro and Le Monde",
+   "summary_en": [
+    "Emmanuel Macron is due in Lebanon today among the French soldiers of the UN force, according to Le Figaro and Le Monde",
+    "Two ships caught fire after being hit by projectiles in the Strait of Hormuz, according to franceinfo and Ouest-France",
+    "A man was fatally shot in Lebanon after a Hezbollah show of strength against the disarmament imposed by the Lebanese government, Ouest-France writes"
+   ]
+  },
+  {
+   "id": "fr-FR-La météo, lundi 21 décembre",
+   "file": "podcast-daily-2026-12-21-morning-weather-fr-FR.json",
+   "bytes": 5606,
+   "sha256": "81aad54ddddfebaba1cf1afd069f2349736bbc9abe4d4372cf433e757eb1d511",
+   "date": "2026-12-21",
+   "edition": "morning",
+   "programme": "weather",
+   "programme_order": 2,
+   "segment_order": null,
+   "region": "fr-FR",
+   "region_label": "France",
+   "title": "La météo, lundi 21 décembre",
+   "title_en": "Today's weather, Monday 21 December",
+   "headline_en": "Rain or drizzle in Bordeaux, Lyon, Strasbourg, Paris and Lille, overcast in Marseille, per the Météo-France models",
+   "summary_en": [
+    "Rain or drizzle in Bordeaux, Lyon, Strasbourg, Paris and Lille, overcast in Marseille, per the Météo-France models",
+    "Marseille today: overcast, 9 to 12 degrees"
+   ]
+  }
+ ],
+ "content": "3422dd122251fffcc4565532d101b3c33d8c46b2c14436b99eee0e7fb788f76c",
+ "rev": 1,
+ "updated": "2026-12-21T06:18:36.635Z"
+}

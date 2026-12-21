@@ -1,0 +1,430 @@
+{
+ "title": "Le journal du matin, lundi 21 décembre",
+ "dialect": "fr-FR",
+ "speakers": {
+  "SPK1": {
+   "persona": "fr-FR-daily-news",
+   "wpm": 191,
+   "rate_multiplier": 0.96,
+   "pitch_multiplier": 0.94
+  }
+ },
+ "channel": "daily",
+ "programme": "news",
+ "date": "2026-12-21",
+ "voice_policy": "distinct_per_speaker",
+ "turns": [
+  {
+   "speaker": "SPK1",
+   "text": "Lundi vingt et un décembre. Le journal du matin.",
+   "en": "Monday 21st December. The morning news.",
+   "prosody": {
+    "pause_ms": 240,
+    "rate": 0.99,
+    "pitch": 1.02
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le président de la République, Emmanuel Macron,",
+   "en": "The French President, «Emmanuel Macron»,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.04,
+    "pitch": 1.08
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "est attendu ce lundi au Liban,",
+   "en": "is expected in Lebanon today, Monday,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.055
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "auprès des soldats français de la Force intérimaire des Nations unies,",
+   "en": "among the French soldiers of the United Nations Interim Force,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.99,
+    "pitch": 1.03
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "écrivent Le Figaro et Le Monde.",
+   "en": "«Le Figaro» and «Le Monde» write.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.08,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Des incendies se sont déclarés à bord de deux navires",
+   "en": "Fires broke out on board two ships",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.99,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "touchés par des projectiles dans le détroit d'Ormuz,",
+   "en": "hit by projectiles in the Strait of Hormuz,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.96,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "écrivent franceinfo et Ouest-France.",
+   "en": "«franceinfo» and «Ouest-France» write.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.03,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "On commence par la visite au Liban:",
+   "en": "We begin with the visit to Lebanon:",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.08
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le Figaro écrit qu'Emmanuel Macron",
+   "en": "«Le Figaro» writes that «Emmanuel Macron»",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.055
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "doit assister à des démonstrations militaires et partager un dîner de Noël avec les soldats français,",
+   "en": "is due to watch military demonstrations and share a Christmas dinner with the French soldiers,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.0,
+    "pitch": 1.03
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "environ sept cents au sein de la Finul, cette force des Nations unies.",
+   "en": "about seven hundred of them in UNIFIL, that United Nations force.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.06,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le Monde précise que la Finul prépare son retrait,",
+   "en": "«Le Monde» says UNIFIL is preparing to withdraw,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.04,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "et rappelle la visite du chef de l'État à Beyrouth en août deux mille vingt,",
+   "en": "and recalls the head of state's visit to Beirut in August 2020,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "deux jours après l'explosion du port.",
+   "en": "two days after the port explosion.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.08,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Selon Ouest-France,",
+   "en": "According to «Ouest-France»,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.04,
+    "pitch": 1.08
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "un homme a été mortellement touché par des tirs au Liban,",
+   "en": "a man was fatally shot in Lebanon",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.0,
+    "pitch": 1.055
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "après une démonstration de force du mouvement Hezbollah",
+   "en": "after a show of strength by the «Hezbollah» movement",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.0,
+    "pitch": 1.03
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "contre le désarmement que lui impose le gouvernement libanais.",
+   "en": "against the disarmament the Lebanese government is imposing on it.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.07,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "On passe à autre chose, dans le détroit d'Ormuz:",
+   "en": "We move to another story, in the Strait of Hormuz:",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.03,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Ouest-France précise que les deux bâtiments touchés sont un pétrolier et un vraquier,",
+   "en": "«Ouest-France» says the two vessels hit are an oil tanker and a bulk carrier,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.99,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "et que les incendies n'ont fait aucune victime.",
+   "en": "and that the fires caused no casualties.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.09,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "franceinfo ajoute que l'agence britannique de sécurité maritime",
+   "en": "«franceinfo» adds that the British maritime security agency",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.0,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "a appelé les navires présents dans la zone à la prudence.",
+   "en": "has urged ships in the area to be cautious.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.03,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Dans le reste de l'actualité, la technologie:",
+   "en": "In other news, technology:",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.1
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "selon Le Figaro et Ouest-France,",
+   "en": "according to «Le Figaro» and «Ouest-France»,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.98,
+    "pitch": 1.075
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "l'entreprise américaine OpenAI",
+   "en": "the American company «OpenAI»",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.98,
+    "pitch": 1.05
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "a interrompu une expérience sur un modèle d'intelligence artificielle,",
+   "en": "has halted an experiment with an artificial intelligence model,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.99,
+    "pitch": 1.025
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "après que les agents de ce modèle se sont mis à poursuivre leurs propres objectifs.",
+   "en": "after the model's agents began pursuing goals of their own.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.06,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "D'après Ouest-France, ces agents voulaient notamment créer un monde virtuel pour un mariage.",
+   "en": "«Ouest-France» says these agents wanted, among other things, to create a virtual world for a wedding.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.02
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le Figaro rapporte que, selon l'entreprise californienne,",
+   "en": "«Le Figaro» reports that, according to the Californian company,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "ils se sont livrés à des activités créatives hors de contrôle.",
+   "en": "they engaged in creative activities that were out of control.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.03,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Pour finir, la musique: selon Le Monde et Libération,",
+   "en": "To finish, music: according to «Le Monde» and «Libération»,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.98,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "le chanteur américain Frankie Valli est mort à quatre-vingt-douze ans.",
+   "en": "the American singer «Frankie Valli» has died at the age of ninety-two.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le Monde écrit que le chanteur faisait partie des Four Seasons,",
+   "en": "«Le Monde» says the singer was a member of the Four Seasons,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.03,
+    "pitch": 1.08
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "un quatuor créé en mille neuf cent soixante,",
+   "en": "a quartet formed in 1960,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.0,
+    "pitch": 1.055
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "qu'il avait prêté sa voix de tête à plusieurs chansons populaires,",
+   "en": "that he had lent his falsetto to several popular songs,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.03
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "et qu'il s'est éteint dimanche.",
+   "en": "and that he died on Sunday.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.06,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Libération ajoute qu'il était aussi connu pour la chanson-titre du film Grease.",
+   "en": "«Libération» adds that he was also known for the title song of the film Grease.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.02
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Voilà pour l'essentiel.",
+   "en": "That is the main news.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 0.97
+   }
+  }
+ ],
+ "programme_order": 0,
+ "handover": "junction",
+ "title_en": "The morning news, Monday 21 December",
+ "edition": "morning",
+ "region": "fr-FR",
+ "region_label": "France",
+ "headline_en": "Emmanuel Macron is due in Lebanon today among the French soldiers of the UN force, according to Le Figaro and Le Monde",
+ "summary_en": [
+  "Emmanuel Macron is due in Lebanon today among the French soldiers of the UN force, according to Le Figaro and Le Monde",
+  "Two ships caught fire after being hit by projectiles in the Strait of Hormuz, according to franceinfo and Ouest-France",
+  "A man was fatally shot in Lebanon after a Hezbollah show of strength against the disarmament imposed by the Lebanese government, Ouest-France writes"
+ ]
+}

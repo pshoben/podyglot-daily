@@ -1,0 +1,229 @@
+{
+ "title": "La météo, lundi 21 décembre",
+ "dialect": "fr-FR",
+ "speakers": {
+  "SPK1": {
+   "persona": "fr-FR-daily-weather",
+   "wpm": 191,
+   "rate_multiplier": 0.75,
+   "pitch_multiplier": 0.63
+  }
+ },
+ "channel": "daily",
+ "programme": "weather",
+ "date": "2026-12-21",
+ "voice_policy": "distinct_per_speaker",
+ "turns": [
+  {
+   "speaker": "SPK1",
+   "text": "Côté ciel, cinq de nos six villes sont aujourd'hui sous la pluie ou la bruine,",
+   "en": "Looking at the sky, five of our six cities have rain or drizzle today,",
+   "prosody": {
+    "pause_ms": 240,
+    "rate": 1.02,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "et seule Marseille se contente de nuages,",
+   "en": "and only «Marseille» gets away with just cloud,",
+   "prosody": {
+    "pause_ms": 240,
+    "rate": 0.98,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "d'après les modèles de Météo-France.",
+   "en": "according to the «Météo-France» models.",
+   "prosody": {
+    "pause_ms": 240,
+    "rate": 1.06,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Marseille a le vent le plus vigoureux des six, vingt-sept kilomètres par heure,",
+   "en": "«Marseille» has the strongest wind of the six, twenty-seven kilometres an hour,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.99,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "et ses températures vont de neuf à douze degrés.",
+   "en": "and its temperatures run from nine to twelve degrees.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Bordeaux, sous la pluie, détient la maximale la plus élevée, quatorze degrés,",
+   "en": "«Bordeaux», in the rain, has the highest maximum, fourteen degrees,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.98,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "et huit au minimum; le vent n'y dépasse pas dix-huit kilomètres par heure.",
+   "en": "and a low of eight; the wind there does not go above eighteen kilometres an hour.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Dans la capitale, la pluie est faible,",
+   "en": "In the capital, the rain is light,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.99,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "le mercure évolue entre huit et dix degrés,",
+   "en": "the temperature moves between eight and ten degrees,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.97,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "et le vent plafonne à dix-huit kilomètres par heure.",
+   "en": "and the wind peaks at eighteen kilometres an hour.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.06,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Pluie faible également à Lille,",
+   "en": "Light rain in «Lille» too,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "avec sept degrés au plus frais, neuf au plus doux,",
+   "en": "with seven degrees at the coolest, nine at the mildest,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "et un vent maximal attendu à vingt et un kilomètres par heure.",
+   "en": "and a top wind of twenty-one kilometres an hour expected.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.08,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Dans la bruine, Lyon va de six degrés à dix;",
+   "en": "In the drizzle, «Lyon» goes from six degrees to ten;",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.98,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "son vent est discret, treize kilomètres par heure.",
+   "en": "its wind is slight, thirteen kilometres an hour.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.07,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Strasbourg, où il bruine aussi,",
+   "en": "«Strasbourg», where it is drizzling too,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.08
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "est la plus froide des six:",
+   "en": "is the coldest of the six:",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.99,
+    "pitch": 1.055
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "quatre degrés au plus bas, neuf au plus haut,",
+   "en": "four degrees at its lowest, nine at its highest,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.03
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "et un vent limité à treize kilomètres par heure.",
+   "en": "and winds of no more than thirteen kilometres an hour.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.09,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Voilà pour la météo.",
+   "en": "That is it for the weather.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 0.97
+   }
+  }
+ ],
+ "programme_order": 2,
+ "handover": "junction",
+ "title_en": "Today's weather, Monday 21 December",
+ "edition": "morning",
+ "region": "fr-FR",
+ "region_label": "France",
+ "headline_en": "Rain or drizzle in Bordeaux, Lyon, Strasbourg, Paris and Lille, overcast in Marseille, per the Météo-France models",
+ "summary_en": [
+  "Rain or drizzle in Bordeaux, Lyon, Strasbourg, Paris and Lille, overcast in Marseille, per the Météo-France models",
+  "Marseille today: overcast, 9 to 12 degrees"
+ ]
+}
