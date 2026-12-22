@@ -1,0 +1,510 @@
+{
+ "title": "Le journal du matin, mardi 22 décembre",
+ "dialect": "fr-FR",
+ "speakers": {
+  "SPK1": {
+   "persona": "fr-FR-daily-news",
+   "wpm": 191,
+   "rate_multiplier": 0.96,
+   "pitch_multiplier": 0.94
+  }
+ },
+ "channel": "daily",
+ "programme": "news",
+ "date": "2026-12-22",
+ "voice_policy": "distinct_per_speaker",
+ "turns": [
+  {
+   "speaker": "SPK1",
+   "text": "Mardi vingt-deux décembre. Le journal du matin.",
+   "en": "Tuesday 22nd December. The morning news.",
+   "prosody": {
+    "pause_ms": 240,
+    "rate": 0.99,
+    "pitch": 1.02
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "La Banque centrale européenne conseille aux Européens de garder un peu d'argent liquide chez eux,",
+   "en": "The European Central Bank is advising Europeans to keep a little cash at home,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "face à la hausse des cyberattaques contre les banques,",
+   "en": "as cyberattacks on banks rise,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "écrivent franceinfo et Le Figaro.",
+   "en": "«franceinfo» and «Le Figaro» write.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.06,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le président de la République, Emmanuel Macron,",
+   "en": "The French President, «Emmanuel Macron»,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.04,
+    "pitch": 1.08
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "qui poursuit sa visite au Liban,",
+   "en": "who is continuing his visit to Lebanon,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.055
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "a appelé lundi au déploiement d'une «nouvelle mission multinationale» après la Finul,",
+   "en": "called on Monday for the deployment of a “new multinational mission” after UNIFIL,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.98,
+    "pitch": 1.03
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "la force des Nations unies, écrivent franceinfo et Le Monde.",
+   "en": "the United Nations force, «franceinfo» and «Le Monde» write.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.07,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "On commence par les cyberattaques:",
+   "en": "We begin with the cyberattacks:",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.1
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "franceinfo précise que les incidents informatiques signalés par les banques à la BCE",
+   "en": "«franceinfo» says the computer incidents reported by banks to the ECB",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.98,
+    "pitch": 1.075
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "ont doublé en deux mille vingt-six,",
+   "en": "have doubled in 2026,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.98,
+    "pitch": 1.05
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "de quarante-cinq à quatre-vingt-dix,",
+   "en": "from forty-five to ninety,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.0,
+    "pitch": 1.025
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "a indiqué lundi une responsable de la BCE.",
+   "en": "an ECB official said on Monday.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.09,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "franceinfo ajoute que garder des espèces chez soi",
+   "en": "«franceinfo» adds that keeping cash at home",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.99,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "est une pratique dont beaucoup avaient perdu l'habitude.",
+   "en": "is a practice many people had lost the habit of.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le Figaro cite Anneli Tuominen, membre du conseil de surveillance de la BCE:",
+   "en": "«Le Figaro» quotes «Anneli Tuominen», a member of the ECB's supervisory board:",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "«Les gens n'ont pas à craindre que leur argent disparaisse»,",
+   "en": "people “have no need to fear that their money will disappear”,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "mais ils doivent «se préparer à davantage de retards et de perturbations».",
+   "en": "but they must “prepare for more delays and disruption”.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.1,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le Figaro écrit aussi qu'une déferlante de cyberattaques submerge le monde à l'approche de Noël,",
+   "en": "«Le Figaro» also writes that a wave of cyberattacks is sweeping the world ahead of Christmas,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.0,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "et il en désigne comme responsable l'intelligence artificielle.",
+   "en": "and it names artificial intelligence as the culprit.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.07,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Libération parle d'une série de cyberattaques d'une ampleur inédite à travers le monde",
+   "en": "«Libération» speaks of a series of cyberattacks of unprecedented scale across the world",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.99,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "en cette fin d'année, avec l'intelligence artificielle pour accélérateur.",
+   "en": "at the end of the year, with artificial intelligence as the accelerator.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.07,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Autre sujet maintenant, au Liban:",
+   "en": "Turning to something else, in Lebanon:",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 1.08
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "franceinfo écrit que lundi, Emmanuel Macron s'est rendu sur la base militaire de Deir Kifa",
+   "en": "«franceinfo» writes that on Monday «Emmanuel Macron» went to the military base of «Deir Kifa»",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.0,
+    "pitch": 1.055
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "pour partager un dîner de Noël",
+   "en": "to share a Christmas dinner",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.99,
+    "pitch": 1.03
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "avec les Casques bleus français de la Force intérimaire des Nations unies au Liban, la Finul.",
+   "en": "with the French peacekeepers of the United Nations Interim Force in Lebanon, UNIFIL.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.06,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "franceinfo ajoute que ces soldats doivent entamer un retrait progressif",
+   "en": "«franceinfo» adds that these soldiers are due to begin a gradual withdrawal",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.08
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "dès le trente et un décembre,",
+   "en": "from the 31st of December,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.0,
+    "pitch": 1.055
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "et que le chef de l'État est attendu ce mardi à Beyrouth",
+   "en": "and that the head of state is expected in Beirut today, Tuesday",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.99,
+    "pitch": 1.03
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "pour soutenir le président libanais, Joseph Aoun.",
+   "en": "to support the Lebanese President, «Joseph Aoun».",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.06,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le Monde précise que le chef de l'État a demandé que la souveraineté du territoire libanais soit respectée,",
+   "en": "«Le Monde» says the head of state asked for Lebanese sovereignty to be respected,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "en insistant sur le départ des troupes israéliennes et le désarmement du Hezbollah,",
+   "en": "insisting on the departure of Israeli troops and the disarmament of «Hezbollah»",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.98,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "pour pouvoir établir la paix.",
+   "en": "so that peace can be established.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.07,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le Figaro rappelle que le mandat de la Finul expire à la fin du mois,",
+   "en": "«Le Figaro» recalls that UNIFIL's mandate expires at the end of the month,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "et que cette nouvelle mission multinationale accompagnerait l'armée libanaise.",
+   "en": "and that this new multinational mission would accompany the Lebanese army.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.07,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Dans le reste de l'actualité, selon franceinfo et Le Monde,",
+   "en": "In other news, according to «franceinfo» and «Le Monde»,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.03,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "un collectif de victimes de violences sexuelles",
+   "en": "a group of victims of sexual violence",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.0,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "demande au pape de ne pas nommer cardinal l'archevêque de Paris, Laurent Ulrich.",
+   "en": "is asking the Pope not to make the Archbishop of Paris, «Laurent Ulrich», a cardinal.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.07,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le Monde précise que le collectif a reproché à l'archevêque d'avoir maintenu dans l'Église,",
+   "en": "«Le Monde» says the group blamed the archbishop for having kept in the Church,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "pendant son mandat à Lille, un prêtre condamné pour viols sur mineures,",
+   "en": "during his time in «Lille», a priest convicted of raping minors,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "et que l'archevêque a affirmé lui avoir interdit d'exercer ses fonctions religieuses.",
+   "en": "and that the archbishop has said he forbade the priest from exercising his religious functions.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.07,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le Monde ajoute que Laurent Ulrich doit être nommé cardinal par le pape Léon XIV en février.",
+   "en": "«Le Monde» adds that «Laurent Ulrich» is to be made a cardinal by Pope Leo the Fourteenth in February.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.0,
+    "pitch": 1.02
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Pour finir, à l'ONU: selon franceinfo et Libération,",
+   "en": "And finally, at the United Nations: according to «franceinfo» and «Libération»,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "le Conseil de sécurité recommande la diplomate du Guyana Catherine Pollard",
+   "en": "the Security Council is recommending the Guyanese diplomat «Catherine Pollard»",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.97,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "pour diriger l'organisation par intérim.",
+   "en": "to lead the organisation on an interim basis.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.04,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Libération précise qu'elle assurerait la succession d'António Guterres pendant au moins deux mois,",
+   "en": "«Libération» says she would succeed «António Guterres» for at least two months,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "après onze scrutins infructueux.",
+   "en": "after eleven fruitless ballots.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.03,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Voilà pour l'essentiel.",
+   "en": "That is the main news.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 0.97
+   }
+  }
+ ],
+ "programme_order": 0,
+ "handover": "junction",
+ "title_en": "The morning news, Tuesday 22 December",
+ "edition": "morning",
+ "region": "fr-FR",
+ "region_label": "France",
+ "headline_en": "The European Central Bank advises Europeans to keep some cash at home as cyberattacks on banks rise, franceinfo and Le Figaro write",
+ "summary_en": [
+  "The European Central Bank advises Europeans to keep some cash at home as cyberattacks on banks rise, franceinfo and Le Figaro write",
+  "In Lebanon, Emmanuel Macron called on Monday for a new multinational mission after UNIFIL, franceinfo and Le Monde write",
+  "A wave of cyberattacks ahead of Christmas, with artificial intelligence blamed as the accelerator, Le Figaro and Libération write"
+ ]
+}

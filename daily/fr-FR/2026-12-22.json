@@ -1,0 +1,52 @@
+{
+ "schema": 1,
+ "channel": "daily",
+ "dialect": "fr-FR",
+ "date": "2026-12-22",
+ "episodes": [
+  {
+   "id": "fr-FR-Le journal du matin, mardi 22 décembre",
+   "file": "podcast-daily-2026-12-22-morning-news-fr-FR.json",
+   "bytes": 13622,
+   "sha256": "86aeaf4547390dccb11a550dd236a47600db1320103f14034df79ad5a9cdd0df",
+   "date": "2026-12-22",
+   "edition": "morning",
+   "programme": "news",
+   "programme_order": 0,
+   "segment_order": null,
+   "region": "fr-FR",
+   "region_label": "France",
+   "title": "Le journal du matin, mardi 22 décembre",
+   "title_en": "The morning news, Tuesday 22 December",
+   "headline_en": "The European Central Bank advises Europeans to keep some cash at home as cyberattacks on banks rise, franceinfo and Le Figaro write",
+   "summary_en": [
+    "The European Central Bank advises Europeans to keep some cash at home as cyberattacks on banks rise, franceinfo and Le Figaro write",
+    "In Lebanon, Emmanuel Macron called on Monday for a new multinational mission after UNIFIL, franceinfo and Le Monde write",
+    "A wave of cyberattacks ahead of Christmas, with artificial intelligence blamed as the accelerator, Le Figaro and Libération write"
+   ]
+  },
+  {
+   "id": "fr-FR-La météo, mardi 22 décembre",
+   "file": "podcast-daily-2026-12-22-morning-weather-fr-FR.json",
+   "bytes": 5938,
+   "sha256": "20d902bc5848b04403a20121bbc1813d1b985fd032785468719dd3847e3d8944",
+   "date": "2026-12-22",
+   "edition": "morning",
+   "programme": "weather",
+   "programme_order": 2,
+   "segment_order": null,
+   "region": "fr-FR",
+   "region_label": "France",
+   "title": "La météo, mardi 22 décembre",
+   "title_en": "Today's weather, Tuesday 22 December",
+   "headline_en": "Rain or drizzle in all six cities, per the Météo-France models",
+   "summary_en": [
+    "Rain or drizzle in all six cities, per the Météo-France models",
+    "Bordeaux today: light rain, 5 to 13 degrees, wind up to 26 km/h"
+   ]
+  }
+ ],
+ "content": "f9c050537dd0d0123aa1d5edf8b94a524508e2525d3c59bd16a3a38207b3e838",
+ "rev": 1,
+ "updated": "2026-12-22T06:22:46.283Z"
+}

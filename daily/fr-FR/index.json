@@ -5,6 +5,47 @@
  "base": "https://pshoben.github.io/podyglot-daily/",
  "episodes": [
   {
+   "id": "fr-FR-Le journal du matin, mardi 22 décembre",
+   "file": "podcast-daily-2026-12-22-morning-news-fr-FR.json",
+   "bytes": 13622,
+   "sha256": "86aeaf4547390dccb11a550dd236a47600db1320103f14034df79ad5a9cdd0df",
+   "date": "2026-12-22",
+   "edition": "morning",
+   "programme": "news",
+   "programme_order": 0,
+   "segment_order": null,
+   "region": "fr-FR",
+   "region_label": "France",
+   "title": "Le journal du matin, mardi 22 décembre",
+   "title_en": "The morning news, Tuesday 22 December",
+   "headline_en": "The European Central Bank advises Europeans to keep some cash at home as cyberattacks on banks rise, franceinfo and Le Figaro write",
+   "summary_en": [
+    "The European Central Bank advises Europeans to keep some cash at home as cyberattacks on banks rise, franceinfo and Le Figaro write",
+    "In Lebanon, Emmanuel Macron called on Monday for a new multinational mission after UNIFIL, franceinfo and Le Monde write",
+    "A wave of cyberattacks ahead of Christmas, with artificial intelligence blamed as the accelerator, Le Figaro and Libération write"
+   ]
+  },
+  {
+   "id": "fr-FR-La météo, mardi 22 décembre",
+   "file": "podcast-daily-2026-12-22-morning-weather-fr-FR.json",
+   "bytes": 5938,
+   "sha256": "20d902bc5848b04403a20121bbc1813d1b985fd032785468719dd3847e3d8944",
+   "date": "2026-12-22",
+   "edition": "morning",
+   "programme": "weather",
+   "programme_order": 2,
+   "segment_order": null,
+   "region": "fr-FR",
+   "region_label": "France",
+   "title": "La météo, mardi 22 décembre",
+   "title_en": "Today's weather, Tuesday 22 December",
+   "headline_en": "Rain or drizzle in all six cities, per the Météo-France models",
+   "summary_en": [
+    "Rain or drizzle in all six cities, per the Météo-France models",
+    "Bordeaux today: light rain, 5 to 13 degrees, wind up to 26 km/h"
+   ]
+  },
+  {
    "id": "fr-FR-Le journal du matin, lundi 21 décembre",
    "file": "podcast-daily-2026-12-21-morning-news-fr-FR.json",
    "bytes": 10828,
@@ -715,67 +756,6 @@
    "summary_en": [
     "Strasbourg and Lyon go below zero today; Paris is the only one of the six cities with drizzle, per the Météo-France models",
     "Strasbourg today: overcast, minus 4 to 2 degrees, winds of up to 7 km/h, per the Météo-France models"
-   ]
-  },
-  {
-   "id": "fr-FR-Le journal du matin, lundi 7 décembre",
-   "file": "podcast-daily-2026-12-07-morning-news-fr-FR.json",
-   "bytes": 17517,
-   "sha256": "87ab54aa521bf74a6853d6e654da07f762675a63f96e04ba2a52035530648aad",
-   "date": "2026-12-07",
-   "edition": "morning",
-   "programme": "news",
-   "programme_order": 0,
-   "segment_order": null,
-   "region": "fr-FR",
-   "region_label": "France",
-   "title": "Le journal du matin, lundi 7 décembre",
-   "title_en": "The morning news, Monday 7 December",
-   "headline_en": "Budget 2027: Prime Minister Sébastien Lecornu's government may resort to Article 49.3, Libération and Le Figaro report",
-   "summary_en": [
-    "Budget 2027: Prime Minister Sébastien Lecornu's government may resort to Article 49.3, Libération and Le Figaro report",
-    "Israel: former army chief Gadi Eisenkot says he can form a government to replace Prime Minister Benjamin Netanyahu",
-    "Presidential race: Raphaël Glucksmann holds his first big Paris rally; his campaign says 12,000 came"
-   ]
-  },
-  {
-   "id": "fr-FR-Le sport, lundi 7 décembre",
-   "file": "podcast-daily-2026-12-07-morning-sport-fr-FR.json",
-   "bytes": 5343,
-   "sha256": "bc11d776bbd95aac687dce6405aa659e76e8241e175be6af5d085303511c1f3f",
-   "date": "2026-12-07",
-   "edition": "morning",
-   "programme": "sport",
-   "programme_order": 1,
-   "segment_order": null,
-   "region": "fr-FR",
-   "region_label": "France",
-   "title": "Le sport, lundi 7 décembre",
-   "title_en": "Today's sport, Monday 7 December",
-   "headline_en": "Handball: the French women face the Faroe Islands at the European Championship this evening",
-   "summary_en": [
-    "Handball: the French women face the Faroe Islands at the European Championship this evening",
-    "Football: France's under-17s meet Japan in a World Cup quarter-final in Qatar"
-   ]
-  },
-  {
-   "id": "fr-FR-La météo, lundi 7 décembre",
-   "file": "podcast-daily-2026-12-07-morning-weather-fr-FR.json",
-   "bytes": 5938,
-   "sha256": "a0b3dbed728b6edb062f2c04ed579a97f2547a8d073b4bb1074c880acfa5dd92",
-   "date": "2026-12-07",
-   "edition": "morning",
-   "programme": "weather",
-   "programme_order": 2,
-   "segment_order": null,
-   "region": "fr-FR",
-   "region_label": "France",
-   "title": "La météo, lundi 7 décembre",
-   "title_en": "Today's weather, Monday 7 December",
-   "headline_en": "Overcast in all six cities today, from Lille to Marseille, per the Météo-France models",
-   "summary_en": [
-    "Overcast in all six cities today, from Lille to Marseille, per the Météo-France models",
-    "Marseille today: overcast, 8 to 14 degrees, winds of up to 9 km/h, per the Météo-France models"
    ]
   }
  ]
