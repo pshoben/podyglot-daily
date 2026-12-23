@@ -1,0 +1,52 @@
+{
+ "schema": 1,
+ "channel": "daily",
+ "dialect": "fr-FR",
+ "date": "2026-12-23",
+ "episodes": [
+  {
+   "id": "fr-FR-Le journal du matin, mercredi 23 décembre",
+   "file": "podcast-daily-2026-12-23-morning-news-fr-FR.json",
+   "bytes": 14568,
+   "sha256": "4d49427c7f5a06aacd125c2e47393934eb284f387944453623d9a977adca4b8a",
+   "date": "2026-12-23",
+   "edition": "morning",
+   "programme": "news",
+   "programme_order": 0,
+   "segment_order": null,
+   "region": "fr-FR",
+   "region_label": "France",
+   "title": "Le journal du matin, mercredi 23 décembre",
+   "title_en": "The morning news, Wednesday 23 December",
+   "headline_en": "Marseille anti-drug-trafficking activist Amine Kessaci leaves the Ecologists and joins Raphael Glucksmann's presidential campaign, franceinfo and Le Monde write",
+   "summary_en": [
+    "Marseille anti-drug-trafficking activist Amine Kessaci leaves the Ecologists and joins Raphael Glucksmann's presidential campaign, franceinfo and Le Monde write",
+    "American actor and director Clint Eastwood dies at 96, franceinfo and Le Figaro write",
+    "Flu, Covid and bronchiolitis put hospitals under strain as the epidemic peak nears, Ouest-France and Liberation write"
+   ]
+  },
+  {
+   "id": "fr-FR-La météo, mercredi 23 décembre",
+   "file": "podcast-daily-2026-12-23-morning-weather-fr-FR.json",
+   "bytes": 4788,
+   "sha256": "357345a9f7409a19beb3db32af6698796df90c3204753226686a499084ca88df",
+   "date": "2026-12-23",
+   "edition": "morning",
+   "programme": "weather",
+   "programme_order": 2,
+   "segment_order": null,
+   "region": "fr-FR",
+   "region_label": "France",
+   "title": "La météo, mercredi 23 décembre",
+   "title_en": "Today's weather, Wednesday 23 December",
+   "headline_en": "Drizzle in four of six cities, overcast in two, per the Météo-France models",
+   "summary_en": [
+    "Drizzle in four of six cities, overcast in two, per the Météo-France models",
+    "Marseille today: overcast, 7 to 10 degrees, wind up to 26 km/h"
+   ]
+  }
+ ],
+ "content": "73c574a3f167ebd6a18bfd311db2f6ca4f6f32dea72308e5ddfe45c8e7da9651",
+ "rev": 1,
+ "updated": "2026-12-23T06:22:27.704Z"
+}

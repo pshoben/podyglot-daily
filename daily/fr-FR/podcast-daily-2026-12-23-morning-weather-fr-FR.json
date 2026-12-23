@@ -1,0 +1,179 @@
+{
+ "title": "La météo, mercredi 23 décembre",
+ "dialect": "fr-FR",
+ "speakers": {
+  "SPK1": {
+   "persona": "fr-FR-daily-weather",
+   "wpm": 191,
+   "rate_multiplier": 0.75,
+   "pitch_multiplier": 0.63
+  }
+ },
+ "channel": "daily",
+ "programme": "weather",
+ "date": "2026-12-23",
+ "voice_policy": "distinct_per_speaker",
+ "turns": [
+  {
+   "speaker": "SPK1",
+   "text": "Aujourd'hui, la bruine concerne quatre de nos six villes, et Marseille comme Lyon",
+   "en": "Today, drizzle covers four of our six cities, and «Marseille» and «Lyon» both",
+   "prosody": {
+    "pause_ms": 240,
+    "rate": 1.0,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "restent sous un ciel couvert,",
+   "en": "stay under an overcast sky,",
+   "prosody": {
+    "pause_ms": 240,
+    "rate": 0.99,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "selon les prévisions de Météo-France.",
+   "en": "according to the «Météo-France» forecasts.",
+   "prosody": {
+    "pause_ms": 240,
+    "rate": 1.06,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le ciel de Marseille reste couvert, entre sept et dix degrés,",
+   "en": "The sky over «Marseille» stays overcast, between seven and ten degrees,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.03,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "mais c'est la ville où le vent souffle le plus, jusqu'à vingt-six kilomètres par heure.",
+   "en": "but it is the city where the wind blows hardest, up to twenty-six kilometres an hour.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.07,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "À Lille, la bruine accompagne le plus grand écart des six:",
+   "en": "In «Lille», the drizzle comes with the biggest temperature gap of the six:",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "six degrés au minimum, douze au maximum, et un vent qui grimpe à vingt-trois kilomètres par heure.",
+   "en": "six degrees at the minimum, twelve at the maximum, and a wind climbing to twenty-three kilometres an hour.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.1,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Strasbourg bruine aussi,",
+   "en": "«Strasbourg» has drizzle too,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.98,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "le mercure oscillant entre cinq et huit degrés, et le vent soufflant à vingt kilomètres par heure.",
+   "en": "the mercury ranging between five and eight degrees, and the wind blowing at twenty kilometres an hour.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "À Paris, c'est la même bruine, entre six et dix degrés, et le vent culmine à treize kilomètres par heure.",
+   "en": "In «Paris» it is the same drizzle, between six and ten degrees, and the wind peaks at thirteen kilometres an hour.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.02
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Lyon garde un ciel couvert, de cinq à neuf degrés,",
+   "en": "«Lyon» keeps an overcast sky, from five to nine degrees,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "tandis que le vent atteint douze kilomètres par heure.",
+   "en": "while the wind reaches twelve kilometres an hour.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.03,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Bordeaux est sous la bruine;",
+   "en": "«Bordeaux» is under drizzle;",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "le minimum y est de six degrés, le maximum de onze, avec un souffle de dix kilomètres par heure.",
+   "en": "the minimum there is six degrees, the maximum eleven, with a breeze of ten kilometres an hour.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.03,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Voilà pour la météo.",
+   "en": "That is it for the weather.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 0.97
+   }
+  }
+ ],
+ "programme_order": 2,
+ "handover": "junction",
+ "title_en": "Today's weather, Wednesday 23 December",
+ "edition": "morning",
+ "region": "fr-FR",
+ "region_label": "France",
+ "headline_en": "Drizzle in four of six cities, overcast in two, per the Météo-France models",
+ "summary_en": [
+  "Drizzle in four of six cities, overcast in two, per the Météo-France models",
+  "Marseille today: overcast, 7 to 10 degrees, wind up to 26 km/h"
+ ]
+}
