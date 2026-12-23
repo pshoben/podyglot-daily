@@ -1,9 +1,10 @@
 {
  "schema": 1,
  "base": "https://pshoben.github.io/podyglot-daily/archive/",
- "generated": "2026-12-23T06:22:27.704Z",
+ "generated": "2026-12-23T10:06:08.674Z",
  "archived_before": "2026-12-09",
  "live_window_days": 14,
+ "keep_dates": 28,
  "channels": [
   {
    "dialect": "es-AR",
@@ -25,7 +26,7 @@
   },
   {
    "dialect": "es-ES",
-   "episodes": 165,
+   "episodes": 139,
    "archived_before": null,
    "index": "daily/es-ES/index.json"
   },
@@ -37,7 +38,7 @@
   },
   {
    "dialect": "fr-BE",
-   "episodes": 84,
+   "episodes": 69,
    "archived_before": null,
    "index": "daily/fr-BE/index.json"
   },
@@ -49,7 +50,7 @@
   },
   {
    "dialect": "fr-FR",
-   "episodes": 173,
+   "episodes": 39,
    "archived_before": "2026-12-09",
    "index": "daily/fr-FR/index.json"
   }

@@ -2,6 +2,7 @@
  "schema": 1,
  "base": "https://pshoben.github.io/podyglot-daily/",
  "live_window_days": 14,
+ "keep_dates": 28,
  "archived_before": "2026-12-09",
  "channels": [
   {
@@ -13,6 +14,8 @@
    "latest_date": null,
    "archived": 56,
    "archived_before": null,
+   "pruned_before": null,
+   "pruned": 0,
    "archive": "archive/daily/es-AR/index.json"
   },
   {
@@ -24,6 +27,8 @@
    "latest_date": null,
    "archived": 45,
    "archived_before": null,
+   "pruned_before": null,
+   "pruned": 0,
    "archive": "archive/daily/es-CL/index.json"
   },
   {
@@ -35,6 +40,8 @@
    "latest_date": null,
    "archived": 56,
    "archived_before": null,
+   "pruned_before": null,
+   "pruned": 0,
    "archive": "archive/daily/es-CO/index.json"
   },
   {
@@ -44,8 +51,10 @@
    "live": false,
    "episodes": 0,
    "latest_date": null,
-   "archived": 165,
+   "archived": 139,
    "archived_before": null,
+   "pruned_before": null,
+   "pruned": 0,
    "archive": "archive/daily/es-ES/index.json"
   },
   {
@@ -57,6 +66,8 @@
    "latest_date": null,
    "archived": 55,
    "archived_before": null,
+   "pruned_before": null,
+   "pruned": 0,
    "archive": "archive/daily/es-MX/index.json"
   },
   {
@@ -66,8 +77,10 @@
    "live": false,
    "episodes": 0,
    "latest_date": null,
-   "archived": 84,
+   "archived": 69,
    "archived_before": null,
+   "pruned_before": null,
+   "pruned": 0,
    "archive": "archive/daily/fr-BE/index.json"
   },
   {
@@ -79,6 +92,8 @@
    "latest_date": null,
    "archived": 53,
    "archived_before": null,
+   "pruned_before": null,
+   "pruned": 0,
    "archive": "archive/daily/fr-CA/index.json"
   },
   {
@@ -88,8 +103,10 @@
    "live": true,
    "episodes": 36,
    "latest_date": "2026-12-23",
-   "archived": 173,
+   "archived": 39,
    "archived_before": "2026-12-09",
+   "pruned_before": null,
+   "pruned": 0,
    "archive": "archive/daily/fr-FR/index.json"
   }
  ]
