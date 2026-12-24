@@ -5,6 +5,46 @@
  "base": "https://pshoben.github.io/podyglot-daily/",
  "episodes": [
   {
+   "id": "fr-FR-Le journal du matin, jeudi 24 décembre",
+   "file": "podcast-daily-2026-12-24-morning-news-fr-FR.json",
+   "bytes": 9533,
+   "sha256": "0890549a0989b98380a119e451f7c85a7e513fe13d7ab0fed24bd9f4840e8080",
+   "date": "2026-12-24",
+   "edition": "morning",
+   "programme": "news",
+   "programme_order": 0,
+   "segment_order": null,
+   "region": "fr-FR",
+   "region_label": "France",
+   "title": "Le journal du matin, jeudi 24 décembre",
+   "title_en": "The morning news, Thursday 24 December",
+   "headline_en": "Four atolls of French Polynesia are on maximum alert as tropical depression Zita approaches, Ouest-France and Le Monde write",
+   "summary_en": [
+    "Four atolls of French Polynesia are on maximum alert as tropical depression Zita approaches, Ouest-France and Le Monde write",
+    "The Christmas truce between Russia and Ukraine came into force on Wednesday evening after a day of bombing, franceinfo and Le Figaro write"
+   ]
+  },
+  {
+   "id": "fr-FR-La météo, jeudi 24 décembre",
+   "file": "podcast-daily-2026-12-24-morning-weather-fr-FR.json",
+   "bytes": 4741,
+   "sha256": "5f423e6cb129d44bbe51cf31df08e002b792f6428b1c2b22d8c729415f2be3c6",
+   "date": "2026-12-24",
+   "edition": "morning",
+   "programme": "weather",
+   "programme_order": 2,
+   "segment_order": null,
+   "region": "fr-FR",
+   "region_label": "France",
+   "title": "La météo, jeudi 24 décembre",
+   "title_en": "Today's weather, Thursday 24 December",
+   "headline_en": "Overcast skies in all six cities, per the Météo-France models",
+   "summary_en": [
+    "Overcast skies in all six cities, per the Météo-France models",
+    "Lille today: overcast, 10 to 13 degrees, wind up to 24 km/h"
+   ]
+  },
+  {
    "id": "fr-FR-Le journal du matin, mercredi 23 décembre",
    "file": "podcast-daily-2026-12-23-morning-news-fr-FR.json",
    "bytes": 14568,
@@ -695,47 +735,6 @@
    "summary_en": [
     "Light rain or drizzle in five of the six cities and an overcast Marseille today, per the Météo-France models",
     "Marseille today: overcast, 9 to 15 degrees, winds of up to 40 km/h, per the Météo-France models"
-   ]
-  },
-  {
-   "id": "fr-FR-Le journal du matin, mercredi 9 décembre",
-   "file": "podcast-daily-2026-12-09-morning-news-fr-FR.json",
-   "bytes": 14973,
-   "sha256": "d03d22ea5facaa3540f2a2fbfd63ebb993041443bc926aa10bbad277588b7889",
-   "date": "2026-12-09",
-   "edition": "morning",
-   "programme": "news",
-   "programme_order": 0,
-   "segment_order": null,
-   "region": "fr-FR",
-   "region_label": "France",
-   "title": "Le journal du matin, mercredi 9 décembre",
-   "title_en": "The morning news, Wednesday 9 December",
-   "headline_en": "Budget: Prime Minister Sébastien Lecornu used Article 49.3 on Tuesday for the Social Security budget, Le Monde and franceinfo report",
-   "summary_en": [
-    "Budget: Prime Minister Sébastien Lecornu used Article 49.3 on Tuesday for the Social Security budget, Le Monde and franceinfo report",
-    "Saudi Arabia: a landmark tower in Riyadh was hit by a Houthi attack early Wednesday, Le Monde and franceinfo report",
-    "Budget: Marine Le Pen says the RN will table two amendments, including one to fully restore the retirees' tax allowance"
-   ]
-  },
-  {
-   "id": "fr-FR-La météo, mercredi 9 décembre",
-   "file": "podcast-daily-2026-12-09-morning-weather-fr-FR.json",
-   "bytes": 5918,
-   "sha256": "8f4c0f871ff147eef7e6574c48a2ff799cdaa82dd02bc4165b0f40fd08a1ea54",
-   "date": "2026-12-09",
-   "edition": "morning",
-   "programme": "weather",
-   "programme_order": 2,
-   "segment_order": null,
-   "region": "fr-FR",
-   "region_label": "France",
-   "title": "La météo, mercredi 9 décembre",
-   "title_en": "Today's weather, Wednesday 9 December",
-   "headline_en": "Snow in Strasbourg, drizzle in four of the six cities and an overcast Marseille today, per the Météo-France models",
-   "summary_en": [
-    "Snow in Strasbourg, drizzle in four of the six cities and an overcast Marseille today, per the Météo-France models",
-    "Strasbourg today: snow, minus 1 to 4 degrees, winds of up to 19 km/h, per the Météo-France models"
    ]
   }
  ]

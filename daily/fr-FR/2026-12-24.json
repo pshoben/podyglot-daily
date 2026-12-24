@@ -1,0 +1,51 @@
+{
+ "schema": 1,
+ "channel": "daily",
+ "dialect": "fr-FR",
+ "date": "2026-12-24",
+ "episodes": [
+  {
+   "id": "fr-FR-Le journal du matin, jeudi 24 décembre",
+   "file": "podcast-daily-2026-12-24-morning-news-fr-FR.json",
+   "bytes": 9533,
+   "sha256": "0890549a0989b98380a119e451f7c85a7e513fe13d7ab0fed24bd9f4840e8080",
+   "date": "2026-12-24",
+   "edition": "morning",
+   "programme": "news",
+   "programme_order": 0,
+   "segment_order": null,
+   "region": "fr-FR",
+   "region_label": "France",
+   "title": "Le journal du matin, jeudi 24 décembre",
+   "title_en": "The morning news, Thursday 24 December",
+   "headline_en": "Four atolls of French Polynesia are on maximum alert as tropical depression Zita approaches, Ouest-France and Le Monde write",
+   "summary_en": [
+    "Four atolls of French Polynesia are on maximum alert as tropical depression Zita approaches, Ouest-France and Le Monde write",
+    "The Christmas truce between Russia and Ukraine came into force on Wednesday evening after a day of bombing, franceinfo and Le Figaro write"
+   ]
+  },
+  {
+   "id": "fr-FR-La météo, jeudi 24 décembre",
+   "file": "podcast-daily-2026-12-24-morning-weather-fr-FR.json",
+   "bytes": 4741,
+   "sha256": "5f423e6cb129d44bbe51cf31df08e002b792f6428b1c2b22d8c729415f2be3c6",
+   "date": "2026-12-24",
+   "edition": "morning",
+   "programme": "weather",
+   "programme_order": 2,
+   "segment_order": null,
+   "region": "fr-FR",
+   "region_label": "France",
+   "title": "La météo, jeudi 24 décembre",
+   "title_en": "Today's weather, Thursday 24 December",
+   "headline_en": "Overcast skies in all six cities, per the Météo-France models",
+   "summary_en": [
+    "Overcast skies in all six cities, per the Météo-France models",
+    "Lille today: overcast, 10 to 13 degrees, wind up to 24 km/h"
+   ]
+  }
+ ],
+ "content": "0527142ede348f978b6ef5a8dab2e03ce6daf0759375ed4dd103d004efdf3f33",
+ "rev": 1,
+ "updated": "2026-12-24T06:20:40.119Z"
+}

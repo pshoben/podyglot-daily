@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-23T10:06:08.674Z",
+ "generated": "2026-12-24T06:20:40.119Z",
  "channels": [
   {
    "dialect": "es-AR",
@@ -81,13 +81,17 @@
   },
   {
    "dialect": "fr-FR",
-   "updated": "2026-12-23T06:22:27.704Z",
-   "content": "4a3f3291001872aa1a7b33d715e2817823cb749f9a0e1084b06a8a7c01eda3a5",
+   "updated": "2026-12-24T06:20:40.119Z",
+   "content": "c8221355227da81a84fa27d3bf993b3a781bd751292ca73169430dded5e9884f",
    "days": 14,
    "episodes": 36,
-   "latest_date": "2026-12-23",
-   "last_written": [],
-   "last_removed": [],
+   "latest_date": "2026-12-24",
+   "last_written": [
+    "2026-12-24"
+   ],
+   "last_removed": [
+    "2026-12-09"
+   ],
    "bitmap": "daily/fr-FR/bitmap.json"
   }
  ]

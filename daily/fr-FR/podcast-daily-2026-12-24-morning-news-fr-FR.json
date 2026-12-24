@@ -1,0 +1,369 @@
+{
+ "title": "Le journal du matin, jeudi 24 décembre",
+ "dialect": "fr-FR",
+ "speakers": {
+  "SPK1": {
+   "persona": "fr-FR-daily-news",
+   "wpm": 191,
+   "rate_multiplier": 0.96,
+   "pitch_multiplier": 0.94
+  }
+ },
+ "channel": "daily",
+ "programme": "news",
+ "date": "2026-12-24",
+ "voice_policy": "distinct_per_speaker",
+ "turns": [
+  {
+   "speaker": "SPK1",
+   "text": "Jeudi vingt-quatre décembre. Le journal du matin.",
+   "en": "Thursday 24th December. The morning news.",
+   "prosody": {
+    "pause_ms": 240,
+    "rate": 0.98,
+    "pitch": 1.02
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "À l'approche de la dépression tropicale Zita,",
+   "en": "As tropical depression «Zita» approaches,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "quatre atolls de Polynésie française sont placés au niveau d'alerte maximal,",
+   "en": "four atolls of French Polynesia have been placed on the maximum alert level,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.98,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "écrivent Ouest-France et Le Monde.",
+   "en": "«Ouest-France» and «Le Monde» write.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "La trêve de Noël entre la Russie et l'Ukraine est entrée en vigueur mercredi soir,",
+   "en": "The Christmas truce between Russia and Ukraine came into force on Wednesday evening,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.0,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "après une journée de bombardements,",
+   "en": "after a day of bombing,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.97,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "écrivent franceinfo et Le Figaro.",
+   "en": "«franceinfo» and «Le Figaro» write.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.03,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "On commence par la Polynésie:",
+   "en": "We begin with French Polynesia:",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.1
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Ouest-France écrit que la dépression Zita doit se rapprocher de Mataiva,",
+   "en": "«Ouest-France» writes that depression «Zita» is due to approach «Mataiva»,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.075
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Tikehau, Rangiroa et Makatea,",
+   "en": "«Tikehau», «Rangiroa» and «Makatea»,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.0,
+    "pitch": 1.05
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "des atolls que Météo-France a placés au niveau d'alerte maximal",
+   "en": "atolls that «Météo-France» has placed on the maximum alert level",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.98,
+    "pitch": 1.025
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "pour le vent, la pluie et le risque de submersion par les vagues.",
+   "en": "for wind, rain and the risk of submersion by waves.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.06,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Ouest-France ajoute que les habitants du nord des Tuamotu sont confinés,",
+   "en": "«Ouest-France» adds that residents of the northern Tuamotu are confined indoors,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.98,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "face à de fortes pluies et à des rafales.",
+   "en": "facing heavy rain and gusts.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.07,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le Monde écrit que quatre atolls de la collectivité d'outre-mer",
+   "en": "«Le Monde» writes that four atolls of the overseas territory",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.03,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "sont menacés depuis mardi",
+   "en": "have been under threat since Tuesday",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.0,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "par le vent, la pluie et un risque de submersion par les vagues.",
+   "en": "from wind, rain and a risk of submersion by waves.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.08,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Libération rapporte que plusieurs îles sont en vigilance rouge,",
+   "en": "«Libération» reports that several islands are on red alert,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "et que des sites touristiques sont fermés.",
+   "en": "and that tourist sites are closed.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.03,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "On passe à autre chose,",
+   "en": "We move to another story,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.08
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "avec la trêve de Noël:",
+   "en": "with the Christmas truce:",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.0,
+    "pitch": 1.055
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "franceinfo écrit qu'elle a débuté après une ultime journée de bombardement,",
+   "en": "«franceinfo» writes that it began after one last day of bombing,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.03
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "et que les observateurs internationaux européens restent prudents sur la capacité de la Russie à respecter le cessez-le-feu.",
+   "en": "and that European international observers remain cautious about Russia's ability to respect the ceasefire.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.09,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "franceinfo ajoute que Vladimir Poutine bombardait massivement et sans relâche,",
+   "en": "«franceinfo» adds that Vladimir Putin was bombing massively and relentlessly",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "à moins de deux heures de l'entrée en vigueur du cessez-le-feu, mercredi soir.",
+   "en": "less than two hours before the ceasefire came into force on Wednesday evening.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.03,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le Figaro rapporte que le président américain, Donald Trump,",
+   "en": "«Le Figaro» reports that the American president, Donald Trump,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.04,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "a salué mercredi soir l'entrée en vigueur du cessez-le-feu,",
+   "en": "welcomed the ceasefire coming into force on Wednesday evening,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.0,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "et qu'il a dit s'attendre à ce que Kiev et Moscou respectent pleinement la trêve.",
+   "en": "and said he expects Kyiv and Moscow to respect the truce fully.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.08,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le Monde écrit que, sous couvert de «trêve de Noël»,",
+   "en": "«Le Monde» writes that, under cover of the “Christmas truce”,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "la Russie intensifie son pilonnage de Zaporijia.",
+   "en": "Russia is stepping up its pounding of Zaporizhzhia.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.07,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le Monde précise qu'en détruisant les ouvrages qui franchissent le Dniepr et en menaçant de lancer sur la ville un «safari humain» par drones,",
+   "en": "«Le Monde» adds that by destroying the structures crossing the Dnieper and threatening to unleash a “human safari” of drones on the city,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Moscou cherche à la rendre invivable,",
+   "en": "Moscow is trying to make it uninhabitable,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.98,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "alors que ses troupes ne parviennent pas à progresser vers elle.",
+   "en": "while its troops are failing to advance towards it.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.09,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Voilà pour l'essentiel.",
+   "en": "That is the main news.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 0.97
+   }
+  }
+ ],
+ "programme_order": 0,
+ "handover": "junction",
+ "title_en": "The morning news, Thursday 24 December",
+ "edition": "morning",
+ "region": "fr-FR",
+ "region_label": "France",
+ "headline_en": "Four atolls of French Polynesia are on maximum alert as tropical depression Zita approaches, Ouest-France and Le Monde write",
+ "summary_en": [
+  "Four atolls of French Polynesia are on maximum alert as tropical depression Zita approaches, Ouest-France and Le Monde write",
+  "The Christmas truce between Russia and Ukraine came into force on Wednesday evening after a day of bombing, franceinfo and Le Figaro write"
+ ]
+}

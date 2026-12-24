@@ -1,0 +1,189 @@
+{
+ "title": "La météo, jeudi 24 décembre",
+ "dialect": "fr-FR",
+ "speakers": {
+  "SPK1": {
+   "persona": "fr-FR-daily-weather",
+   "wpm": 191,
+   "rate_multiplier": 0.75,
+   "pitch_multiplier": 0.63
+  }
+ },
+ "channel": "daily",
+ "programme": "weather",
+ "date": "2026-12-24",
+ "voice_policy": "distinct_per_speaker",
+ "turns": [
+  {
+   "speaker": "SPK1",
+   "text": "Nos six villes ont aujourd'hui le même ciel couvert, indiquent les prévisions de Météo-France.",
+   "en": "All six of our cities have the same overcast sky today, the «Météo-France» forecasts indicate.",
+   "prosody": {
+    "pause_ms": 240,
+    "rate": 0.99,
+    "pitch": 1.02
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Lille a le minimum le plus élevé des six, dix degrés, pour treize au maximum,",
+   "en": "«Lille» has the highest minimum of the six, ten degrees, with thirteen at the maximum,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.0,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "et le vent le plus fort, vingt-quatre kilomètres par heure.",
+   "en": "and the strongest wind, twenty-four kilometres an hour.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.04,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Lyon marque quatre degrés au plus frais,",
+   "en": "«Lyon» records four degrees at the coolest,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.04,
+    "pitch": 1.08
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "le plus bas des six,",
+   "en": "the lowest of the six,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.055
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "et onze à son maximum,",
+   "en": "and eleven at its maximum,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.03
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "avec le vent le plus faible: six kilomètres par heure.",
+   "en": "with the lightest wind: six kilometres an hour.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.07,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le mercure s'échelonne à Strasbourg entre six et dix degrés,",
+   "en": "In «Strasbourg» the mercury ranges between six and ten degrees,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.0,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "tandis que le vent va jusqu'à vingt et un kilomètres par heure.",
+   "en": "while the wind goes up to twenty-one kilometres an hour.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.04,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Paris verra sept degrés au minimum et onze au maximum;",
+   "en": "«Paris» will see seven degrees at the minimum and eleven at the maximum;",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.99,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "le vent ne soufflera pas au-delà de quatorze kilomètres par heure.",
+   "en": "the wind will not blow beyond fourteen kilometres an hour.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.07,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Bordeaux compte quatorze degrés au maximum, huit au minimum,",
+   "en": "«Bordeaux» has fourteen degrees at the maximum, eight at the minimum,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.98,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "et dix kilomètres par heure seulement pour le vent.",
+   "en": "and a wind of only ten kilometres an hour.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.06,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "À Marseille, le thermomètre monte jusqu'à quatorze degrés, avec sept au minimum,",
+   "en": "In «Marseille» the thermometer climbs as high as fourteen degrees, with seven at the minimum,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.98,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "et dix-huit kilomètres par heure pour le vent.",
+   "en": "and a wind of eighteen kilometres an hour.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.03,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Voilà pour la météo.",
+   "en": "That is it for the weather.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 0.97
+   }
+  }
+ ],
+ "programme_order": 2,
+ "handover": "junction",
+ "title_en": "Today's weather, Thursday 24 December",
+ "edition": "morning",
+ "region": "fr-FR",
+ "region_label": "France",
+ "headline_en": "Overcast skies in all six cities, per the Météo-France models",
+ "summary_en": [
+  "Overcast skies in all six cities, per the Météo-France models",
+  "Lille today: overcast, 10 to 13 degrees, wind up to 24 km/h"
+ ]
+}
