@@ -5,6 +5,47 @@
  "base": "https://pshoben.github.io/podyglot-daily/",
  "episodes": [
   {
+   "id": "fr-FR-Le journal du matin, vendredi 25 décembre",
+   "file": "podcast-daily-2026-12-25-morning-news-fr-FR.json",
+   "bytes": 11748,
+   "sha256": "0e53f138f729febe351b098396e5084792ff4706c25dc6ad7f99c938e0473c09",
+   "date": "2026-12-25",
+   "edition": "morning",
+   "programme": "news",
+   "programme_order": 0,
+   "segment_order": null,
+   "region": "fr-FR",
+   "region_label": "France",
+   "title": "Le journal du matin, vendredi 25 décembre",
+   "title_en": "The morning news, Friday 25 December",
+   "headline_en": "The Christmas truce in Ukraine is broadly holding although Russia and Ukraine accuse each other of violations, Ouest-France and franceinfo write",
+   "summary_en": [
+    "The Christmas truce in Ukraine is broadly holding although Russia and Ukraine accuse each other of violations, Ouest-France and franceinfo write",
+    "In the Democratic Republic of the Congo, patients and health workers flee the fighting in South Kivu, according to Médecins sans frontières",
+    "Bethlehem celebrates Christmas in the hope of better days, Ouest-France and franceinfo write"
+   ]
+  },
+  {
+   "id": "fr-FR-La météo, vendredi 25 décembre",
+   "file": "podcast-daily-2026-12-25-morning-weather-fr-FR.json",
+   "bytes": 5713,
+   "sha256": "19dc81a9d83299188c06cfbc210429aa1c8d6d72ef786c8d5218d12873c0d066",
+   "date": "2026-12-25",
+   "edition": "morning",
+   "programme": "weather",
+   "programme_order": 2,
+   "segment_order": null,
+   "region": "fr-FR",
+   "region_label": "France",
+   "title": "La météo, vendredi 25 décembre",
+   "title_en": "Today's weather, Friday 25 December",
+   "headline_en": "Overcast skies in five of the six cities and rain only in Strasbourg, per the Météo-France models",
+   "summary_en": [
+    "Overcast skies in five of the six cities and rain only in Strasbourg, per the Météo-France models",
+    "Strasbourg today: rain, 8 to 10 degrees, wind up to 13 km/h"
+   ]
+  },
+  {
    "id": "fr-FR-Le journal du matin, jeudi 24 décembre",
    "file": "podcast-daily-2026-12-24-morning-news-fr-FR.json",
    "bytes": 9533,
@@ -674,67 +715,6 @@
    "summary_en": [
     "Rain in Lyon, light rain in Paris, Lille and Bordeaux, drizzle in Strasbourg and an overcast Marseille today, per the Météo-France models",
     "Marseille: 11 to 14 degrees, overcast, wind up to 44 km/h, per the Météo-France models"
-   ]
-  },
-  {
-   "id": "fr-FR-Le journal du matin, jeudi 10 décembre",
-   "file": "podcast-daily-2026-12-10-morning-news-fr-FR.json",
-   "bytes": 14718,
-   "sha256": "3769982c9a83bc054ac8991f471e08f560660b0b08a93f118ad55c85ab1dbcd2",
-   "date": "2026-12-10",
-   "edition": "morning",
-   "programme": "news",
-   "programme_order": 0,
-   "segment_order": null,
-   "region": "fr-FR",
-   "region_label": "France",
-   "title": "Le journal du matin, jeudi 10 décembre",
-   "title_en": "The morning news, Thursday 10 December",
-   "headline_en": "Budget: the Rassemblement national says it will not vote for the left's no-confidence motions on the Social Security budget",
-   "summary_en": [
-    "Budget: the Rassemblement national says it will not vote for the left's no-confidence motions on the Social Security budget",
-    "Israel: Gadi Eisenkot, former army chief, faces a Knesset confidence vote on his government this Thursday",
-    "State budget: Prime Minister Sébastien Lecornu is finalising a text he wants to pass by putting his government's survival on the line"
-   ]
-  },
-  {
-   "id": "fr-FR-Le sport, jeudi 10 décembre",
-   "file": "podcast-daily-2026-12-10-morning-sport-fr-FR.json",
-   "bytes": 4684,
-   "sha256": "e9abbd1bc2a759eaf1f81f1b2cc35b0880dec3156da0a305eed91688d8ce710f",
-   "date": "2026-12-10",
-   "edition": "morning",
-   "programme": "sport",
-   "programme_order": 1,
-   "segment_order": null,
-   "region": "fr-FR",
-   "region_label": "France",
-   "title": "Le sport, jeudi 10 décembre",
-   "title_en": "Today's sport, Thursday 10 December",
-   "headline_en": "Europa League: Rennes host Dinamo Zagreb at 6.45pm",
-   "summary_en": [
-    "Europa League: Rennes host Dinamo Zagreb at 6.45pm",
-    "Europa League: Marseille host Celta Vigo behind closed doors"
-   ]
-  },
-  {
-   "id": "fr-FR-La météo, jeudi 10 décembre",
-   "file": "podcast-daily-2026-12-10-morning-weather-fr-FR.json",
-   "bytes": 5880,
-   "sha256": "01ae6e75beeaf298ee9ef3f972df4e7ee2d76a5b64de14877ab81b5935c5a782",
-   "date": "2026-12-10",
-   "edition": "morning",
-   "programme": "weather",
-   "programme_order": 2,
-   "segment_order": null,
-   "region": "fr-FR",
-   "region_label": "France",
-   "title": "La météo, jeudi 10 décembre",
-   "title_en": "Today's weather, Thursday 10 December",
-   "headline_en": "Light rain or drizzle in five of the six cities and an overcast Marseille today, per the Météo-France models",
-   "summary_en": [
-    "Light rain or drizzle in five of the six cities and an overcast Marseille today, per the Météo-France models",
-    "Marseille today: overcast, 9 to 15 degrees, winds of up to 40 km/h, per the Météo-France models"
    ]
   }
  ]

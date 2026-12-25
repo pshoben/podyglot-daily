@@ -1,0 +1,52 @@
+{
+ "schema": 1,
+ "channel": "daily",
+ "dialect": "fr-FR",
+ "date": "2026-12-25",
+ "episodes": [
+  {
+   "id": "fr-FR-Le journal du matin, vendredi 25 décembre",
+   "file": "podcast-daily-2026-12-25-morning-news-fr-FR.json",
+   "bytes": 11748,
+   "sha256": "0e53f138f729febe351b098396e5084792ff4706c25dc6ad7f99c938e0473c09",
+   "date": "2026-12-25",
+   "edition": "morning",
+   "programme": "news",
+   "programme_order": 0,
+   "segment_order": null,
+   "region": "fr-FR",
+   "region_label": "France",
+   "title": "Le journal du matin, vendredi 25 décembre",
+   "title_en": "The morning news, Friday 25 December",
+   "headline_en": "The Christmas truce in Ukraine is broadly holding although Russia and Ukraine accuse each other of violations, Ouest-France and franceinfo write",
+   "summary_en": [
+    "The Christmas truce in Ukraine is broadly holding although Russia and Ukraine accuse each other of violations, Ouest-France and franceinfo write",
+    "In the Democratic Republic of the Congo, patients and health workers flee the fighting in South Kivu, according to Médecins sans frontières",
+    "Bethlehem celebrates Christmas in the hope of better days, Ouest-France and franceinfo write"
+   ]
+  },
+  {
+   "id": "fr-FR-La météo, vendredi 25 décembre",
+   "file": "podcast-daily-2026-12-25-morning-weather-fr-FR.json",
+   "bytes": 5713,
+   "sha256": "19dc81a9d83299188c06cfbc210429aa1c8d6d72ef786c8d5218d12873c0d066",
+   "date": "2026-12-25",
+   "edition": "morning",
+   "programme": "weather",
+   "programme_order": 2,
+   "segment_order": null,
+   "region": "fr-FR",
+   "region_label": "France",
+   "title": "La météo, vendredi 25 décembre",
+   "title_en": "Today's weather, Friday 25 December",
+   "headline_en": "Overcast skies in five of the six cities and rain only in Strasbourg, per the Météo-France models",
+   "summary_en": [
+    "Overcast skies in five of the six cities and rain only in Strasbourg, per the Météo-France models",
+    "Strasbourg today: rain, 8 to 10 degrees, wind up to 13 km/h"
+   ]
+  }
+ ],
+ "content": "a70faeb8aea06733778a5c18d18b253a66686eac80a66dd299ea9acadce25d7b",
+ "rev": 1,
+ "updated": "2026-12-25T06:23:46.774Z"
+}

@@ -1,0 +1,440 @@
+{
+ "title": "Le journal du matin, vendredi 25 décembre",
+ "dialect": "fr-FR",
+ "speakers": {
+  "SPK1": {
+   "persona": "fr-FR-daily-news",
+   "wpm": 191,
+   "rate_multiplier": 0.96,
+   "pitch_multiplier": 0.94
+  }
+ },
+ "channel": "daily",
+ "programme": "news",
+ "date": "2026-12-25",
+ "voice_policy": "distinct_per_speaker",
+ "turns": [
+  {
+   "speaker": "SPK1",
+   "text": "Vendredi vingt-cinq décembre. Le journal du matin.",
+   "en": "Friday 25th December. The morning news.",
+   "prosody": {
+    "pause_ms": 240,
+    "rate": 1.02,
+    "pitch": 1.02
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "En vigueur depuis mercredi,",
+   "en": "In force since Wednesday,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.03,
+    "pitch": 1.08
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "la trêve de Noël entre la Russie et l'Ukraine est globalement respectée,",
+   "en": "the Christmas truce between Russia and Ukraine is broadly holding,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.055
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "mais les deux camps s'accusent de violations,",
+   "en": "but both sides accuse each other of violations,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.99,
+    "pitch": 1.03
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "selon Ouest-France et franceinfo.",
+   "en": "according to «Ouest-France» and «franceinfo».",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.1,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "On commence par cette trêve:",
+   "en": "We begin with this truce:",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.04,
+    "pitch": 1.08
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Ouest-France écrit que le cessez-le-feu de Noël a été globalement respecté",
+   "en": "«Ouest-France» writes that the Christmas ceasefire was broadly respected",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.055
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "dans la nuit de jeudi à vendredi,",
+   "en": "overnight from Thursday into Friday,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.03
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "et que le président Zelensky souhaite prolonger la trêve.",
+   "en": "and that President «Zelensky» wants to extend the truce.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.07,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "franceinfo écrit que Volodymyr Zelensky a fait état d'une situation «calme» dans l'ensemble en Ukraine,",
+   "en": "«franceinfo» writes that «Volodymyr Zelensky» reported a “calm” situation overall in Ukraine,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.03,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "tout en évoquant des «violations» de la part de la Russie.",
+   "en": "while mentioning “violations” by Russia.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.09,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "franceinfo ajoute que le cessez-le-feu reste particulièrement fragile,",
+   "en": "«franceinfo» adds that the ceasefire remains particularly fragile,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.0,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "et que cette trêve fait au moins du bien au moral des troupes.",
+   "en": "and that the truce is at least good for the troops' morale.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.07,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "franceinfo précise que l'Union européenne et cinq grandes puissances européennes",
+   "en": "«franceinfo» says the European Union and five major European powers",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.03,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "estiment que cette trêve est une «occasion unique»",
+   "en": "see this truce as a “unique opportunity”",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.0,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "pour une paix plus durable avec la Russie.",
+   "en": "for a more lasting peace with Russia.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.09,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Libération rapporte que trois cessez-le-feu de quarante-huit heures chacun",
+   "en": "«Libération» reports that three ceasefires of forty-eight hours each",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.04,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "sont prévus entre Moscou et Kiev pendant les fêtes catholiques et orthodoxes,",
+   "en": "are planned between Moscow and Kyiv over the Catholic and Orthodox holidays,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "et que les deux capitales s'accusent déjà mutuellement d'avoir violé l'accord.",
+   "en": "and that the two capitals already accuse each other of having violated the agreement.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.07,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le Monde écrit, dans son direct, que le premier des trois cessez-le-feu de quarante-huit heures",
+   "en": "«Le Monde» writes, in its live blog, that the first of the three forty-eight-hour ceasefires",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.0,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "doit s'achever ce vendredi à vingt-deux heures, heure de Paris.",
+   "en": "is due to end this Friday at ten in the evening, Paris time.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le Monde ajoute que le président russe, Vladimir Poutine,",
+   "en": "«Le Monde» adds that the Russian president, Vladimir Putin,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "n'envisage pas de cessez-le-feu plus long que les trois trêves négociées pour Noël et le Nouvel An.",
+   "en": "does not envisage a ceasefire longer than the three truces negotiated for Christmas and New Year.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.08,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Dans le reste de l'actualité, selon Ouest-France et Le Monde,",
+   "en": "In other news, according to «Ouest-France» and «Le Monde»,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "des patients et des soignants fuient les combats dans le Sud-Kivu,",
+   "en": "patients and health workers are fleeing the fighting in South Kivu,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "en République démocratique du Congo.",
+   "en": "in the Democratic Republic of the Congo.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.06,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Ouest-France écrit que, selon Médecins sans frontières,",
+   "en": "«Ouest-France» writes that, according to Doctors Without Borders,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "les combats et les attaques répétées contre les structures de santé",
+   "en": "the fighting and repeated attacks on health facilities",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.95,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "menacent les habitants et les patients.",
+   "en": "threaten residents and patients.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.07,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le Monde précise que Médecins sans frontières dénonce les violences et les attaques répétées contre les structures de santé,",
+   "en": "«Le Monde» adds that Doctors Without Borders denounces the violence and the repeated attacks on health facilities,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "qui réduisent considérablement l'accès aux soins pour les populations touchées.",
+   "en": "which considerably reduce access to care for the people affected.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.1,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Pour finir, selon franceinfo et Ouest-France,",
+   "en": "And finally, according to «franceinfo» and «Ouest-France»,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Bethléem fête Noël dans l'espoir de jours meilleurs.",
+   "en": "Bethlehem is celebrating Christmas in the hope of better days.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "franceinfo écrit que Bethléem a donné le coup d'envoi des célébrations de Noël,",
+   "en": "«franceinfo» writes that Bethlehem kicked off the Christmas celebrations,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "et que le patriarche latin de Jérusalem devait célébrer la messe de minuit en l'église de la Nativité,",
+   "en": "and that the Latin Patriarch of Jerusalem was due to celebrate midnight mass at the Church of the Nativity,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.0,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "où, selon la tradition, Jésus est né.",
+   "en": "where, according to tradition, Jesus was born.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.1,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Ouest-France écrit qu'à Bethléem, en Cisjordanie,",
+   "en": "«Ouest-France» writes that in Bethlehem, in the West Bank,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.03,
+    "pitch": 1.08
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "les chrétiens fêtent Noël malgré le conflit,",
+   "en": "Christians are celebrating Christmas despite the conflict,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.0,
+    "pitch": 1.055
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "et que la ville a célébré le réveillon jeudi,",
+   "en": "and that the city celebrated Christmas Eve on Thursday,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.03
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "après plusieurs années marquées par la guerre.",
+   "en": "after several years marked by war.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.06,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Voilà pour l'essentiel.",
+   "en": "That is the main news.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 0.97
+   }
+  }
+ ],
+ "programme_order": 0,
+ "handover": "junction",
+ "title_en": "The morning news, Friday 25 December",
+ "edition": "morning",
+ "region": "fr-FR",
+ "region_label": "France",
+ "headline_en": "The Christmas truce in Ukraine is broadly holding although Russia and Ukraine accuse each other of violations, Ouest-France and franceinfo write",
+ "summary_en": [
+  "The Christmas truce in Ukraine is broadly holding although Russia and Ukraine accuse each other of violations, Ouest-France and franceinfo write",
+  "In the Democratic Republic of the Congo, patients and health workers flee the fighting in South Kivu, according to Médecins sans frontières",
+  "Bethlehem celebrates Christmas in the hope of better days, Ouest-France and franceinfo write"
+ ]
+}
