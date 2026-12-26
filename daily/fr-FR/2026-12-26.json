@@ -1,0 +1,52 @@
+{
+ "schema": 1,
+ "channel": "daily",
+ "dialect": "fr-FR",
+ "date": "2026-12-26",
+ "episodes": [
+  {
+   "id": "fr-FR-Le journal du matin, samedi 26 décembre",
+   "file": "podcast-daily-2026-12-26-morning-news-fr-FR.json",
+   "bytes": 14343,
+   "sha256": "5cb9aa5f48c9d488da74fb7c290b654dac06888c6ba53d68eb5069e61c11ba7e",
+   "date": "2026-12-26",
+   "edition": "morning",
+   "programme": "news",
+   "programme_order": 0,
+   "segment_order": null,
+   "region": "fr-FR",
+   "region_label": "France",
+   "title": "Le journal du matin, samedi 26 décembre",
+   "title_en": "The morning news, Saturday 26 December",
+   "headline_en": "Former president François Hollande shared a Christmas greetings video made with artificial intelligence that looks like a campaign clip, franceinfo and Libération write",
+   "summary_en": [
+    "Former president François Hollande shared a Christmas greetings video made with artificial intelligence that looks like a campaign clip, franceinfo and Libération write",
+    "The Christmas truce between Russia and Ukraine is over and Russia has resumed its strikes, Le Monde and Ouest-France write",
+    "Natural disasters linked to the El Niño phenomenon are killing people in South America, Ouest-France and franceinfo write"
+   ]
+  },
+  {
+   "id": "fr-FR-La météo, samedi 26 décembre",
+   "file": "podcast-daily-2026-12-26-morning-weather-fr-FR.json",
+   "bytes": 5401,
+   "sha256": "28fb83ec5559078ec08ef77624d0bd04b815c90092074497ea06d445f4703b16",
+   "date": "2026-12-26",
+   "edition": "morning",
+   "programme": "weather",
+   "programme_order": 2,
+   "segment_order": null,
+   "region": "fr-FR",
+   "region_label": "France",
+   "title": "La météo, samedi 26 décembre",
+   "title_en": "Today's weather, Saturday 26 December",
+   "headline_en": "Overcast skies in four of the six cities and drizzle in Paris and Lille, per the Météo-France models",
+   "summary_en": [
+    "Overcast skies in four of the six cities and drizzle in Paris and Lille, per the Météo-France models",
+    "Lille today: drizzle, 8 to 12 degrees, wind up to 26 km/h"
+   ]
+  }
+ ],
+ "content": "a184a32fea27e92589bbc9f69c8b783dc529f3d3f9b8c89bc8b89cf0e4dbd465",
+ "rev": 1,
+ "updated": "2026-12-26T06:22:48.009Z"
+}

@@ -1,0 +1,219 @@
+{
+ "title": "La météo, samedi 26 décembre",
+ "dialect": "fr-FR",
+ "speakers": {
+  "SPK1": {
+   "persona": "fr-FR-daily-weather",
+   "wpm": 191,
+   "rate_multiplier": 0.75,
+   "pitch_multiplier": 0.63
+  }
+ },
+ "channel": "daily",
+ "programme": "weather",
+ "date": "2026-12-26",
+ "voice_policy": "distinct_per_speaker",
+ "turns": [
+  {
+   "speaker": "SPK1",
+   "text": "Aujourd'hui, quatre de nos six villes ont un ciel couvert,",
+   "en": "Today, four of our six cities have an overcast sky,",
+   "prosody": {
+    "pause_ms": 240,
+    "rate": 1.02,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "et seules Paris et Lille ont de la bruine,",
+   "en": "and only «Paris» and «Lille» have drizzle,",
+   "prosody": {
+    "pause_ms": 240,
+    "rate": 0.98,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "annoncent les modèles de Météo-France.",
+   "en": "the «Météo-France» models say.",
+   "prosody": {
+    "pause_ms": 240,
+    "rate": 1.03,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le vent est le plus soutenu à Lille, vingt-six kilomètres par heure,",
+   "en": "The wind is strongest in «Lille», twenty-six kilometres an hour,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "avec une bruine et des températures de huit à douze degrés.",
+   "en": "with drizzle and temperatures of eight to twelve degrees.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.04,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Paris connaît elle aussi de la bruine, avec onze degrés au plus,",
+   "en": "«Paris» also has drizzle, with eleven degrees at most,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.99,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "neuf au moins, et un souffle de dix-neuf kilomètres par heure.",
+   "en": "nine at least, and a wind of nineteen kilometres an hour.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.06,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Marseille, sous un ciel couvert,",
+   "en": "«Marseille», under an overcast sky,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "a le thermomètre le plus haut des six, jusqu'à dix-sept degrés,",
+   "en": "has the highest thermometer reading of the six, up to seventeen degrees,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "pour neuf au minimum; le vent y monte à onze kilomètres par heure.",
+   "en": "with nine at the lowest; the wind there rises to eleven kilometres an hour.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.1,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Strasbourg est couverte,",
+   "en": "«Strasbourg» is overcast,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.98,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "avec un mercure de six à neuf degrés et un vent de douze kilomètres par heure.",
+   "en": "with a mercury of six to nine degrees and a wind of twelve kilometres an hour.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.06,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Lyon est couverte, elle aussi, descend à quatre degrés,",
+   "en": "«Lyon» is overcast too, drops to four degrees,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "le minimum le plus frais des six,",
+   "en": "the coolest minimum of the six,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "et monte à neuf; son vent est de neuf kilomètres par heure.",
+   "en": "and rises to nine; its wind is nine kilometres an hour.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.08,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Sous un ciel couvert également,",
+   "en": "Under an overcast sky as well,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.03,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Bordeaux a la maximale la plus modeste des six, sept degrés, une minimale de cinq,",
+   "en": "«Bordeaux» has the most modest maximum of the six, seven degrees, a minimum of five,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.98,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "et un vent de neuf kilomètres par heure.",
+   "en": "and a wind of nine kilometres an hour.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.09,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Voilà pour la météo.",
+   "en": "That is it for the weather.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 0.97
+   }
+  }
+ ],
+ "programme_order": 2,
+ "handover": "junction",
+ "title_en": "Today's weather, Saturday 26 December",
+ "edition": "morning",
+ "region": "fr-FR",
+ "region_label": "France",
+ "headline_en": "Overcast skies in four of the six cities and drizzle in Paris and Lille, per the Météo-France models",
+ "summary_en": [
+  "Overcast skies in four of the six cities and drizzle in Paris and Lille, per the Météo-France models",
+  "Lille today: drizzle, 8 to 12 degrees, wind up to 26 km/h"
+ ]
+}
