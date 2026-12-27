@@ -5,6 +5,47 @@
  "base": "https://pshoben.github.io/podyglot-daily/",
  "episodes": [
   {
+   "id": "fr-FR-Le journal du matin, dimanche 27 décembre",
+   "file": "podcast-daily-2026-12-27-morning-news-fr-FR.json",
+   "bytes": 9764,
+   "sha256": "904aa5e942cb4f2d92eb917ae8fde357077ef687f08f5112605be8dab4baa69c",
+   "date": "2026-12-27",
+   "edition": "morning",
+   "programme": "news",
+   "programme_order": 0,
+   "segment_order": null,
+   "region": "fr-FR",
+   "region_label": "France",
+   "title": "Le journal du matin, dimanche 27 décembre",
+   "title_en": "The morning news, Sunday 27 December",
+   "headline_en": "Olympic judo champion Teddy Riner, a candidate in the presidential election, is campaigning in Guadeloupe, Le Figaro and franceinfo write",
+   "summary_en": [
+    "Olympic judo champion Teddy Riner, a candidate in the presidential election, is campaigning in Guadeloupe, Le Figaro and franceinfo write",
+    "Hezbollah has confirmed the death of its military chief in an Israeli strike south of Beirut, Le Monde and Le Figaro write",
+    "Russia and Ukraine: Zelensky calls for de-escalation after the end of the Christmas truce, and a drone has crashed in Poland, Ouest-France writes"
+   ]
+  },
+  {
+   "id": "fr-FR-La météo, dimanche 27 décembre",
+   "file": "podcast-daily-2026-12-27-morning-weather-fr-FR.json",
+   "bytes": 5470,
+   "sha256": "df70b089211e3c76d5e2544c7dc26d11f883edc30d3f386083c3ecea926471b3",
+   "date": "2026-12-27",
+   "edition": "morning",
+   "programme": "weather",
+   "programme_order": 2,
+   "segment_order": null,
+   "region": "fr-FR",
+   "region_label": "France",
+   "title": "La météo, dimanche 27 décembre",
+   "title_en": "Today's weather, Sunday 27 December",
+   "headline_en": "Overcast in Marseille and Lille, light rain in Bordeaux and Strasbourg, drizzle in Lyon and Paris, per the Météo-France models",
+   "summary_en": [
+    "Overcast in Marseille and Lille, light rain in Bordeaux and Strasbourg, drizzle in Lyon and Paris, per the Météo-France models",
+    "Marseille today: overcast, 9 to 13 degrees, wind up to 54 km/h"
+   ]
+  },
+  {
    "id": "fr-FR-Le journal du matin, samedi 26 décembre",
    "file": "podcast-daily-2026-12-26-morning-news-fr-FR.json",
    "bytes": 14343,
@@ -634,67 +675,6 @@
    "summary_en": [
     "Drizzle in Bordeaux, Lyon and Strasbourg and overcast skies in Marseille, Paris and Lille today, per the Météo-France models",
     "Marseille: overcast today, 10 to 15 degrees, wind up to 32 km/h"
-   ]
-  },
-  {
-   "id": "fr-FR-Le journal du matin, samedi 12 décembre",
-   "file": "podcast-daily-2026-12-12-morning-news-fr-FR.json",
-   "bytes": 11565,
-   "sha256": "5be4145cd4d439dc9588dd9628d36bc7586c0f0f3c5545c8daa872725071e179",
-   "date": "2026-12-12",
-   "edition": "morning",
-   "programme": "news",
-   "programme_order": 0,
-   "segment_order": null,
-   "region": "fr-FR",
-   "region_label": "France",
-   "title": "Le journal du matin, samedi 12 décembre",
-   "title_en": "The morning news, Saturday 12 December",
-   "headline_en": "Budget: Prime Minister Sébastien Lecornu's government survives the left's two no-confidence motions, Le Monde and RFI write",
-   "summary_en": [
-    "Budget: Prime Minister Sébastien Lecornu's government survives the left's two no-confidence motions, Le Monde and RFI write",
-    "Ukraine: Donald Trump announces two short truces between Russia and Ukraine, Le Monde and Ouest-France report",
-    "Budget: a second use of Article 49.3, on state revenue; the left's motions cannot pass without far-right votes, franceinfo reports"
-   ]
-  },
-  {
-   "id": "fr-FR-Le sport, samedi 12 décembre",
-   "file": "podcast-daily-2026-12-12-morning-sport-fr-FR.json",
-   "bytes": 5916,
-   "sha256": "5cb689580fff0eea1410a5916486f5022f95976a2ff304b699e234061b9c1f40",
-   "date": "2026-12-12",
-   "edition": "morning",
-   "programme": "sport",
-   "programme_order": 1,
-   "segment_order": null,
-   "region": "fr-FR",
-   "region_label": "France",
-   "title": "Le sport, samedi 12 décembre",
-   "title_en": "Today's sport, Saturday 12 December",
-   "headline_en": "Football: Hugo Lloris, captain of the 2018 world champions, announces the end of his career, L'Équipe and franceinfo write",
-   "summary_en": [
-    "Football: Hugo Lloris, captain of the 2018 world champions, announces the end of his career, L'Équipe and franceinfo write",
-    "Ligue 1: Paris Saint-Germain host Paris FC in the Paris derby at 5.15 in the afternoon today, L'Équipe and franceinfo write"
-   ]
-  },
-  {
-   "id": "fr-FR-La météo, samedi 12 décembre",
-   "file": "podcast-daily-2026-12-12-morning-weather-fr-FR.json",
-   "bytes": 5605,
-   "sha256": "6130368023fe068738f42897a42218a3e4b83a6a4ecbe21a6f7e964c7fae5a90",
-   "date": "2026-12-12",
-   "edition": "morning",
-   "programme": "weather",
-   "programme_order": 2,
-   "segment_order": null,
-   "region": "fr-FR",
-   "region_label": "France",
-   "title": "La météo, samedi 12 décembre",
-   "title_en": "Today's weather, Saturday 12 December",
-   "headline_en": "Drizzle in Lyon, Paris and Lille and overcast skies in Marseille, Bordeaux and Strasbourg today, per the Météo-France models",
-   "summary_en": [
-    "Drizzle in Lyon, Paris and Lille and overcast skies in Marseille, Bordeaux and Strasbourg today, per the Météo-France models",
-    "Marseille: 7 to 12 degrees, overcast, wind up to 34 km/h, per the Météo-France models"
    ]
   }
  ]

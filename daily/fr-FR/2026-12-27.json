@@ -1,0 +1,52 @@
+{
+ "schema": 1,
+ "channel": "daily",
+ "dialect": "fr-FR",
+ "date": "2026-12-27",
+ "episodes": [
+  {
+   "id": "fr-FR-Le journal du matin, dimanche 27 décembre",
+   "file": "podcast-daily-2026-12-27-morning-news-fr-FR.json",
+   "bytes": 9764,
+   "sha256": "904aa5e942cb4f2d92eb917ae8fde357077ef687f08f5112605be8dab4baa69c",
+   "date": "2026-12-27",
+   "edition": "morning",
+   "programme": "news",
+   "programme_order": 0,
+   "segment_order": null,
+   "region": "fr-FR",
+   "region_label": "France",
+   "title": "Le journal du matin, dimanche 27 décembre",
+   "title_en": "The morning news, Sunday 27 December",
+   "headline_en": "Olympic judo champion Teddy Riner, a candidate in the presidential election, is campaigning in Guadeloupe, Le Figaro and franceinfo write",
+   "summary_en": [
+    "Olympic judo champion Teddy Riner, a candidate in the presidential election, is campaigning in Guadeloupe, Le Figaro and franceinfo write",
+    "Hezbollah has confirmed the death of its military chief in an Israeli strike south of Beirut, Le Monde and Le Figaro write",
+    "Russia and Ukraine: Zelensky calls for de-escalation after the end of the Christmas truce, and a drone has crashed in Poland, Ouest-France writes"
+   ]
+  },
+  {
+   "id": "fr-FR-La météo, dimanche 27 décembre",
+   "file": "podcast-daily-2026-12-27-morning-weather-fr-FR.json",
+   "bytes": 5470,
+   "sha256": "df70b089211e3c76d5e2544c7dc26d11f883edc30d3f386083c3ecea926471b3",
+   "date": "2026-12-27",
+   "edition": "morning",
+   "programme": "weather",
+   "programme_order": 2,
+   "segment_order": null,
+   "region": "fr-FR",
+   "region_label": "France",
+   "title": "La météo, dimanche 27 décembre",
+   "title_en": "Today's weather, Sunday 27 December",
+   "headline_en": "Overcast in Marseille and Lille, light rain in Bordeaux and Strasbourg, drizzle in Lyon and Paris, per the Météo-France models",
+   "summary_en": [
+    "Overcast in Marseille and Lille, light rain in Bordeaux and Strasbourg, drizzle in Lyon and Paris, per the Météo-France models",
+    "Marseille today: overcast, 9 to 13 degrees, wind up to 54 km/h"
+   ]
+  }
+ ],
+ "content": "6e6b2e5d43c6d3aac3581171e542517f3a33eb6ac7885f8d31849c8f9e3c34bf",
+ "rev": 1,
+ "updated": "2026-12-27T06:26:22.357Z"
+}
