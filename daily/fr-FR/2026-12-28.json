@@ -1,0 +1,52 @@
+{
+ "schema": 1,
+ "channel": "daily",
+ "dialect": "fr-FR",
+ "date": "2026-12-28",
+ "episodes": [
+  {
+   "id": "fr-FR-Le journal du matin, lundi 28 décembre",
+   "file": "podcast-daily-2026-12-28-morning-news-fr-FR.json",
+   "bytes": 11353,
+   "sha256": "6069f91747c848f5a7672570981da56e89c11c2570832ee3e65c89c6e5253ef2",
+   "date": "2026-12-28",
+   "edition": "morning",
+   "programme": "news",
+   "programme_order": 0,
+   "segment_order": null,
+   "region": "fr-FR",
+   "region_label": "France",
+   "title": "Le journal du matin, lundi 28 décembre",
+   "title_en": "The morning news, Monday 28 December",
+   "headline_en": "A 15-year-old schoolgirl has been missing in Meurthe-et-Moselle since Christmas Eve, franceinfo and Le Figaro report",
+   "summary_en": [
+    "A 15-year-old schoolgirl has been missing in Meurthe-et-Moselle since Christmas Eve, franceinfo and Le Figaro report",
+    "Donald Trump keeps a possible military operation against Cuba in doubt, and Havana claims a legitimate right to defend itself, Le Monde and Le Figaro write",
+    "Serbia: student-movement candidate Radomir Saicic wins the presidential election, franceinfo, Le Figaro and Liberation write"
+   ]
+  },
+  {
+   "id": "fr-FR-La météo, lundi 28 décembre",
+   "file": "podcast-daily-2026-12-28-morning-weather-fr-FR.json",
+   "bytes": 5823,
+   "sha256": "2987824ee2bf8ba9043249d9f5dba9f960489d7916e38e3f54f3d4c9e9ba68d5",
+   "date": "2026-12-28",
+   "edition": "morning",
+   "programme": "weather",
+   "programme_order": 2,
+   "segment_order": null,
+   "region": "fr-FR",
+   "region_label": "France",
+   "title": "La météo, lundi 28 décembre",
+   "title_en": "Today's weather, Monday 28 December",
+   "headline_en": "Overcast in Marseille, light rain in Strasbourg, drizzle in Bordeaux, Lyon, Paris and Lille, per the Météo-France models",
+   "summary_en": [
+    "Overcast in Marseille, light rain in Strasbourg, drizzle in Bordeaux, Lyon, Paris and Lille, per the Météo-France models",
+    "Marseille today: overcast, 10 to 15 degrees, wind up to 31 km/h"
+   ]
+  }
+ ],
+ "content": "8d4195b129a8854e13f9a755ec000a1c1277782da520da47e2f58b2adb4967be",
+ "rev": 1,
+ "updated": "2026-12-28T06:21:50.446Z"
+}
