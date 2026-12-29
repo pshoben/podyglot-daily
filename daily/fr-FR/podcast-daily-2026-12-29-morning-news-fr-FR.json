@@ -1,0 +1,540 @@
+{
+ "title": "Le journal du matin, mardi 29 décembre",
+ "dialect": "fr-FR",
+ "speakers": {
+  "SPK1": {
+   "persona": "fr-FR-daily-news",
+   "wpm": 191,
+   "rate_multiplier": 0.96,
+   "pitch_multiplier": 0.94
+  }
+ },
+ "channel": "daily",
+ "programme": "news",
+ "date": "2026-12-29",
+ "voice_policy": "distinct_per_speaker",
+ "turns": [
+  {
+   "speaker": "SPK1",
+   "text": "Mardi vingt-neuf décembre. Le journal du matin.",
+   "en": "Tuesday 29th December. The morning news.",
+   "prosody": {
+    "pause_ms": 240,
+    "rate": 1.01,
+    "pitch": 1.02
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Les cyberattaques se sont enchaînées en France cette année, écrivent RFI et Ouest-France.",
+   "en": "Cyberattacks have followed one another in France this year, «RFI» and «Ouest-France» write.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.98,
+    "pitch": 1.02
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Les États-Unis ont mené des frappes contre Cuba dans la nuit de dimanche à lundi,",
+   "en": "The United States carried out strikes on Cuba in the night from Sunday to Monday,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.04,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "et le Conseil de sécurité de l'ONU se réunit ce mardi,",
+   "en": "and the United Nations Security Council meets today, Tuesday,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.99,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "écrivent franceinfo et Le Figaro.",
+   "en": "«franceinfo» and «Le Figaro» write.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.06,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "On commence par les cyberattaques:",
+   "en": "We begin with the cyberattacks:",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.99,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "RFI écrit qu'en deux mille vingt-six,",
+   "en": "«RFI» writes that in 2026,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.97,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "l'intelligence artificielle a mis le piratage à la portée de tous.",
+   "en": "artificial intelligence put hacking within everyone's reach.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "RFI précise que les intrusions informatiques",
+   "en": "«RFI» says that the computer intrusions",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.0,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "ont concerné les impôts, les écoles, l'hôpital et les banques.",
+   "en": "have affected the tax authorities, schools, hospitals and banks.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Selon RFI, des outils toujours plus simples attirent de nouveaux pirates, parfois adolescents,",
+   "en": "According to «RFI», ever simpler tools attract new hackers, sometimes teenagers,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.0,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "et la défense peine à suivre le rythme.",
+   "en": "and the defence is struggling to keep pace.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.04,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Ouest-France écrit que la France a connu, en cette fin d'année, de très nombreuses cyberattaques,",
+   "en": "«Ouest-France» writes that France has seen very many cyberattacks at the end of the year,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.03,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "et qu'un spécialiste de la cybersécurité alerte:",
+   "en": "and that a cybersecurity specialist warns:",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.0,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "«L'année 2027 va être éminemment compliquée».",
+   "en": "“The year 2027 is going to be highly complicated”.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.1,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Dans le reste de l'actualité, Cuba:",
+   "en": "In the rest of the news, Cuba:",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.04,
+    "pitch": 1.1
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "franceinfo écrit que, dans la nuit de dimanche à lundi,",
+   "en": "«franceinfo» writes that in the night from Sunday to Monday,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.98,
+    "pitch": 1.075
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "les États-Unis ont mené des frappes contre l'île,",
+   "en": "the United States carried out strikes on the island",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.99,
+    "pitch": 1.05
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "pour «éliminer son programme offensif de missiles et de drones»,",
+   "en": "to “eliminate its offensive missile and drone programme”,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.99,
+    "pitch": 1.025
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "selon le président américain.",
+   "en": "according to the American president.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.07,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "franceinfo ajoute que cette réunion du Conseil de sécurité se tient cet après-midi,",
+   "en": "«franceinfo» adds that this Security Council meeting takes place this afternoon,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.03,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "que le chef de la diplomatie cubaine l'a réclamée lundi,",
+   "en": "that the head of Cuban diplomacy demanded it on Monday,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "et que la France a soutenu cette demande, selon une source diplomatique.",
+   "en": "and that France supported the request, according to a diplomatic source.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.06,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le Figaro précise que la Chine et la Russie",
+   "en": "«Le Figaro» says that China and Russia",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.03,
+    "pitch": 1.08
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "ont réclamé lundi une réunion d'urgence du Conseil de sécurité",
+   "en": "demanded an emergency Security Council meeting on Monday",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.0,
+    "pitch": 1.055
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "«au sujet de la frappe illégale menée par les États-Unis contre Cuba»,",
+   "en": "“about the illegal strike carried out by the United States against Cuba”,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.99,
+    "pitch": 1.03
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "selon le porte-parole de la mission russe à l'ONU.",
+   "en": "according to the spokesman of the Russian mission to the United Nations.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.1,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Autre sujet maintenant, le budget:",
+   "en": "Another subject now, the budget:",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.04,
+    "pitch": 1.08
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Ouest-France écrit que le budget deux mille vingt-sept a été adopté par le Parlement le dix-huit décembre,",
+   "en": "«Ouest-France» writes that the 2027 budget was adopted by Parliament on the 18th of December,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.055
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "après un recours à l'article quarante-neuf trois,",
+   "en": "after recourse to article 49.3,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.99,
+    "pitch": 1.03
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "mais qu'il reste soumis à la décision du Conseil constitutionnel.",
+   "en": "but that it remains subject to the decision of the Constitutional Council.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.08,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Ouest-France précise que, parmi les mesures qui crispent,",
+   "en": "«Ouest-France» says that, among the measures causing tension,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "le plafond de l'abattement de dix pour cent sur les pensions de retraite",
+   "en": "the ceiling of the ten per cent allowance on retirement pensions",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.0,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "passerait de quatre mille quatre cent trente-neuf euros à mille euros.",
+   "en": "would go from four thousand four hundred and thirty-nine euros to one thousand euros.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.07,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "franceinfo écrit qu'avec cette adoption,",
+   "en": "«franceinfo» writes that with this adoption,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 1.08
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "cent soixante-treize mille étudiants vont devoir choisir,",
+   "en": "one hundred and seventy-three thousand students will have to choose,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.055
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "à la rentrée deux mille vingt-sept,",
+   "en": "at the start of the 2027 academic year,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.0,
+    "pitch": 1.03
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "entre les aides au logement et un avantage fiscal pour leurs parents.",
+   "en": "between housing aid and a tax benefit for their parents.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.09,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "franceinfo précise que la mesure concerne les foyers",
+   "en": "«franceinfo» says that the measure concerns households",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "où les parents gagnent au moins trente mille euros de revenu par part,",
+   "en": "where the parents earn at least thirty thousand euros of income per tax share,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.0,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "et qu'elle représenterait environ soixante millions d'euros d'économie, selon le gouvernement.",
+   "en": "and that it would represent about sixty million euros in savings, according to the government.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.09,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Pour finir, le climat:",
+   "en": "Finally, the climate:",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 1.1
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "selon franceinfo,",
+   "en": "according to «franceinfo»,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.0,
+    "pitch": 1.075
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "les catastrophes climatiques ont coûté plus de cent vingt-cinq milliards d'euros de dégâts dans le monde en deux mille vingt-six,",
+   "en": "climate disasters cost more than one hundred and twenty-five billion euros in damage around the world in 2026,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.05
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "et la facture des inondations et des tempêtes a atteint, rien qu'en Europe,",
+   "en": "and the bill for floods and storms reached, in Europe alone,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.98,
+    "pitch": 1.025
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "plus de vingt-cinq milliards d'euros.",
+   "en": "more than twenty-five billion euros.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.1,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le Monde écrit que, davantage que le «super El Niño»,",
+   "en": "«Le Monde» writes that, more than the “super «El Niño»”,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.04,
+    "pitch": 1.08
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "le réchauffement d'origine humaine est responsable des catastrophes climatiques de deux mille vingt-six,",
+   "en": "human-caused warming is responsible for the climate disasters of 2026,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.0,
+    "pitch": 1.055
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "et que le réseau World Weather Attribution, qui rassemble des scientifiques,",
+   "en": "and that the World Weather Attribution network, which brings together scientists,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.03
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "rappelle dans son rapport annuel l'urgence de réduire la consommation d'énergies fossiles.",
+   "en": "recalls in its annual report the urgency of cutting the consumption of fossil fuels.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.07,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Voilà pour l'essentiel.",
+   "en": "That is the main news.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 0.97
+   }
+  }
+ ],
+ "programme_order": 0,
+ "handover": "junction",
+ "title_en": "The morning news, Tuesday 29 December",
+ "edition": "morning",
+ "region": "fr-FR",
+ "region_label": "France",
+ "headline_en": "Cyberattacks have followed one another in France this year, RFI and Ouest-France write",
+ "summary_en": [
+  "Cyberattacks have followed one another in France this year, RFI and Ouest-France write",
+  "The United States carried out strikes on Cuba in the night from Sunday to Monday and the UN Security Council meets in emergency session this Tuesday, franceinfo and Le Figaro write",
+  "The 2027 budget was adopted by Parliament on 18 December and 173,000 students must choose between housing aid and a tax benefit for their parents, Ouest-France and franceinfo write"
+ ]
+}

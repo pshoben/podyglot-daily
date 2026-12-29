@@ -5,6 +5,47 @@
  "base": "https://pshoben.github.io/podyglot-daily/",
  "episodes": [
   {
+   "id": "fr-FR-Le journal du matin, mardi 29 décembre",
+   "file": "podcast-daily-2026-12-29-morning-news-fr-FR.json",
+   "bytes": 14221,
+   "sha256": "b872a69e8b4f6ae7041a4f7ff3b010d9edb26ee80fafc5617904de2ca8727ac3",
+   "date": "2026-12-29",
+   "edition": "morning",
+   "programme": "news",
+   "programme_order": 0,
+   "segment_order": null,
+   "region": "fr-FR",
+   "region_label": "France",
+   "title": "Le journal du matin, mardi 29 décembre",
+   "title_en": "The morning news, Tuesday 29 December",
+   "headline_en": "Cyberattacks have followed one another in France this year, RFI and Ouest-France write",
+   "summary_en": [
+    "Cyberattacks have followed one another in France this year, RFI and Ouest-France write",
+    "The United States carried out strikes on Cuba in the night from Sunday to Monday and the UN Security Council meets in emergency session this Tuesday, franceinfo and Le Figaro write",
+    "The 2027 budget was adopted by Parliament on 18 December and 173,000 students must choose between housing aid and a tax benefit for their parents, Ouest-France and franceinfo write"
+   ]
+  },
+  {
+   "id": "fr-FR-La météo, mardi 29 décembre",
+   "file": "podcast-daily-2026-12-29-morning-weather-fr-FR.json",
+   "bytes": 5444,
+   "sha256": "72fde3a4945bf315dd628630db483929555916936478ce90376a917ed581df2b",
+   "date": "2026-12-29",
+   "edition": "morning",
+   "programme": "weather",
+   "programme_order": 2,
+   "segment_order": null,
+   "region": "fr-FR",
+   "region_label": "France",
+   "title": "La météo, mardi 29 décembre",
+   "title_en": "Today's weather, Tuesday 29 December",
+   "headline_en": "Overcast in Marseille and Lyon, drizzle in Bordeaux, Strasbourg, Paris and Lille, per the Météo-France models",
+   "summary_en": [
+    "Overcast in Marseille and Lyon, drizzle in Bordeaux, Strasbourg, Paris and Lille, per the Météo-France models",
+    "Marseille today: overcast, 9 to 14 degrees, wind up to 21 km/h"
+   ]
+  },
+  {
    "id": "fr-FR-Le journal du matin, lundi 28 décembre",
    "file": "podcast-daily-2026-12-28-morning-news-fr-FR.json",
    "bytes": 11353,
@@ -634,47 +675,6 @@
    "summary_en": [
     "Grey skies over all six cities today, with drizzle in Lille only, per the Météo-France models",
     "Lyon today: overcast, 2 to 14 degrees"
-   ]
-  },
-  {
-   "id": "fr-FR-Le journal du matin, mardi 15 décembre",
-   "file": "podcast-daily-2026-12-15-morning-news-fr-FR.json",
-   "bytes": 13221,
-   "sha256": "b4a86e8bf1bdf8f736ef324486aed4647904ba799441fccc225b38c82bc9b684",
-   "date": "2026-12-15",
-   "edition": "morning",
-   "programme": "news",
-   "programme_order": 0,
-   "segment_order": null,
-   "region": "fr-FR",
-   "region_label": "France",
-   "title": "Le journal du matin, mardi 15 décembre",
-   "title_en": "The morning news, Tuesday 15 December",
-   "headline_en": "Presidential election: the parties meet the Interior Minister today about the dates of the vote",
-   "summary_en": [
-    "Presidential election: the parties meet the Interior Minister today about the dates of the vote",
-    "G20 in Miami: European leaders reject Vladimir Putin's account of the war in Ukraine",
-    "Ukraine: Russian and Ukrainian armies to observe truces over the holidays"
-   ]
-  },
-  {
-   "id": "fr-FR-La météo, mardi 15 décembre",
-   "file": "podcast-daily-2026-12-15-morning-weather-fr-FR.json",
-   "bytes": 5175,
-   "sha256": "c52e6a288891fa0a1e13ed9d965976985ba23e1e788a47ac8afb37f62f4a03e9",
-   "date": "2026-12-15",
-   "edition": "morning",
-   "programme": "weather",
-   "programme_order": 2,
-   "segment_order": null,
-   "region": "fr-FR",
-   "region_label": "France",
-   "title": "La météo, mardi 15 décembre",
-   "title_en": "Today's weather, Tuesday 15 December",
-   "headline_en": "Drizzle in Lille and overcast skies in the other five cities today, per the Météo-France models",
-   "summary_en": [
-    "Drizzle in Lille and overcast skies in the other five cities today, per the Météo-France models",
-    "Lille: drizzle today, 10 to 12 degrees, wind up to 17 km/h"
    ]
   }
  ]
