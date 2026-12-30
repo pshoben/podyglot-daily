@@ -1,0 +1,52 @@
+{
+ "schema": 1,
+ "channel": "daily",
+ "dialect": "fr-FR",
+ "date": "2026-12-30",
+ "episodes": [
+  {
+   "id": "fr-FR-Le journal du matin, mercredi 30 décembre",
+   "file": "podcast-daily-2026-12-30-morning-news-fr-FR.json",
+   "bytes": 9156,
+   "sha256": "66cbed2feb2c16eeb6a1cae242808ca84d709c4751e8d672fc726261433a5848",
+   "date": "2026-12-30",
+   "edition": "morning",
+   "programme": "news",
+   "programme_order": 0,
+   "segment_order": null,
+   "region": "fr-FR",
+   "region_label": "France",
+   "title": "Le journal du matin, mercredi 30 décembre",
+   "title_en": "The morning news, Wednesday 30 December",
+   "headline_en": "A figure of Corsican organised crime was shot dead in Cannes on Tuesday, Le Monde and Le Figaro write",
+   "summary_en": [
+    "A figure of Corsican organised crime was shot dead in Cannes on Tuesday, Le Monde and Le Figaro write",
+    "Donald Trump says the United States is in talks with Cuba after the American strikes, franceinfo and Ouest-France write",
+    "The European regulation against imported deforestation comes into force on Wednesday, Le Monde and Libération write"
+   ]
+  },
+  {
+   "id": "fr-FR-La météo, mercredi 30 décembre",
+   "file": "podcast-daily-2026-12-30-morning-weather-fr-FR.json",
+   "bytes": 5359,
+   "sha256": "215a4ae294d9ce651ba67a96493ad274522ef2f1f3b152730471771612f54725",
+   "date": "2026-12-30",
+   "edition": "morning",
+   "programme": "weather",
+   "programme_order": 2,
+   "segment_order": null,
+   "region": "fr-FR",
+   "region_label": "France",
+   "title": "La météo, mercredi 30 décembre",
+   "title_en": "Today's weather, Wednesday 30 December",
+   "headline_en": "Drizzle in Marseille, Lyon and Strasbourg, rain in Bordeaux, Paris and Lille, per the Météo-France models",
+   "summary_en": [
+    "Drizzle in Marseille, Lyon and Strasbourg, rain in Bordeaux, Paris and Lille, per the Météo-France models",
+    "Lille today: rain, 8 to 11 degrees, wind up to 25 km/h"
+   ]
+  }
+ ],
+ "content": "84b265aa62dc7ded6edc753a954d8826d203a08215d0a643355bf32576cd30a4",
+ "rev": 1,
+ "updated": "2026-12-30T06:20:32.635Z"
+}

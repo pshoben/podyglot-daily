@@ -1,0 +1,350 @@
+{
+ "title": "Le journal du matin, mercredi 30 décembre",
+ "dialect": "fr-FR",
+ "speakers": {
+  "SPK1": {
+   "persona": "fr-FR-daily-news",
+   "wpm": 191,
+   "rate_multiplier": 0.96,
+   "pitch_multiplier": 0.94
+  }
+ },
+ "channel": "daily",
+ "programme": "news",
+ "date": "2026-12-30",
+ "voice_policy": "distinct_per_speaker",
+ "turns": [
+  {
+   "speaker": "SPK1",
+   "text": "Mercredi trente décembre. Le journal du matin.",
+   "en": "Wednesday 30th December. The morning news.",
+   "prosody": {
+    "pause_ms": 240,
+    "rate": 1.0,
+    "pitch": 1.02
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Une figure du grand banditisme corse a été abattue mardi à Cannes,",
+   "en": "A figure of Corsican organised crime was shot dead in Cannes on Tuesday,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.99,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "écrivent Le Monde et Le Figaro.",
+   "en": "«Le Monde» and «Le Figaro» write.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le président américain, Donald Trump,",
+   "en": "The American president, Donald Trump,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "a affirmé que les États-Unis sont en pourparlers avec Cuba,",
+   "en": "has said the United States is in talks with Cuba,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.98,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "après les frappes américaines contre l'île, écrivent franceinfo et Ouest-France.",
+   "en": "after the American strikes on the island, «franceinfo» and «Ouest-France» write.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.06,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "On commence par Cannes:",
+   "en": "We begin with Cannes:",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.08
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le Monde écrit que cette figure du banditisme a été tuée par balles mardi,",
+   "en": "«Le Monde» writes that this figure of organised crime was shot dead on Tuesday",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.055
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "au volant de sa voiture, dans le centre de la ville,",
+   "en": "at the wheel of his car in the town centre,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.98,
+    "pitch": 1.03
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "et qu'un suspect a été interpellé.",
+   "en": "and that a suspect has been arrested.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.07,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le Figaro précise que les tirs ont eu lieu vers dix-sept heures,",
+   "en": "«Le Figaro» says the shots were fired at around five in the afternoon,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.0,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "qu'un passager a été blessé,",
+   "en": "that a passenger was wounded,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.96,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "et qu'une enquête pour assassinat a été ouverte.",
+   "en": "and that a murder investigation has been opened.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.07,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "On passe à autre chose, Cuba:",
+   "en": "Moving on, Cuba:",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 1.08
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "franceinfo écrit que le président américain a assuré mardi soir que son secrétaire d'État,",
+   "en": "«franceinfo» writes that the American president said on Tuesday evening that his Secretary of State,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.0,
+    "pitch": 1.055
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Marco Rubio, parlait «quotidiennement»,",
+   "en": "«Marco Rubio», spoke “daily”,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.0,
+    "pitch": 1.03
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "voire «une fois par heure», à des responsables cubains qu'il n'a pas identifiés.",
+   "en": "even “once an hour”, to Cuban officials whom he did not identify.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.1,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "franceinfo ajoute que des images satellites montrent les dégâts de la «frappe limitée» à La Havane,",
+   "en": "«franceinfo» adds that satellite images show the damage from the “limited strike” on Havana,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.0,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "et que la nature des cibles visées reste floue.",
+   "en": "and that the nature of the targets hit remains unclear.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.03,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Ouest-France précise que ces déclarations interviennent au lendemain du bombardement du port de La Havane.",
+   "en": "«Ouest-France» says these statements come the day after the bombing of the port of Havana.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.98,
+    "pitch": 1.02
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le Monde écrit que, lors de la réunion d'urgence du Conseil de sécurité de l'ONU mardi,",
+   "en": "«Le Monde» writes that at the emergency United Nations Security Council meeting on Tuesday,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.0,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Washington a tenté de justifier ses frappes contre l'île.",
+   "en": "Washington tried to justify its strikes on the island.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.07,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le Figaro écrit que, lors d'un dîner à Mar-a-Lago,",
+   "en": "«Le Figaro» writes that at a dinner at «Mar-a-Lago»,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.0,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Marco Rubio a assuré que Washington cherchait à favoriser",
+   "en": "«Marco Rubio» assured that Washington was seeking to encourage",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.99,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "une évolution vers la démocratie à Cuba.",
+   "en": "a move towards democracy in Cuba.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.04,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Pour finir, l'environnement: Le Monde écrit qu'à compter du trente décembre,",
+   "en": "And finally, the environment: «Le Monde» writes that from the 30th of December,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "le règlement européen contre la déforestation importée entre en vigueur,",
+   "en": "the European regulation against imported deforestation comes into force,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.98,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "après deux ans de reports et d'allègements.",
+   "en": "after two years of postponements and watering-down.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.09,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Libération écrit que ce texte interdit",
+   "en": "«Libération» writes that this text bans",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "l'importation de cacao, de café ou d'huile de palme issus de terres déforestées,",
+   "en": "the import of cocoa, coffee or palm oil from deforested land,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.99,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "et qu'il pourrait permettre de protéger chaque année plus de deux cent mille hectares boisés.",
+   "en": "and that it could protect more than two hundred thousand hectares of forest every year.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.08,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Voilà pour l'essentiel.",
+   "en": "That is the main news.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 0.97
+   }
+  }
+ ],
+ "programme_order": 0,
+ "handover": "junction",
+ "title_en": "The morning news, Wednesday 30 December",
+ "edition": "morning",
+ "region": "fr-FR",
+ "region_label": "France",
+ "headline_en": "A figure of Corsican organised crime was shot dead in Cannes on Tuesday, Le Monde and Le Figaro write",
+ "summary_en": [
+  "A figure of Corsican organised crime was shot dead in Cannes on Tuesday, Le Monde and Le Figaro write",
+  "Donald Trump says the United States is in talks with Cuba after the American strikes, franceinfo and Ouest-France write",
+  "The European regulation against imported deforestation comes into force on Wednesday, Le Monde and Libération write"
+ ]
+}
