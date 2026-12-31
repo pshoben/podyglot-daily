@@ -1,0 +1,52 @@
+{
+ "schema": 1,
+ "channel": "daily",
+ "dialect": "fr-FR",
+ "date": "2026-12-31",
+ "episodes": [
+  {
+   "id": "fr-FR-Le journal du matin, jeudi 31 décembre",
+   "file": "podcast-daily-2026-12-31-morning-news-fr-FR.json",
+   "bytes": 11039,
+   "sha256": "c91184eb24502127051119d4853c245c5852f3b28d0a6c911f24e11d7f7c8113",
+   "date": "2026-12-31",
+   "edition": "morning",
+   "programme": "news",
+   "programme_order": 0,
+   "segment_order": null,
+   "region": "fr-FR",
+   "region_label": "France",
+   "title": "Le journal du matin, jeudi 31 décembre",
+   "title_en": "The morning news, Thursday 31 December",
+   "headline_en": "Storm Eric is due on Friday, Ouest-France and Le Monde write",
+   "summary_en": [
+    "Storm Eric is due on Friday, Ouest-France and Le Monde write",
+    "Cuban president Miguel Diaz-Canel says his country does not intend to kneel before the empire after the American strikes on Havana, franceinfo and Le Figaro write",
+    "Emmanuel Macron delivers his last New Year address on Thursday, Le Figaro and Libération write"
+   ]
+  },
+  {
+   "id": "fr-FR-La météo, jeudi 31 décembre",
+   "file": "podcast-daily-2026-12-31-morning-weather-fr-FR.json",
+   "bytes": 5862,
+   "sha256": "821f32c8e36089b3995af355f491b055932da35a2a2466da4d354edf1efc3cd8",
+   "date": "2026-12-31",
+   "edition": "morning",
+   "programme": "weather",
+   "programme_order": 2,
+   "segment_order": null,
+   "region": "fr-FR",
+   "region_label": "France",
+   "title": "La météo, jeudi 31 décembre",
+   "title_en": "Today's weather, Thursday 31 December",
+   "headline_en": "Drizzle in Marseille, Strasbourg and Paris, rain in Bordeaux, light rain in Lyon and Lille, per the Météo-France models",
+   "summary_en": [
+    "Drizzle in Marseille, Strasbourg and Paris, rain in Bordeaux, light rain in Lyon and Lille, per the Météo-France models",
+    "Marseille today: drizzle, 9 to 14 degrees, wind up to 33 km/h"
+   ]
+  }
+ ],
+ "content": "64bb3a9b5c870ae9d634aa25f2dfc544404f625034c38fde074f1c11242af9a0",
+ "rev": 1,
+ "updated": "2026-12-31T06:25:43.765Z"
+}

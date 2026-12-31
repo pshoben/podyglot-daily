@@ -1,0 +1,450 @@
+{
+ "title": "Le journal du matin, jeudi 31 décembre",
+ "dialect": "fr-FR",
+ "speakers": {
+  "SPK1": {
+   "persona": "fr-FR-daily-news",
+   "wpm": 191,
+   "rate_multiplier": 0.96,
+   "pitch_multiplier": 0.94
+  }
+ },
+ "channel": "daily",
+ "programme": "news",
+ "date": "2026-12-31",
+ "voice_policy": "distinct_per_speaker",
+ "turns": [
+  {
+   "speaker": "SPK1",
+   "text": "Jeudi trente et un décembre. Le journal du matin.",
+   "en": "Thursday 31st December. The morning news.",
+   "prosody": {
+    "pause_ms": 240,
+    "rate": 0.99,
+    "pitch": 1.02
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "La tempête Éric doit arriver vendredi,",
+   "en": "Storm «Éric» is due to arrive on Friday,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "écrivent Ouest-France et Le Monde.",
+   "en": "«Ouest-France» and «Le Monde» write.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "À Cuba, le président Miguel Diaz-Canel dit que son pays",
+   "en": "In Cuba, President «Miguel Diaz-Canel» says his country",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.03,
+    "pitch": 1.08
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "ne compte pas «s'agenouiller devant l'empire»,",
+   "en": "does not intend to “kneel before the empire”,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.98,
+    "pitch": 1.055
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "après les frappes américaines sur La Havane,",
+   "en": "after the American strikes on Havana,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.0,
+    "pitch": 1.03
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "écrivent franceinfo et Le Figaro.",
+   "en": "«franceinfo» and «Le Figaro» write.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.06,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "On commence par la tempête:",
+   "en": "We begin with the storm:",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.08
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Ouest-France écrit qu'aucun train ne circulera",
+   "en": "«Ouest-France» writes that no train will run",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.0,
+    "pitch": 1.055
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "en Pays de la Loire vendredi premier janvier,",
+   "en": "in the «Pays de la Loire» region on Friday 1st January,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.99,
+    "pitch": 1.03
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "des rafales atteignant cent vingt kilomètres par heure étant annoncées.",
+   "en": "with gusts reaching one hundred and twenty kilometres an hour forecast.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.1,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Selon Ouest-France, la reprise des trains",
+   "en": "According to «Ouest-France», train services",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.99,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "devrait se faire progressivement à compter du samedi deux janvier.",
+   "en": "should resume gradually from Saturday 2nd January.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.07,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le Monde écrit que six départements sont placés en vigilance orange vendredi,",
+   "en": "«Le Monde» writes that six departments are on orange alert on Friday,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.0,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "pour vent ou pour pluie et inondations.",
+   "en": "for wind or for rain and flooding.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.07,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Selon Météo-France, rapporte Le Monde,",
+   "en": "According to «Météo-France», «Le Monde» reports,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.04,
+    "pitch": 1.08
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "les premières rafales sont attendues vendredi",
+   "en": "the first gusts are expected on Friday",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.98,
+    "pitch": 1.055
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "«au lever du jour, sur l'ouest du pays», et des pluies importantes",
+   "en": "“at daybreak, in the west of the country”, and heavy rain",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.99,
+    "pitch": 1.03
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "devraient s'abattre sur le sud-ouest de la France vers la mi-journée.",
+   "en": "should hit the south-west of France around midday.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.1,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Autre sujet maintenant, Cuba:",
+   "en": "Another subject now, Cuba:",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.1
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le Monde écrit que, depuis les bombardements américains sur La Havane lundi vingt-huit décembre,",
+   "en": "«Le Monde» writes that since the American bombings of Havana on Monday 28th December,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.075
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "l'arrestation de plusieurs figures de la dissidence",
+   "en": "the arrest of several dissident figures",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.05
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "fait craindre aux organisations de défense des droits humains",
+   "en": "has made human rights organisations fear",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.99,
+    "pitch": 1.025
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "un durcissement de la répression.",
+   "en": "a harsher crackdown.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.1,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le Figaro écrit que le président cubain a réaffirmé que les drones",
+   "en": "«Le Figaro» writes that the Cuban president reasserted that the drones",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.08
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "exposés par Washington pour justifier son attaque",
+   "en": "Washington displayed to justify its attack",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.055
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "n'ont jamais représenté de «menace» pour les États-Unis,",
+   "en": "never posed a “threat” to the United States,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.99,
+    "pitch": 1.03
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "et que ceux-ci suggèrent à leurs ressortissants d'envisager de quitter l'île.",
+   "en": "and that the US is suggesting its nationals consider leaving the island.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.1,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "On passe à autre chose, Emmanuel Macron:",
+   "en": "Moving on, «Emmanuel Macron»:",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "selon Le Figaro, le chef de l'État prononce ce jeudi",
+   "en": "according to «Le Figaro», on Thursday the head of state delivers",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "la dernière allocution du Nouvel An de sa présidence.",
+   "en": "the last New Year address of his presidency.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.1,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Libération écrit que ce jeudi soir,",
+   "en": "«Libération» writes that on Thursday evening,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "le président va «assumer le caractère particulier» de cette allocution de la Saint-Sylvestre et y défendre le bilan de sa décennie au pouvoir.",
+   "en": "the president will “take on the particular nature” of this New Year's Eve address and defend the record of his decade in power.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.08,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Pour finir, la guerre en Ukraine:",
+   "en": "And finally, the war in Ukraine:",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le Monde écrit que la trêve du Nouvel An,",
+   "en": "«Le Monde» writes that the New Year truce,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.0,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "d'une durée de quarante-huit heures, est entrée en vigueur mercredi soir.",
+   "en": "lasting forty-eight hours, came into force on Wednesday evening.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.09,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le Monde précise qu'il s'agit du deuxième des trois cessez-le-feu",
+   "en": "«Le Monde» adds that it is the second of three ceasefires",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.1
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "négociés sous l'égide des États-Unis",
+   "en": "negotiated under American auspices",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.98,
+    "pitch": 1.075
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "pour les fêtes de fin d'année, et qu'il couvre",
+   "en": "for the end-of-year holidays, and that it covers",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.05
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "«l'entièreté du territoire ukrainien et les eaux de la mer Noire»,",
+   "en": "“the entire Ukrainian territory and the waters of the Black Sea”,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.0,
+    "pitch": 1.025
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "selon l'état-major ukrainien.",
+   "en": "according to the Ukrainian general staff.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.08,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Voilà pour l'essentiel.",
+   "en": "That is the main news.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 0.97
+   }
+  }
+ ],
+ "programme_order": 0,
+ "handover": "junction",
+ "title_en": "The morning news, Thursday 31 December",
+ "edition": "morning",
+ "region": "fr-FR",
+ "region_label": "France",
+ "headline_en": "Storm Eric is due on Friday, Ouest-France and Le Monde write",
+ "summary_en": [
+  "Storm Eric is due on Friday, Ouest-France and Le Monde write",
+  "Cuban president Miguel Diaz-Canel says his country does not intend to kneel before the empire after the American strikes on Havana, franceinfo and Le Figaro write",
+  "Emmanuel Macron delivers his last New Year address on Thursday, Le Figaro and Libération write"
+ ]
+}
