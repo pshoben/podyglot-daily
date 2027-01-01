@@ -5,6 +5,47 @@
  "base": "https://pshoben.github.io/podyglot-daily/",
  "episodes": [
   {
+   "id": "fr-FR-Le journal du matin, vendredi premier janvier",
+   "file": "podcast-daily-2027-01-01-morning-news-fr-FR.json",
+   "bytes": 12291,
+   "sha256": "defbdf294eb42be19caa825a9b0972ed704c406da40f1ccdcb70978588505d6b",
+   "date": "2027-01-01",
+   "edition": "morning",
+   "programme": "news",
+   "programme_order": 0,
+   "segment_order": null,
+   "region": "fr-FR",
+   "region_label": "France",
+   "title": "Le journal du matin, vendredi premier janvier",
+   "title_en": "The morning news, Friday 1 January",
+   "headline_en": "Storm Eric is due to hit a large part of France on New Year's Day, Ouest-France and Le Monde write",
+   "summary_en": [
+    "Storm Eric is due to hit a large part of France on New Year's Day, Ouest-France and Le Monde write",
+    "On Cuba, US President Donald Trump says he expects the Castro family to leave the island, Le Figaro writes",
+    "About twenty people injured, six seriously, in the explosion of a New Year bonfire in the Oise, Le Figaro and Ouest-France write"
+   ]
+  },
+  {
+   "id": "fr-FR-La météo, vendredi premier janvier",
+   "file": "podcast-daily-2027-01-01-morning-weather-fr-FR.json",
+   "bytes": 6369,
+   "sha256": "4c82920880e6cc8472f8eba688c181c892f5860edb63cc41545beb0732c23bd7",
+   "date": "2027-01-01",
+   "edition": "morning",
+   "programme": "weather",
+   "programme_order": 2,
+   "segment_order": null,
+   "region": "fr-FR",
+   "region_label": "France",
+   "title": "La météo, vendredi premier janvier",
+   "title_en": "Today's weather, Friday 1 January",
+   "headline_en": "Rain in Marseille (light), Bordeaux (heavy), Strasbourg, Paris and Lille, drizzle in Lyon, per the Météo-France models",
+   "summary_en": [
+    "Rain in Marseille (light), Bordeaux (heavy), Strasbourg, Paris and Lille, drizzle in Lyon, per the Météo-France models",
+    "Marseille today: light rain, 7 to 15 degrees, wind up to 34 km/h"
+   ]
+  },
+  {
    "id": "fr-FR-Le journal du matin, jeudi 31 décembre",
    "file": "podcast-daily-2026-12-31-morning-news-fr-FR.json",
    "bytes": 11039,
@@ -574,67 +615,6 @@
    "summary_en": [
     "Rain or drizzle in all six cities today, heavy in Lyon, per the Météo-France models",
     "Lyon today: heavy rain, 9 to 12 degrees"
-   ]
-  },
-  {
-   "id": "fr-FR-Le journal du matin, vendredi 18 décembre",
-   "file": "podcast-daily-2026-12-18-morning-news-fr-FR.json",
-   "bytes": 11616,
-   "sha256": "48e7d21923629e0b44e19bee2895c9136448148e431c4c9306afd42819fef0c0",
-   "date": "2026-12-18",
-   "edition": "morning",
-   "programme": "news",
-   "programme_order": 0,
-   "segment_order": null,
-   "region": "fr-FR",
-   "region_label": "France",
-   "title": "Le journal du matin, vendredi 18 décembre",
-   "title_en": "The morning news, Friday 18 December",
-   "headline_en": "Saturday's mobilisation day: Interior Minister Laurent Nuñez announces 70,000 police and gendarmes, no city-centre demonstration tolerated, and a Paris route ban",
-   "summary_en": [
-    "Saturday's mobilisation day: Interior Minister Laurent Nuñez announces 70,000 police and gendarmes, no city-centre demonstration tolerated, and a Paris route ban",
-    "The US Congress overrides Donald Trump's veto of the Epstein transparency law",
-    "Israeli Prime Minister Gadi Eisenkot and Ukrainian President Volodymyr Zelensky speak by phone"
-   ]
-  },
-  {
-   "id": "fr-FR-Le sport, vendredi 18 décembre",
-   "file": "podcast-daily-2026-12-18-morning-sport-fr-FR.json",
-   "bytes": 7309,
-   "sha256": "1fe3989b72c0a1b09eba48fc692c021a57d14096dbf22ed655743e89a76d7bc7",
-   "date": "2026-12-18",
-   "edition": "morning",
-   "programme": "sport",
-   "programme_order": 1,
-   "segment_order": null,
-   "region": "fr-FR",
-   "region_label": "France",
-   "title": "Le sport, vendredi 18 décembre",
-   "title_en": "Today's sport, Friday 18 December",
-   "headline_en": "Handball: France's women face Norway in the European Championship semi-final this evening at 8:30",
-   "summary_en": [
-    "Handball: France's women face Norway in the European Championship semi-final this evening at 8:30",
-    "Football: Lorient visit Stade Bordelais in the French Cup round of 64 this evening at 8:45"
-   ]
-  },
-  {
-   "id": "fr-FR-La météo, vendredi 18 décembre",
-   "file": "podcast-daily-2026-12-18-morning-weather-fr-FR.json",
-   "bytes": 6494,
-   "sha256": "be04732d18185aa2d024c3a9315539c6523a6bce8bd498eaef8e2934ed9c515f",
-   "date": "2026-12-18",
-   "edition": "morning",
-   "programme": "weather",
-   "programme_order": 2,
-   "segment_order": null,
-   "region": "fr-FR",
-   "region_label": "France",
-   "title": "La météo, vendredi 18 décembre",
-   "title_en": "Today's weather, Friday 18 December",
-   "headline_en": "Rain in Marseille, light rain in Bordeaux, drizzle in Lyon, Paris and Lille, overcast in Strasbourg today, per the Météo-France models",
-   "summary_en": [
-    "Rain in Marseille, light rain in Bordeaux, drizzle in Lyon, Paris and Lille, overcast in Strasbourg today, per the Météo-France models",
-    "Strasbourg today: overcast, 4 to 9 degrees"
    ]
   }
  ]

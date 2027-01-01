@@ -1,0 +1,490 @@
+{
+ "title": "Le journal du matin, vendredi premier janvier",
+ "dialect": "fr-FR",
+ "speakers": {
+  "SPK1": {
+   "persona": "fr-FR-daily-news",
+   "wpm": 191,
+   "rate_multiplier": 0.96,
+   "pitch_multiplier": 0.94
+  }
+ },
+ "channel": "daily",
+ "programme": "news",
+ "date": "2027-01-01",
+ "voice_policy": "distinct_per_speaker",
+ "turns": [
+  {
+   "speaker": "SPK1",
+   "text": "Vendredi premier janvier. Le journal du matin.",
+   "en": "Friday 1st January. The morning news.",
+   "prosody": {
+    "pause_ms": 240,
+    "rate": 1.0,
+    "pitch": 1.02
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "La tempête Éric doit toucher une grande partie de la France ce vendredi,",
+   "en": "Storm «Éric» is due to hit a large part of France on Friday,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.0,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "jour de l'An, écrivent Ouest-France et Le Monde.",
+   "en": "New Year's Day, «Ouest-France» and «Le Monde» write.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.06,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "À Cuba, après l'attaque américaine sur La Havane,",
+   "en": "In Cuba, after the American attack on Havana,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.08
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "le président américain Donald Trump",
+   "en": "the US president Donald Trump",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.0,
+    "pitch": 1.055
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "dit s'attendre à ce que la famille Castro quitte l'île,",
+   "en": "says he expects the «Castro» family to leave the island,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.03
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "écrit Le Figaro.",
+   "en": "«Le Figaro» writes.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.1,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "On commence par la tempête:",
+   "en": "We begin with the storm:",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.08
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Ouest-France écrit que soixante-quatre départements",
+   "en": "«Ouest-France» writes that sixty-four departments",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.0,
+    "pitch": 1.055
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "ont été placés en vigilance orange pour les heures à venir,",
+   "en": "have been placed on orange alert for the hours ahead,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.0,
+    "pitch": 1.03
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "et que le temps restera très perturbé tout au long du week-end.",
+   "en": "and that the weather will stay very unsettled throughout the weekend.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.06,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Ouest-France précise que la tempête va toucher les deux tiers du pays",
+   "en": "«Ouest-France» adds that the storm will hit two thirds of the country",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.03,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "au cours de cette première journée de l'année,",
+   "en": "during this first day of the year,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.99,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "avec parfois des rafales de vent à cent trente kilomètres par heure et d'importants cumuls de pluie.",
+   "en": "with gusts of up to one hundred and thirty kilometres an hour at times, and heavy rainfall.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.07,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le Monde écrit que, vendredi, Météo-France a placé",
+   "en": "«Le Monde» writes that on Friday «Météo-France» placed",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.03,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "cinquante-deux départements en vigilance orange pour le vent et sept pour la pluie et les inondations,",
+   "en": "fifty-two departments on orange alert for wind and seven for rain and flooding,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "des Landes à la Somme, de la Bretagne à l'Alsace.",
+   "en": "from the «Landes» to the «Somme», from Brittany to «Alsace».",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.06,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Selon Le Monde, cinq départements des Alpes",
+   "en": "According to «Le Monde», five departments in the Alps",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "sont aussi en vigilance orange pour la neige et le verglas.",
+   "en": "are also on orange alert for snow and ice.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.04,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Dans le reste de l'actualité, à Cuba,",
+   "en": "In other news, in Cuba,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.08
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le Figaro écrit que le président des États-Unis",
+   "en": "«Le Figaro» writes that the president of the United States",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.98,
+    "pitch": 1.055
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "a estimé que la famille Castro, influente sur l'île communiste,",
+   "en": "estimated that the «Castro» family, influential on the communist island,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.98,
+    "pitch": 1.03
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "allait quitter le pays, sans exclure une nouvelle intervention militaire.",
+   "en": "would leave the country, without ruling out a new military intervention.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.07,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "En France, dans l'Oise, au moins vingt blessés, dont six graves,",
+   "en": "In France, in the «Oise», at least twenty injured, six of them seriously,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.99,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "dans l'explosion d'un feu de joie du Nouvel An,",
+   "en": "in the explosion of a New Year bonfire,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.97,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "selon Le Figaro et Ouest-France.",
+   "en": "according to «Le Figaro» and «Ouest-France».",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le Figaro écrit que d'importants moyens de secours",
+   "en": "«Le Figaro» writes that substantial rescue resources",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.04,
+    "pitch": 1.08
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "ont été mobilisés à Montataire, près de Creil,",
+   "en": "were mobilised at «Montataire», near «Creil»,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.0,
+    "pitch": 1.055
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "et que l'origine de l'explosion demeure à ce stade inconnue,",
+   "en": "and that the cause of the explosion remains unknown for now,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.99,
+    "pitch": 1.03
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "selon la préfecture de l'Oise.",
+   "en": "according to the «Oise» prefecture.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.07,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Ouest-France écrit que l'allumage incontrôlé du feu de joie",
+   "en": "«Ouest-France» writes that the uncontrolled lighting of the bonfire",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "a nécessité l'intervention de plus d'une centaine de pompiers et de policiers,",
+   "en": "meant more than a hundred firefighters and police officers had to step in,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.99,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "et que des immeubles ont été endommagés.",
+   "en": "and that buildings were damaged.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.08,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "On passe à autre chose, le gouvernement a annoncé",
+   "en": "Turning to something else, the government announced",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "une réunion de crise pour lundi,",
+   "en": "a crisis meeting for Monday,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.99,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "après la série de cyberattaques contre les services publics, écrit Le Monde.",
+   "en": "after the series of cyberattacks on public services, «Le Monde» writes.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.07,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le Monde écrit que ces intrusions répétées peuvent mener",
+   "en": "«Le Monde» writes that these repeated intrusions can lead",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.08
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "à des vols de données personnelles,",
+   "en": "to the theft of personal data,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.055
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "et que l'exécutif a décidé d'interrompre certains services numériques",
+   "en": "and that the executive decided to interrupt certain digital services",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.99,
+    "pitch": 1.03
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "«le temps de corriger les failles et d'empêcher la propagation de l'attaque».",
+   "en": "“for as long as it takes to fix the flaws and stop the attack from spreading”.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.09,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Autre sujet maintenant, Emmanuel Macron a prononcé jeudi soir ses derniers vœux du Nouvel An,",
+   "en": "Another subject now, «Emmanuel Macron» gave his last New Year address on Thursday evening,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "en admettant n'avoir «pas tout réussi»,",
+   "en": "admitting he had “not succeeded in everything”,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.0,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "écrivent Le Monde et franceinfo.",
+   "en": "«Le Monde» and «franceinfo» write.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.1,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le Monde écrit que le chef de l'État",
+   "en": "«Le Monde» writes that the head of state",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.99,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "s'est attaché à défendre longuement son action politique.",
+   "en": "set about defending his political record at length.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.04,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Voilà pour l'essentiel.",
+   "en": "That is the main news.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 0.97
+   }
+  }
+ ],
+ "programme_order": 0,
+ "handover": "junction",
+ "title_en": "The morning news, Friday 1 January",
+ "edition": "morning",
+ "region": "fr-FR",
+ "region_label": "France",
+ "headline_en": "Storm Eric is due to hit a large part of France on New Year's Day, Ouest-France and Le Monde write",
+ "summary_en": [
+  "Storm Eric is due to hit a large part of France on New Year's Day, Ouest-France and Le Monde write",
+  "On Cuba, US President Donald Trump says he expects the Castro family to leave the island, Le Figaro writes",
+  "About twenty people injured, six seriously, in the explosion of a New Year bonfire in the Oise, Le Figaro and Ouest-France write"
+ ]
+}

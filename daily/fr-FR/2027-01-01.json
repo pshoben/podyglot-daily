@@ -1,0 +1,52 @@
+{
+ "schema": 1,
+ "channel": "daily",
+ "dialect": "fr-FR",
+ "date": "2027-01-01",
+ "episodes": [
+  {
+   "id": "fr-FR-Le journal du matin, vendredi premier janvier",
+   "file": "podcast-daily-2027-01-01-morning-news-fr-FR.json",
+   "bytes": 12291,
+   "sha256": "defbdf294eb42be19caa825a9b0972ed704c406da40f1ccdcb70978588505d6b",
+   "date": "2027-01-01",
+   "edition": "morning",
+   "programme": "news",
+   "programme_order": 0,
+   "segment_order": null,
+   "region": "fr-FR",
+   "region_label": "France",
+   "title": "Le journal du matin, vendredi premier janvier",
+   "title_en": "The morning news, Friday 1 January",
+   "headline_en": "Storm Eric is due to hit a large part of France on New Year's Day, Ouest-France and Le Monde write",
+   "summary_en": [
+    "Storm Eric is due to hit a large part of France on New Year's Day, Ouest-France and Le Monde write",
+    "On Cuba, US President Donald Trump says he expects the Castro family to leave the island, Le Figaro writes",
+    "About twenty people injured, six seriously, in the explosion of a New Year bonfire in the Oise, Le Figaro and Ouest-France write"
+   ]
+  },
+  {
+   "id": "fr-FR-La météo, vendredi premier janvier",
+   "file": "podcast-daily-2027-01-01-morning-weather-fr-FR.json",
+   "bytes": 6369,
+   "sha256": "4c82920880e6cc8472f8eba688c181c892f5860edb63cc41545beb0732c23bd7",
+   "date": "2027-01-01",
+   "edition": "morning",
+   "programme": "weather",
+   "programme_order": 2,
+   "segment_order": null,
+   "region": "fr-FR",
+   "region_label": "France",
+   "title": "La météo, vendredi premier janvier",
+   "title_en": "Today's weather, Friday 1 January",
+   "headline_en": "Rain in Marseille (light), Bordeaux (heavy), Strasbourg, Paris and Lille, drizzle in Lyon, per the Météo-France models",
+   "summary_en": [
+    "Rain in Marseille (light), Bordeaux (heavy), Strasbourg, Paris and Lille, drizzle in Lyon, per the Météo-France models",
+    "Marseille today: light rain, 7 to 15 degrees, wind up to 34 km/h"
+   ]
+  }
+ ],
+ "content": "416c88bd7ce5bdd207a7fa6de57b994bc296b1b89ee7d829be39def14f40d884",
+ "rev": 1,
+ "updated": "2027-01-01T06:28:05.150Z"
+}
