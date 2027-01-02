@@ -1,0 +1,450 @@
+{
+ "title": "Le journal du matin, samedi 2 janvier",
+ "dialect": "fr-FR",
+ "speakers": {
+  "SPK1": {
+   "persona": "fr-FR-daily-news",
+   "wpm": 191,
+   "rate_multiplier": 0.96,
+   "pitch_multiplier": 0.94
+  }
+ },
+ "channel": "daily",
+ "programme": "news",
+ "date": "2027-01-02",
+ "voice_policy": "distinct_per_speaker",
+ "turns": [
+  {
+   "speaker": "SPK1",
+   "text": "Samedi deux janvier. Le journal du matin.",
+   "en": "Saturday 2nd January. The morning news.",
+   "prosody": {
+    "pause_ms": 240,
+    "rate": 1.0,
+    "pitch": 1.02
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Après le passage de la tempête Éric,",
+   "en": "After storm «Éric» passed through,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.03,
+    "pitch": 1.08
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "les départements des Landes et de la Gironde",
+   "en": "the «Landes» and «Gironde» departments",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.0,
+    "pitch": 1.055
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "restent en vigilance rouge pluie-inondation ce samedi matin,",
+   "en": "remain on red alert for rain-related flooding this Saturday morning,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.99,
+    "pitch": 1.03
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "écrivent Ouest-France et RFI.",
+   "en": "«Ouest-France» and «RFI» write.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.1,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Les États-Unis et Israël ont de nouveau frappé l'Iran",
+   "en": "The United States and Israel have struck Iran again,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.0,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "dans la nuit de vendredi à samedi,",
+   "en": "in the night from Friday into Saturday,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.97,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "écrivent Le Figaro et Libération.",
+   "en": "«Le Figaro» and «Libération» write.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.07,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "On commence par la tempête Éric:",
+   "en": "We begin with storm «Éric»:",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.03,
+    "pitch": 1.08
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Ouest-France écrit qu'elle a fait cinq blessés en France vendredi,",
+   "en": "«Ouest-France» writes that it left five people injured in France on Friday,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.98,
+    "pitch": 1.055
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "dont deux graves,",
+   "en": "two of them seriously,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.99,
+    "pitch": 1.03
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "et que des foyers ont été privés d'électricité.",
+   "en": "and that some homes were left without power.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.08,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "On passe à autre chose, les frappes sur l'Iran:",
+   "en": "Turning to something else, the strikes on Iran:",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le Figaro et Libération écrivent que le président américain Donald Trump",
+   "en": "«Le Figaro» and «Libération» write that the US president Donald Trump",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.98,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "a qualifié l'attaque de «rarement vue dans l'ère militaire moderne».",
+   "en": "called the attack one “rarely seen in the modern military era”.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.1,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le Figaro écrit que l'Iran a revendiqué des frappes sur Israël, le Koweït,",
+   "en": "«Le Figaro» writes that Iran claimed strikes on Israel, Kuwait,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "les Émirats, le Qatar et l'Arabie saoudite,",
+   "en": "the Emirates, Qatar and Saudi Arabia,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.99,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "et qu'une alerte aux missiles a été donnée en Israël.",
+   "en": "and that a missile alert was sounded in Israel.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.1,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le Figaro ajoute que, selon Donald Trump,",
+   "en": "«Le Figaro» adds that, according to Donald Trump,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.99,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "les frappes vont durer «encore longtemps».",
+   "en": "the strikes will go on “for a long time yet”.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.06,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le Monde écrit que l'armée américaine dit avoir largué",
+   "en": "«Le Monde» writes that the American army says it dropped",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "sur une île iranienne sa bombe conventionnelle la plus puissante,",
+   "en": "its most powerful conventional bomb on an Iranian island,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "et que plusieurs pays du Moyen-Orient ont signalé des explosions et des missiles dans leur espace aérien.",
+   "en": "and that several Middle Eastern countries reported explosions and missiles in their airspace.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.08,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Selon Le Monde,",
+   "en": "According to «Le Monde»,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.0,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "les États-Unis et Israël disent viser le guide suprême et les capacités nucléaires de Téhéran.",
+   "en": "the United States and Israel say they are targeting the supreme leader and Tehran's nuclear capabilities.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.06,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Autre sujet maintenant, aux États-Unis:",
+   "en": "Another subject now, in the United States:",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.04,
+    "pitch": 1.1
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Libération écrit que les démocrates,",
+   "en": "«Libération» writes that the Democrats,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.075
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "forts de leur majorité dans les deux chambres,",
+   "en": "with a majority in both chambers,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.05
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "préparent une vaste offensive parlementaire contre l'administration du président Donald Trump,",
+   "en": "are preparing a broad parliamentary offensive against the administration of President Donald Trump,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.025
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "pour enquêter sur les conflits d'intérêts et les abus de pouvoir.",
+   "en": "to investigate conflicts of interest and abuses of power.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.07,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Le Figaro écrit que la reprise des bombardements intervient",
+   "en": "«Le Figaro» writes that the resumption of the bombing comes",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "moins de quarante-huit heures avant que le Congrès ne passe sous le contrôle d'une majorité démocrate,",
+   "en": "less than forty-eight hours before Congress passes under the control of a Democratic majority,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "et que les démocrates présenteront la semaine prochaine un texte pour mettre fin à la guerre en Iran.",
+   "en": "and that the Democrats will present a text next week to end the war in Iran.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.1,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Pour finir, à Crans-Montana, en Suisse,",
+   "en": "And finally, in «Crans-Montana», Switzerland,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.03,
+    "pitch": 1.1
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "un an après l'incendie du Constellation,",
+   "en": "a year after the «Constellation» fire,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.075
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "franceinfo écrit que des familles endeuillées et des rescapés",
+   "en": "«franceinfo» writes that bereaved families and survivors",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.05
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "ont livré de poignants témoignages devant les plus hautes autorités,",
+   "en": "gave moving testimony before the highest authorities,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.0,
+    "pitch": 1.025
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "lors d'une cérémonie d'hommage aux victimes.",
+   "en": "at a ceremony in tribute to the victims.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.07,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "franceinfo précise que cet incendie,",
+   "en": "«franceinfo» adds that the fire,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.98,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "survenu lors du réveillon du Nouvel An 2026,",
+   "en": "on New Year's Eve 2026,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.95,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "a fait quarante et un morts et cent quinze blessés.",
+   "en": "left forty-one dead and one hundred and fifteen injured.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.04,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Voilà pour l'essentiel.",
+   "en": "That is the main news.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 0.97
+   }
+  }
+ ],
+ "programme_order": 0,
+ "handover": "junction",
+ "title_en": "The morning news, Saturday 2 January",
+ "edition": "morning",
+ "region": "fr-FR",
+ "region_label": "France",
+ "headline_en": "After storm Eric, the Landes and the Gironde stay on red alert for rain and flooding this Saturday morning, Ouest-France and RFI write",
+ "summary_en": [
+  "After storm Eric, the Landes and the Gironde stay on red alert for rain and flooding this Saturday morning, Ouest-France and RFI write",
+  "The United States and Israel struck Iran again overnight from Friday to Saturday, Le Figaro and Libération write",
+  "In the United States, the Democrats prepare a broad parliamentary offensive against the Trump administration, Libération writes"
+ ]
+}

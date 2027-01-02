@@ -1,0 +1,72 @@
+{
+ "schema": 1,
+ "channel": "daily",
+ "dialect": "fr-FR",
+ "date": "2027-01-02",
+ "episodes": [
+  {
+   "id": "fr-FR-Le journal du matin, samedi 2 janvier",
+   "file": "podcast-daily-2027-01-02-morning-news-fr-FR.json",
+   "bytes": 11306,
+   "sha256": "b6f9e0a40edd02c712e5dea308d3cc4eb8298672ad3892c3892b3e0defae7231",
+   "date": "2027-01-02",
+   "edition": "morning",
+   "programme": "news",
+   "programme_order": 0,
+   "segment_order": null,
+   "region": "fr-FR",
+   "region_label": "France",
+   "title": "Le journal du matin, samedi 2 janvier",
+   "title_en": "The morning news, Saturday 2 January",
+   "headline_en": "After storm Eric, the Landes and the Gironde stay on red alert for rain and flooding this Saturday morning, Ouest-France and RFI write",
+   "summary_en": [
+    "After storm Eric, the Landes and the Gironde stay on red alert for rain and flooding this Saturday morning, Ouest-France and RFI write",
+    "The United States and Israel struck Iran again overnight from Friday to Saturday, Le Figaro and Libération write",
+    "In the United States, the Democrats prepare a broad parliamentary offensive against the Trump administration, Libération writes"
+   ]
+  },
+  {
+   "id": "fr-FR-Le sport, samedi 2 janvier",
+   "file": "podcast-daily-2027-01-02-morning-sport-fr-FR.json",
+   "bytes": 6555,
+   "sha256": "6c0067b796a522e7d4dfbce38100cea1dc240dcd1cb8c3f9d8feec99aa0fc248",
+   "date": "2027-01-02",
+   "edition": "morning",
+   "programme": "sport",
+   "programme_order": 1,
+   "segment_order": null,
+   "region": "fr-FR",
+   "region_label": "France",
+   "title": "Le sport, samedi 2 janvier",
+   "title_en": "Today's sport, Saturday 2 January",
+   "headline_en": "Football: Brest host Marseille in Ligue 1 this Saturday at 5:00 in the evening, Ouest-France and L'Équipe write",
+   "summary_en": [
+    "Football: Brest host Marseille in Ligue 1 this Saturday at 5:00 in the evening, Ouest-France and L'Équipe write",
+    "Football: Troyes host Rennes in Ligue 1 this Saturday at 9:00 in the evening, Ouest-France and L'Équipe write"
+   ]
+  },
+  {
+   "id": "fr-FR-La météo, samedi 2 janvier",
+   "file": "podcast-daily-2027-01-02-morning-weather-fr-FR.json",
+   "bytes": 6640,
+   "sha256": "96dac5733dfa0a4047cebbe23b4fdd4610ebd4e2d0fbfa86550ef41508703a41",
+   "date": "2027-01-02",
+   "edition": "morning",
+   "programme": "weather",
+   "programme_order": 2,
+   "segment_order": null,
+   "region": "fr-FR",
+   "region_label": "France",
+   "title": "La météo, samedi 2 janvier",
+   "title_en": "Today's weather, Saturday 2 January",
+   "headline_en": "Rain in Marseille (light), Bordeaux, Lyon (light) and Lille, drizzle in Strasbourg and Paris, per the Météo-France models",
+   "summary_en": [
+    "Rain in Marseille (light), Bordeaux, Lyon (light) and Lille, drizzle in Strasbourg and Paris, per the Météo-France models",
+    "Marseille today: light rain, 8 to 15 degrees, wind up to 43 km/h"
+   ]
+  }
+ ],
+ "content": "1c9ba5762e49974e7b8cfe27f23fca3040ea24987a3a868225db5385e5f96b43",
+ "rev": 1,
+ "updated": "2027-01-02T06:35:11.814Z"
+}

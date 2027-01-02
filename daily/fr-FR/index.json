@@ -5,6 +5,67 @@
  "base": "https://pshoben.github.io/podyglot-daily/",
  "episodes": [
   {
+   "id": "fr-FR-Le journal du matin, samedi 2 janvier",
+   "file": "podcast-daily-2027-01-02-morning-news-fr-FR.json",
+   "bytes": 11306,
+   "sha256": "b6f9e0a40edd02c712e5dea308d3cc4eb8298672ad3892c3892b3e0defae7231",
+   "date": "2027-01-02",
+   "edition": "morning",
+   "programme": "news",
+   "programme_order": 0,
+   "segment_order": null,
+   "region": "fr-FR",
+   "region_label": "France",
+   "title": "Le journal du matin, samedi 2 janvier",
+   "title_en": "The morning news, Saturday 2 January",
+   "headline_en": "After storm Eric, the Landes and the Gironde stay on red alert for rain and flooding this Saturday morning, Ouest-France and RFI write",
+   "summary_en": [
+    "After storm Eric, the Landes and the Gironde stay on red alert for rain and flooding this Saturday morning, Ouest-France and RFI write",
+    "The United States and Israel struck Iran again overnight from Friday to Saturday, Le Figaro and Libération write",
+    "In the United States, the Democrats prepare a broad parliamentary offensive against the Trump administration, Libération writes"
+   ]
+  },
+  {
+   "id": "fr-FR-Le sport, samedi 2 janvier",
+   "file": "podcast-daily-2027-01-02-morning-sport-fr-FR.json",
+   "bytes": 6555,
+   "sha256": "6c0067b796a522e7d4dfbce38100cea1dc240dcd1cb8c3f9d8feec99aa0fc248",
+   "date": "2027-01-02",
+   "edition": "morning",
+   "programme": "sport",
+   "programme_order": 1,
+   "segment_order": null,
+   "region": "fr-FR",
+   "region_label": "France",
+   "title": "Le sport, samedi 2 janvier",
+   "title_en": "Today's sport, Saturday 2 January",
+   "headline_en": "Football: Brest host Marseille in Ligue 1 this Saturday at 5:00 in the evening, Ouest-France and L'Équipe write",
+   "summary_en": [
+    "Football: Brest host Marseille in Ligue 1 this Saturday at 5:00 in the evening, Ouest-France and L'Équipe write",
+    "Football: Troyes host Rennes in Ligue 1 this Saturday at 9:00 in the evening, Ouest-France and L'Équipe write"
+   ]
+  },
+  {
+   "id": "fr-FR-La météo, samedi 2 janvier",
+   "file": "podcast-daily-2027-01-02-morning-weather-fr-FR.json",
+   "bytes": 6640,
+   "sha256": "96dac5733dfa0a4047cebbe23b4fdd4610ebd4e2d0fbfa86550ef41508703a41",
+   "date": "2027-01-02",
+   "edition": "morning",
+   "programme": "weather",
+   "programme_order": 2,
+   "segment_order": null,
+   "region": "fr-FR",
+   "region_label": "France",
+   "title": "La météo, samedi 2 janvier",
+   "title_en": "Today's weather, Saturday 2 January",
+   "headline_en": "Rain in Marseille (light), Bordeaux, Lyon (light) and Lille, drizzle in Strasbourg and Paris, per the Météo-France models",
+   "summary_en": [
+    "Rain in Marseille (light), Bordeaux, Lyon (light) and Lille, drizzle in Strasbourg and Paris, per the Météo-France models",
+    "Marseille today: light rain, 8 to 15 degrees, wind up to 43 km/h"
+   ]
+  },
+  {
    "id": "fr-FR-Le journal du matin, vendredi premier janvier",
    "file": "podcast-daily-2027-01-01-morning-news-fr-FR.json",
    "bytes": 12291,
@@ -554,67 +615,6 @@
    "summary_en": [
     "Drizzle in Marseille, Lyon and Lille, rain in Bordeaux, light rain in Paris, overcast in Strasbourg, per the Météo-France models",
     "Bordeaux today: rain, 9 to 14 degrees"
-   ]
-  },
-  {
-   "id": "fr-FR-Le journal du matin, samedi 19 décembre",
-   "file": "podcast-daily-2026-12-19-morning-news-fr-FR.json",
-   "bytes": 11268,
-   "sha256": "0f703a0201ad810a7581a3e6382724937663f2ec3cd612ac7b031333bcb7d4bc",
-   "date": "2026-12-19",
-   "edition": "morning",
-   "programme": "news",
-   "programme_order": 0,
-   "segment_order": null,
-   "region": "fr-FR",
-   "region_label": "France",
-   "title": "Le journal du matin, samedi 19 décembre",
-   "title_en": "The morning news, Saturday 19 December",
-   "headline_en": "The 2027 State and Social Security budgets are definitively adopted on Friday evening after the last censure motions are rejected",
-   "summary_en": [
-    "The 2027 State and Social Security budgets are definitively adopted on Friday evening after the last censure motions are rejected",
-    "Israeli Prime Minister Gadi Eisenkot says Israel will not leave Gaza in the near future",
-    "The court confirms the ban on the République to Nation route in Paris for Saturday's mobilisation against the cost of living"
-   ]
-  },
-  {
-   "id": "fr-FR-Le sport, samedi 19 décembre",
-   "file": "podcast-daily-2026-12-19-morning-sport-fr-FR.json",
-   "bytes": 5577,
-   "sha256": "4c213ade7cde6aa7a12e70fdb3aa199b5cc56b2c797ce0bcca08c3d7f0519df4",
-   "date": "2026-12-19",
-   "edition": "morning",
-   "programme": "sport",
-   "programme_order": 1,
-   "segment_order": null,
-   "region": "fr-FR",
-   "region_label": "France",
-   "title": "Le sport, samedi 19 décembre",
-   "title_en": "Today's sport, Saturday 19 December",
-   "headline_en": "Football: Paris Saint-Germain visit Milizac in the French Cup round of 64 on Saturday evening at 9:00, with Lucas Chevalier in goal",
-   "summary_en": [
-    "Football: Paris Saint-Germain visit Milizac in the French Cup round of 64 on Saturday evening at 9:00, with Lucas Chevalier in goal",
-    "Rugby: Racing 92 host Vannes in the Top 14 on Saturday at 4:35 in the afternoon"
-   ]
-  },
-  {
-   "id": "fr-FR-La météo, samedi 19 décembre",
-   "file": "podcast-daily-2026-12-19-morning-weather-fr-FR.json",
-   "bytes": 6296,
-   "sha256": "cf69d7395677dccd1c0519d7d8aa68c27cebc50ff9a6351bea61f44276fd8b03",
-   "date": "2026-12-19",
-   "edition": "morning",
-   "programme": "weather",
-   "programme_order": 2,
-   "segment_order": null,
-   "region": "fr-FR",
-   "region_label": "France",
-   "title": "La météo, samedi 19 décembre",
-   "title_en": "Today's weather, Saturday 19 December",
-   "headline_en": "Rain or drizzle in all six cities today, heavy in Lyon, per the Météo-France models",
-   "summary_en": [
-    "Rain or drizzle in all six cities today, heavy in Lyon, per the Météo-France models",
-    "Lyon today: heavy rain, 9 to 12 degrees"
    ]
   }
  ]

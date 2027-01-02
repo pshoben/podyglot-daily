@@ -1,0 +1,279 @@
+{
+ "title": "Le sport, samedi 2 janvier",
+ "dialect": "fr-FR",
+ "speakers": {
+  "SPK1": {
+   "persona": "fr-FR-daily-sport",
+   "wpm": 191,
+   "rate_multiplier": 1.05,
+   "pitch_multiplier": 1.17
+  }
+ },
+ "channel": "daily",
+ "programme": "sport",
+ "date": "2027-01-02",
+ "voice_policy": "distinct_per_speaker",
+ "turns": [
+  {
+   "speaker": "SPK1",
+   "text": "À suivre aujourd'hui, en football,",
+   "en": "On the schedule today, in football,",
+   "prosody": {
+    "pause_ms": 240,
+    "rate": 1.03,
+    "pitch": 1.08
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "pour la quinzième journée de Ligue 1:",
+   "en": "for the fifteenth round of «Ligue 1»:",
+   "prosody": {
+    "pause_ms": 240,
+    "rate": 1.0,
+    "pitch": 1.055
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "le Stade Brestois reçoit l'Olympique de Marseille à dix-sept heures,",
+   "en": "«Stade Brestois» host «Olympique de Marseille» at five in the evening,",
+   "prosody": {
+    "pause_ms": 240,
+    "rate": 1.01,
+    "pitch": 1.03
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "écrivent Ouest-France et L'Équipe.",
+   "en": "«Ouest-France» and «L'Équipe» write.",
+   "prosody": {
+    "pause_ms": 240,
+    "rate": 1.09,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Dans ses compositions probables,",
+   "en": "In its probable line-ups,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Ouest-France écrit que l'attaquant brestois Ludovic Ajorque fait son retour et que la paire Tousart-Lloris a la préférence.",
+   "en": "«Ouest-France» writes that the Brest striker «Ludovic Ajorque» is back and that the «Tousart» and «Lloris» pairing is preferred.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.04,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Également en Ligue 1,",
+   "en": "Also in «Ligue 1»,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.01,
+    "pitch": 1.08
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Troyes reçoit le Stade Rennais",
+   "en": "«Troyes» host «Stade Rennais»",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.98,
+    "pitch": 1.055
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "ce samedi à vingt et une heures,",
+   "en": "this Saturday at nine in the evening,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.96,
+    "pitch": 1.03
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "écrivent Ouest-France et L'Équipe.",
+   "en": "«Ouest-France» and «L'Équipe» write.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.06,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "L'Équipe précise que l'entraîneur rennais Walid Regragui,",
+   "en": "«L'Équipe» points out that the Rennes coach «Walid Regragui»,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.99,
+    "pitch": 1.06
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "arrivé avant la trêve,",
+   "en": "who arrived before the winter break,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.97,
+    "pitch": 1.035
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "débute en Ligue 1.",
+   "en": "is making his «Ligue 1» debut.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.07,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Au programme aussi, en biathlon:",
+   "en": "Also on the schedule, in «biathlon»:",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.1
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Ouest-France écrit que l'équipe de France masculine,",
+   "en": "«Ouest-France» writes that the French men's team,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.075
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "emmenée par Éric Perrot,",
+   "en": "led by «Éric Perrot»,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.0,
+    "pitch": 1.05
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "ouvre l'étape de Coupe du monde de Pokljuka, en Slovénie,",
+   "en": "opens the World Cup leg at «Pokljuka», Slovenia,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.02,
+    "pitch": 1.025
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "avec le relais hommes programmé à onze heures trente.",
+   "en": "with the men's relay scheduled for half past eleven in the morning.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.06,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "L'Équipe précise que la Coupe du monde reprend ce samedi,",
+   "en": "«L'Équipe» points out that the World Cup resumes this Saturday,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.99,
+    "pitch": 1.04
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "avec les relais suivis des sprints dimanche.",
+   "en": "with the relays followed by the sprints on Sunday.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.03,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Sur les terrains dimanche, à vingt heures quarante-cinq,",
+   "en": "On the pitch on Sunday, at a quarter to nine in the evening,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.0,
+    "pitch": 1.08
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Lens reçoit le Paris Saint-Germain,",
+   "en": "«Lens» host «Paris Saint-Germain»",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.95,
+    "pitch": 1.055
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "pour cette quinzième journée de Ligue 1,",
+   "en": "in this fifteenth round of «Ligue 1»,",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 0.96,
+    "pitch": 1.03
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "écrivent Ouest-France et L'Équipe.",
+   "en": "«Ouest-France» and «L'Équipe» write.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.06,
+    "pitch": 0.96
+   }
+  },
+  {
+   "speaker": "SPK1",
+   "text": "Voilà pour le sport.",
+   "en": "That is it for the sport.",
+   "prosody": {
+    "pause_ms": 300,
+    "rate": 1.05,
+    "pitch": 0.97
+   }
+  }
+ ],
+ "programme_order": 1,
+ "handover": "junction",
+ "title_en": "Today's sport, Saturday 2 January",
+ "edition": "morning",
+ "region": "fr-FR",
+ "region_label": "France",
+ "headline_en": "Football: Brest host Marseille in Ligue 1 this Saturday at 5:00 in the evening, Ouest-France and L'Équipe write",
+ "summary_en": [
+  "Football: Brest host Marseille in Ligue 1 this Saturday at 5:00 in the evening, Ouest-France and L'Équipe write",
+  "Football: Troyes host Rennes in Ligue 1 this Saturday at 9:00 in the evening, Ouest-France and L'Équipe write"
+ ]
+}
